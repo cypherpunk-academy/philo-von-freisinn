@@ -1923,12 +1923,7 @@ felder:
     pol: krank
     titel: "Die Politik bestimmt, was wir wissen sollen"
     kurz: >
-      Im kranken Feld verwaltet das Recht die Freiheit des Geisteslebens, statt
-      sie zu schützen. Der Lehrplan greift ins Denken, Wissen wird zum
-      Gnadenakt, ein gleiches Raster misst verschiedene Menschen. Förderung
-      bindet an Bedingungen, Überwachung macht das Denken leiser, Richter folgen
-      dem Amt. Der Einwand läuft im Kreis, bis er verstummt — ohne Verbot, durch
-      Zermürbung.
+      Im kranken Feld verwaltet das Recht die Freiheit des Geisteslebens, statt sie zu schützen. Der Lehrplan greift ins Denken, Wissen wird zum Gnadenakt, ein gleiches Raster misst verschiedene Menschen. Förderung bindet an Bedingungen, Überwachung macht das Denken leiser, Richter folgen dem Amt. Der Einwand läuft im Kreis, bis er verstummt — ohne Verbot, durch Zermürbung.
     text: |
       Im kranken Feld Recht -> Geist greift der Staat in das ein, was er schützen sollte. Was im Rechtsleben Tugend ist, Gleichheit und Ordnung, wird im Geistesleben zum Gift. Das Recht verwaltet die Freiheit und nennt die Verwaltung Bildung.
 
@@ -1939,28 +1934,9 @@ felder:
       - schlagwort: Vorgabe
         schlagsatz: Der Plan greift dir ins Denken.
         kurztext: >
-          Hier fragt das Ministerium: Was muss jedes Kind in diesem Jahr können?
-          Der Lehrplan legt es fest, bevor der Lehrer das Kind je angeschaut
-          hat. Inhalte wandern weiter, weil sie im Plan stehen, nicht weil sie
-          tragen. Der Lehrer wird zum Vollzugsorgan von Papier. Das Rechtsleben
-          lässt sich die Inhalte gestalten, die in seinem Interesse liegen. Es
-          verwaltet die Freiheit — und nennt die Verwaltung Bildung.
+          Hier fragt das Ministerium: Was muss jedes Kind in diesem Jahr können? Der Lehrplan legt es fest, bevor der Lehrer das Kind je angeschaut hat. Inhalte wandern weiter, weil sie im Plan stehen, nicht weil sie tragen. Der Lehrer wird zum Vollzugsorgan von Papier. Das Rechtsleben lässt sich die Inhalte gestalten, die in seinem Interesse liegen. Es verwaltet die Freiheit — und nennt die Verwaltung Bildung.
         text: >
-          Hier fragt das Ministerium: Was muss jedes Kind in diesem Jahr können?
-          Die Lehrinhalte werden nicht in der Begegnung mit den Schülern und
-          Studenten gefunden, sondern verordnet. Der Lehrplan legt fest, was ein
-          Kind in welchem Jahr zu wissen hat — bevor der Lehrer dieses Kind je
-          angeschaut hat. Manche Inhalte sind hundert Jahre alt und werden
-          weitergereicht, weil sie im Plan stehen; niemand fragt mehr, ob sie
-          noch tragen. Zum Beispiel wird die Mathematik ab der achten Klasse im
-          Leben kaum gebraucht, das Programmieren von Apps aber durchaus. Der
-          Lehrer wird zum Vollzugsorgan von Papier, die Begegnung zur
-          Durchführung, das Schuljahr zum Abarbeiten. Das Rechtsleben lässt sich
-          vom Geistesleben die Inhalte gestalten, die es selbst für richtig hält
-          und die in seinem Interesse liegen — es greift in das hinein, was
-          allein zwischen Lehrendem und Lernendem entstehen kann. Die Schule
-          wird zur Anstalt: Das Recht verwaltet die Freiheit — und nennt die
-          Verwaltung Bildung.
+          Hier fragt das Ministerium: Was muss jedes Kind in diesem Jahr können? Die Lehrinhalte werden nicht in der Begegnung mit den Schülern und Studenten gefunden, sondern verordnet. Der Lehrplan legt fest, was ein Kind in welchem Jahr zu wissen hat — bevor der Lehrer dieses Kind je angeschaut hat. Manche Inhalte sind hundert Jahre alt und werden weitergereicht, weil sie im Plan stehen; niemand fragt mehr, ob sie noch tragen. Ob ein Kind in der achten Klasse höhere Mathematik braucht oder ob doch Programmieren in der heutigen Zeit besser geeignet ist, entscheidet der Lehrer, der es kennt — nicht der Plan, der es nie gesehen hat. Der Lehrer wird zum Vollzugsorgan von Papier, die Begegnung zur Durchführung, das Schuljahr zum Abarbeiten. Das Rechtsleben lässt sich vom Geistesleben die Inhalte gestalten, die es selbst für richtig hält und die in seinem Interesse liegen — es greift in das hinein, was allein zwischen Lehrendem und Lernendem entstehen kann. Die Schule wird zur Anstalt: Das Recht verwaltet die Freiheit — und nennt die Verwaltung Bildung.
         references:
           - id: a4211c5d-ebef-4381-bf25-f8022dc25d37
             chunk_id: 92941888-04d6-5f45-91fe-dbb7f9f4fbce
@@ -2001,32 +1977,9 @@ felder:
       - schlagwort: Vorenthaltung
         schlagsatz: Wissen ist Entgegenkommen — kein Anspruch.
         kurztext: >
-          Hier denkt die Behörde: Was wir wissen, gehört uns. Auskunft wird zum
-          Gnadenakt: Anträge, Gebühren, Fristen, am Ende Geschwärztes. Die
-          Verzögerung ist Methode — was zu spät kommt, ändert nichts mehr. Auch
-          Bildung wird zur Leistung, die gewährt und entzogen werden kann.
-          Verborgen bleibt, wie entschieden wird: Maßstäbe, Algorithmen,
-          „interner Vorgang“. Das Recht bewacht die Tür — und das Denken
-          hungert, ohne es zu merken.
+          Hier denkt die Behörde: Was wir wissen, gehört uns. Auskunft wird zum Gnadenakt: Anträge, Gebühren, Fristen, am Ende Geschwärztes. Die Verzögerung ist Methode — was zu spät kommt, ändert nichts mehr. Auch Bildung wird zur Leistung, die gewährt und entzogen werden kann. Verborgen bleibt, wie entschieden wird: Maßstäbe, Algorithmen, „interner Vorgang“. Das Recht bewacht die Tür — und das Denken hungert, ohne es zu merken.
         text: >
-          Hier denkt die Behörde: Was wir wissen, gehört uns. Auskunft wird zum
-          Gnadenakt: Wer wissen will, was mit öffentlichen Mitteln, in
-          öffentlichem Auftrag, über ihn selbst entschieden wurde, stellt
-          Anträge, zahlt Gebühren, wartet Fristen ab, die verstreichen, und
-          erhält am Ende Geschwärztes. Aus Wochen werden Monate, aus Monaten
-          Jahre — die Verzögerung ist keine Panne, sondern Methode: Was zu spät
-          kommt, kann nichts mehr ändern. Auch Bildung wird nicht als Anspruch
-          behandelt, der jedem zusteht, weil er Mensch ist, sondern als
-          Leistung, die gewährt, bemessen und entzogen werden kann. Verborgen
-          bleibt nicht nur, was geschah, sondern auch, wie entschieden wird:
-          nach welchen Maßstäben eine Behörde urteilt, warum ein Antrag
-          abgelehnt wurde, wie ein Algorithmus sortiert — Dienstgeheimnis,
-          Betriebsgeheimnis, „interner Vorgang". Sperrfristen reichen über die
-          Lebenszeit der Beteiligten hinaus; Ausschüsse erfahren nur, was sie
-          ohnehin wissen; was für die Öffentlichkeit ist, bleibt verschlossen.
-          Das Erkennen lebt vom Wirklichen — es kann nur verarbeiten, was ihm
-          gegeben wird. Das Recht bewacht die Tür — und das Denken hungert, ohne
-          zu merken, dass es hungert.
+          Hier denkt die Behörde: Was wir wissen, gehört uns. Auskunft wird zum Gnadenakt: Wer wissen will, was mit öffentlichen Mitteln, in öffentlichem Auftrag, über ihn selbst entschieden wurde, stellt Anträge, zahlt Gebühren, wartet Fristen ab, die verstreichen, und erhält am Ende Geschwärztes. Aus Wochen werden Monate, aus Monaten Jahre — die Verzögerung ist keine Panne, sondern Methode: Was zu spät kommt, kann nichts mehr ändern. Auch Bildung wird nicht als Anspruch behandelt, der jedem zusteht, weil er Mensch ist, sondern als Leistung, die gewährt, bemessen und entzogen werden kann. Verborgen bleibt nicht nur, was geschah, sondern auch, wie entschieden wird: nach welchen Maßstäben eine Behörde urteilt, warum ein Antrag abgelehnt wurde, wie ein Algorithmus sortiert — Dienstgeheimnis, Betriebsgeheimnis, „interner Vorgang". Sperrfristen reichen über die Lebenszeit der Beteiligten hinaus; Ausschüsse erfahren nur, was sie ohnehin wissen; was für die Öffentlichkeit ist, bleibt verschlossen. Das Erkennen lebt vom Wirklichen — es kann nur verarbeiten, was ihm gegeben wird. Das Recht bewacht die Tür — und das Denken hungert, ohne zu merken, dass es hungert.
         references:
           - id: 26e4e222-7cb6-4d79-b086-cab7b9ba999b
             chunk_id: d2bcf9e7-1745-54bc-82a8-aef9a174c2c9
@@ -2035,13 +1988,6 @@ felder:
             relation: deckt_auf
             relevance: 0.55
             begruendung: Steiner beschreibt, dass das staatlich-rechtliche Leben sich in bestimmter Weise beschränken muss — passt zur These, dass das Recht die Tür bewacht und Wissen vorenthält.
-          - id: 112af700-abe5-4590-a14f-ef6ffe55b2d2
-            chunk_id: 7220a6a5-17e0-564d-8e1d-45b686f698d5
-            chunk_type: secondary_book
-            source_id: e820f01d-db41-5fc6-9a70-159687b5d97a
-            relation: kritisiert
-            relevance: 0.5
-            begruendung: Fordert, das Verhältnis des Menschen zu seinem Richter dem geistig selbständigen Glied einzuverleiben — kritisiert die rechtliche Bevormundung des Geistes.
           - id: 072a7171-f884-464f-9274-3f993b3d2279
             chunk_id: aef942ee-cd59-55e3-8789-df3fcb18f47c
             chunk_type: secondary_book
@@ -2049,13 +1995,6 @@ felder:
             relation: deckt_auf
             relevance: 0.45
             begruendung: Spricht vom 'alten juristischen Geist' und symptomatischen Erscheinungen der Rechtswissenschaft — deckt die Verkrustung des Rechtsdenkens auf.
-          - id: 1503e359-8bc9-4447-9cdd-90b41daf1956
-            chunk_id: 0147fe1f-06da-552e-901d-20c50abbd785
-            chunk_type: secondary_book
-            source_id: 7bfb2f42-4765-5dd8-a7c6-931ca7b9eb88
-            relation: zeigt_gegenbild
-            relevance: 0.4
-            begruendung: Fordert Entstaatlichung des geistigen Lebens, auch des richterlichen Verhältnisses — Gegenbild zur behördlichen Vorenthaltung von Wissen.
           - id: 55d5a008-a638-408c-8895-b0134f022c58
             chunk_id: 286823df-9338-56f5-a693-d8c4b89c39f2
             chunk_type: secondary_book
@@ -2063,45 +2002,42 @@ felder:
             relation: widerlegt
             relevance: 0.35
             begruendung: Betont, das Recht soll gerade im Wirtschafts- und Geistesleben drin sein, nicht herausgenommen — differenziert die einseitige Vorenthaltungs-These.
+          - id: af1f38a8-9ad5-47f7-989e-165e4d655233
+            chunk_id: 4b48bf3b-212f-5f16-85f2-5232e1cb0e3c
+            chunk_type: secondary_book
+            source_id: 570fe13f-c959-5a86-8847-823a0206e0f2
+            relation: zeigt_gegenbild
+            relevance: 0.75
+            begruendung: "Das Recht des Kindes auf Erziehung wird notfalls durch einen Erziehungsvormund gegen die Eltern vertreten — Gegenbild zur Bildung als Leistung, die gewährt und entzogen werden kann."
+          - id: e3429df0-775c-4638-8de0-009db21a373a
+            chunk_id: 2176bc66-e07c-5b06-9869-f0495cbf91d7
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: zeigt_gegenbild
+            relevance: 0.65
+            begruendung: "Ein Organismus, der Rechte aus rein menschlichen Verhältnissen sieht: Kinder werden das Recht auf Erziehung haben — Gegenbild zum Wissen als Gnadenakt."
         chunk_id: 8e21f6ab-c2f6-467d-8eed-f078faf9d72e
       - schlagwort: Vermessung
         schlagsatz: Gleiches Raster für verschiedene Menschen.
         kurztext: >
-          Hier fragt die Verwaltung: Wie machen wir alle Schulen vergleichbar?
-          Was im Recht Tugend ist — Gleichheit, Ordnung — wird im Geistesleben
-          zum Gift. Geprüft wird mit gleichen Fragen, ohne Hilfsmittel —
-          Zusammenarbeit heißt hier Betrug. Die Prüfung zeigt nur
-          Prüfungstraining. Das Raster misst am Durchschnitt, alle reden mit. Im
-          gesunden Geistesleben gilt, was der Fähige durchschaut. Gemessen wird
-          nicht, was einer kann, sondern wie genau er ins Raster passt.
+          Hier fragt die Verwaltung: Wie machen wir alle Schulen vergleichbar? Was im Recht Tugend ist — Gleichheit, Ordnung — wird im Geistesleben zum Gift. Geprüft wird mit gleichen Fragen, ohne Hilfsmittel — Zusammenarbeit heißt hier Betrug. Die Prüfung zeigt nur Prüfungstraining. Das Raster misst am Durchschnitt, alle reden mit. Im gesunden Geistesleben gilt, was der Fähige durchschaut. Gemessen wird nicht, was einer kann, sondern wie genau er ins Raster passt.
         text: >
-          Hier fragt die Verwaltung: Wie machen wir alle Schulen vergleichbar?
-          Sie will sie aneinander angleichen: Vermessung, einheitliche Module,
-          Punkte, Raster, Abschlüsse. Was im Rechtsleben Tugend ist —
-          Gleichheit, Verlässlichkeit, Ordnung — wird im Geistesleben zum Gift:
-          Die Ideale der einen Sphäre zerstören die Freiheit der anderen.
-          Geprüft wird entsprechend: gleiche Fragen für alle, ausgedachte
-          Aufgaben statt Lebensprüfung, feste Zeit, keine Hilfsmittel — und vor
-          allem keine Zusammenarbeit, obwohl sie das Wichtigste im sozialen
-          Miteinander ist; hier heißt Zusammenarbeit Betrug. Ob ein Mensch etwas
-          verstanden hat, zeigt sich daran, was er damit im Leben anfangen kann
-          — im Werkstück, im Gespräch, in der bewältigten Situation. Stattdessen
-          zeigt die Prüfung nur, wie gut einer für Prüfungen trainiert. Dahinter
-          steckt ein tieferer Fehler: Das Raster ist auf den Durchschnitt
-          zugeschnitten: Alle reden mit, und heraus kommt ein Kompromiss. Im
-          gesunden Geistesleben aber gilt nicht die Durchschnittsmeinung, nicht
-          das, was jeder mündige Bürger versteht, sondern was derjenige
-          durchschaut, der besondere Fähigkeiten hat. So kippt die Gleichheit
-          der Voraussetzungen in die Gleichheit der Formen: Gemessen wird nicht,
-          was einer kann, sondern wie genau er ins Raster passt.
+          Hier fragt die Verwaltung: Wie machen wir alle Schulen vergleichbar? Sie will sie aneinander angleichen: Vermessung, einheitliche Module, Punkte, Raster, Abschlüsse. Was im Rechtsleben Tugend ist — Gleichheit, Verlässlichkeit, Ordnung — wird im Geistesleben zum Gift: Die Ideale der einen Sphäre zerstören die Freiheit der anderen. Geprüft wird entsprechend: gleiche Fragen für alle, ausgedachte Aufgaben statt Lebensprüfung, feste Zeit, keine Hilfsmittel — und vor allem keine Zusammenarbeit, obwohl sie das Wichtigste im sozialen Miteinander ist; hier heißt Zusammenarbeit Betrug. Ob ein Mensch etwas verstanden hat, zeigt sich daran, was er damit im Leben anfangen kann — im Werkstück, im Gespräch, in der bewältigten Situation. Stattdessen zeigt die Prüfung nur, wie gut einer für Prüfungen trainiert. Dahinter steckt ein tieferer Fehler: Das Raster ist auf den Durchschnitt zugeschnitten: Alle reden mit, und heraus kommt ein Kompromiss. Im gesunden Geistesleben aber gilt nicht die Durchschnittsmeinung, nicht das, was jeder mündige Bürger versteht, sondern was derjenige durchschaut, der besondere Fähigkeiten hat. So kippt die Gleichheit der Voraussetzungen in die Gleichheit der Formen: Gemessen wird nicht, was einer kann, sondern wie genau er ins Raster passt.
         references:
-          - id: 08cf3cd3-f033-4ed0-b2f7-befd9af87360
-            chunk_id: 96b22031-e293-5839-bc67-63af1201698c
+          - id: 02dbd536-11f0-4c8b-a802-ddf72109041b
+            chunk_id: aa2d6a2a-9c39-4ee2-8f0d-553ef8fcc0ca
             chunk_type: secondary_book
-            source_id: 01f580e2-7112-57eb-bbf9-d06a1a3c46bc
+            source_id: f287d43a-5108-4e0c-baa8-5e7d3badfef7
+            relation: zeigt_gegenbild
+            relevance: 0.9
+            begruendung: "Bei Prüfungen frage man nicht, was jemand getrieben hat, sondern was er leisten kann; wie er es erworben hat, ist gleichgültig. Was man dem Durchschnittsmenschen zuliebe einrichtet, hindert den besseren Geist — Gegenbild zum Raster, das am Durchschnitt misst."
+          - id: ad93f901-b736-4628-9dfc-dcb073e6cd6a
+            chunk_id: f78afbc2-aa13-5502-b476-13408bdffb48
+            chunk_type: secondary_book
+            source_id: a0b5eee1-8219-5e8c-b674-e027750bca7a
             relation: kritisiert
-            relevance: 0.72
-            begruendung: Behandelt die Einheitsschule als staatlich erzwungenes gleiches Raster für alle Kinder und fordert Befreiung des Geisteslebens — passt zur Vermessungskritik.
+            relevance: 0.8
+            begruendung: "Die sogenannte Prüfung der Fähigen ist ein wahres Schauerbild dessen, was pädagogisch ersprießlich ist; auf äußerlich registrativem Weg will man herausbekommen, was ein Mensch an Fähigkeiten hat — kritisiert die Vermessung."
           - id: 6b52dd07-0088-4649-9a56-34aa6149a30c
             chunk_id: 7918111a-47aa-5a1b-bbdb-20e388438195
             chunk_type: book
@@ -2134,38 +2070,24 @@ felder:
       - schlagwort: Zweckbindung
         schlagsatz: Wer zahlt, bestimmt.
         kurztext: >
-          Hier fragt die Förderstelle: Passt das ins Programm? Die Mittel kommen
-          aus der Staatskasse — und mit ihnen die Bedingungen. Wer beantragt,
-          muss das Ergebnis vorher versprechen. Das Geistesleben lernt zu
-          beantragen, was bewilligt wird, statt zu tun, was nötig ist; die
-          vorauseilende Anpassung braucht keinen Zensor. Die Stiftung treibt es
-          auf die Spitze: Der Wille eines Toten wird maßgeblich. Die Förderung
-          wird zur Leine.
+          Hier fragt die Förderstelle: Passt das ins Programm? Die Mittel kommen aus der Staatskasse — und mit ihnen die Bedingungen. Wer beantragt, muss das Ergebnis vorher versprechen. Das Geistesleben lernt zu beantragen, was bewilligt wird, statt zu tun, was nötig ist; die vorauseilende Anpassung braucht keinen Zensor. Auch die Stiftung, selbst Schenkung, wird krank, wo ihr Zweck auf ewig bindet: Der Wille eines Toten wird maßgeblich. Die Förderung wird zur Leine.
         text: >
-          Hier fragt die Förderstelle: Passt das ins Programm? Die Mittel kommen
-          aus der Staatskasse — und mit ihnen die Bedingungen. Fördertöpfe,
-          Zweckbindungen, Anträge, Evaluationen, Zielvereinbarungen: Bewilligt
-          wird, was ins Programm passt, und das Programm schreibt die zahlende
-          Instanz. Wer beantragt, muss das Ergebnis vorher versprechen — Ziele,
-          Meilensteine, Wirkungsnachweis —, als ließe sich im Voraus wissen, was
-          eine Forschung findet oder ein Bild zeigt. Welche Forschung
-          förderfähig ist, welche Kunst unterstützt, welche Schule genehmigt
-          wird, entscheidet nicht das Geistesleben aus seinen eigenen
-          Notwendigkeiten, sondern die Behörde aus den ihren. So wird das
-          Geistesleben zum Antragsteller: Es lernt zu beantragen, was bewilligt
-          wird, statt zu tun, was nötig ist — und richtet sich innerlich nach
-          dem Geldgeber aus, lange bevor der eine Auflage ausspricht. Die
-          vorauseilende Anpassung ist die feinste Form der Herrschaft: Sie
-          braucht keinen Zensor mehr. Die staatlich anerkannte Stiftung treibt
-          dieses Prinzip auf die Spitze: Ein Verstorbener gibt dem Geistesleben
-          Vorschriften — ohne selbst in der lebendigen Arbeit zu stehen, ohne je
-          widerlegt werden zu können. Maßgeblich bleibt der Wille eines Toten:
-          Die Stiftungsaufsicht prüft nicht, ob gut gefördert wird, sondern ob
-          nicht zu viel Geld ausgegeben wird; sie ist nicht das Korrektiv der
-          lebendigen Arbeit, sondern der Wächter des Vermögens. So wird die
-          Förderung zur Leine: Sie ist lang genug, um Bewegung zu erlauben, und
-          kurz genug, um die Richtung zu bestimmen.
+          Hier fragt die Förderstelle: Passt das ins Programm? Die Mittel kommen aus der Staatskasse — und mit ihnen die Bedingungen. Fördertöpfe, Zweckbindungen, Anträge, Evaluationen, Zielvereinbarungen: Bewilligt wird, was ins Programm passt, und das Programm schreibt die zahlende Instanz. Wer beantragt, muss das Ergebnis vorher versprechen — Ziele, Meilensteine, Wirkungsnachweis —, als ließe sich im Voraus wissen, was eine Forschung findet oder ein Bild zeigt. Welche Forschung förderfähig ist, welche Kunst unterstützt, welche Schule genehmigt wird, entscheidet nicht das Geistesleben aus seinen eigenen Notwendigkeiten, sondern die Behörde aus den ihren. So wird das Geistesleben zum Antragsteller: Es lernt zu beantragen, was bewilligt wird, statt zu tun, was nötig ist — und richtet sich innerlich nach dem Geldgeber aus, lange bevor der eine Auflage ausspricht. Die vorauseilende Anpassung ist die feinste Form der Herrschaft: Sie braucht keinen Zensor mehr. Die Stiftung selbst ist Schenkung. Krank wird sie, wo ihr Zweck auf ewig bindet: Dann gibt ein Verstorbener dem Geistesleben Vorschriften — ohne selbst in der lebendigen Arbeit zu stehen, ohne je widerlegt werden zu können. Maßgeblich bleibt der Wille eines Toten: Die Stiftungsaufsicht prüft nicht, ob gut gefördert wird, sondern ob nicht zu viel Geld ausgegeben wird; sie ist nicht das Korrektiv der lebendigen Arbeit, sondern der Wächter des Vermögens. So wird die Förderung zur Leine: Sie ist lang genug, um Bewegung zu erlauben, und kurz genug, um die Richtung zu bestimmen.
         references:
+          - id: 2f376816-e21f-4fed-bc42-1458d0e7e98f
+            chunk_id: 1a8a3f0b-78fd-515e-85ac-d144bc010cc5
+            chunk_type: secondary_book
+            source_id: b22e8aa5-9404-5f01-aa82-358f54a8c13d
+            relation: deckt_auf
+            relevance: 0.85
+            begruendung: "Wird über die Steuer geschenkt, verschwindet es im allgemeinen Nebel des Wirtschaftens; schenkt man direkt, ist Vernunft darin — deckt auf, warum Mittel aus der Staatskasse Bedingungen mitbringen statt Vernunft."
+          - id: 27927101-13e2-4047-8962-2626c7cd7793
+            chunk_id: 7628e3e7-30ac-509e-b253-31e637ff860a
+            chunk_type: secondary_book
+            source_id: b22e8aa5-9404-5f01-aa82-358f54a8c13d
+            relation: zeigt_gegenbild
+            relevance: 0.7
+            begruendung: "Schenkungsgeld ist alles, was für die Erziehung und für Stiftungen ausgegeben wird — Gegenbild: Die Stiftung selbst ist Schenkung; krank ist erst die ewige Zweckbindung."
           - id: 26428a7b-ca05-4f92-a1f0-a51dc0374705
             chunk_id: bf9ab92e-8fe9-592b-9a37-19de20de07b0
             chunk_type: book
@@ -2205,30 +2127,9 @@ felder:
       - schlagwort: Überwachung
         schlagsatz: Wer mitgelesen wird, denkt leiser.
         kurztext: >
-          Hier fragt sich die Politik, was die Menschen unter sich denken und
-          tun — die Sicherheitsbehörde soll Antwort geben. Statt den Raum zu
-          wahren, durchleuchtet das Recht: Register, Scoring, Vorratsdaten,
-          Kameras, Hintertüren, wo es technisch geht. Gläsern der Bürger,
-          verschlossen die Macht. Mitlesen macht das Denken leiser; verboten ist
-          nichts, und doch bleibt manches ungedacht.
+          Hier fragt sich die Politik, was die Menschen unter sich denken und tun — die Sicherheitsbehörde soll Antwort geben. Statt den Raum zu wahren, durchleuchtet das Recht: Register, Scoring, Vorratsdaten, Kameras, Hintertüren, wo es technisch geht. Gläsern der Bürger, verschlossen die Macht. Mitlesen macht das Denken leiser; verboten ist nichts, und doch bleibt manches ungedacht.
         text: >
-          Hier fragt sich die Politik: Was tun und denken die Menschen, wenn sie
-          unter sich sind und ihr privates Leben leben — welche Entwicklungen
-          zeigen sich, wo staut sich Unzufriedenheit? Antwort soll die
-          Sicherheitsbehörde geben. Die Privatsphäre ist die Grenze, an der die
-          Zuständigkeit des Rechts endet — genau hier kehrt es sich um.
-          Register, Meldepflichten, Scoring, Datenabgleich,
-          Vorratsdatenspeicherung; dazu Kameraüberwachung, Trojapferde und
-          Hintertüren in der Verschlüsselung, im Computer und überall, wo sie
-          technisch möglich sind — sie öffnen das vertrauliche Wort. Was
-          schützen soll, wird durchleuchtet. Gläsern ist der Bürger,
-          verschlossen die Macht: der Staat verbirgt sich, der Einzelne nicht.
-          Das Geistesleben verliert seinen Keimraum. Ein Gedanke braucht das
-          Unbeobachtete, um zu reifen. Wer weiß, dass mitgelesen wird, denkt
-          anders — vorsichtiger, glatter, unverfänglicher. Verboten wird nichts,
-          und doch bleibt ungedacht, was sich nur im Schutz der Vertraulichkeit
-          hervorwagt. Das Recht nennt es Sicherheit — und meint Kontrolle des
-          Denkens, bevor es öffentlich wird.
+          Hier fragt sich die Politik: Was tun und denken die Menschen, wenn sie unter sich sind und ihr privates Leben leben — welche Entwicklungen zeigen sich, wo staut sich Unzufriedenheit? Antwort soll die Sicherheitsbehörde geben. Die Privatsphäre ist die Grenze, an der die Zuständigkeit des Rechts endet — genau hier kehrt es sich um. Register, Meldepflichten, Scoring, Datenabgleich, Vorratsdatenspeicherung; dazu Kameraüberwachung, Trojapferde und Hintertüren in der Verschlüsselung, im Computer und überall, wo sie technisch möglich sind — sie öffnen das vertrauliche Wort. Was schützen soll, wird durchleuchtet. Gläsern ist der Bürger, verschlossen die Macht: der Staat verbirgt sich, der Einzelne nicht. Das Geistesleben verliert seinen Keimraum. Ein Gedanke braucht das Unbeobachtete, um zu reifen. Wer weiß, dass mitgelesen wird, denkt anders — vorsichtiger, glatter, unverfänglicher. Verboten wird nichts, und doch bleibt ungedacht, was sich nur im Schutz der Vertraulichkeit hervorwagt. Das Recht nennt es Sicherheit — und meint Kontrolle des Denkens, bevor es öffentlich wird.
         references:
           - id: 11e3573e-de9d-44cc-9903-19e03cc3971c
             chunk_id: b45eca7c-d9ab-522f-a2a2-b66062799b81
@@ -2269,32 +2170,17 @@ felder:
       - schlagwort: Weisungsjustiz
         schlagsatz: Der Richter spricht, was das Amt verlangt.
         kurztext: >
-          Hier ordnet der Staat: Richter sind Amtsträger, nicht Gewählte des
-          Angeklagten. Verbeamtet, in Laufbahnen — wer unbequem urteilt, wird
-          versetzt, wer gefällig urteilt, befördert. Die Staatsanwaltschaft
-          folgt Weisungen; der Minister kann bestimmen, was verfolgt wird und
-          was liegen bleibt. Die Gesetze stehen im Buch; ob und wie sie greifen,
-          hängt von der Hierarchie ab. Nach außen wirkt das Gericht unabhängig —
-          für den Richter ist es ein Amt unter Vorgesetzten.
+          Hier ordnet der Staat: Richter sind Amtsträger, nicht von jedem vorab Gewählte. Verbeamtet, in Laufbahnen — wer unbequem urteilt, bleibt unten, wer gefällig urteilt, wird befördert. Die Staatsanwaltschaft folgt Weisungen; der Minister kann bestimmen, was verfolgt wird und was liegen bleibt. Die Gesetze stehen im Buch; ob und wie sie greifen, hängt von der Hierarchie ab. Nach außen wirkt das Gericht unabhängig — für den Richter ist es ein Amt unter Vorgesetzten.
         text: >
-          Hier ordnet der Staat: Richter sind Amtsträger, nicht Gewählte des
-          Angeklagten. Sie sind verbeamtet, durchlaufen Laufbahnen und hängen an
-          Beförderung und Versetzung. Die Staatsanwaltschaft ist
-          weisungsgebunden: Der Justizminister kann einordnen, welche Delikte
-          verfolgt werden und welche in der Schublade bleiben. Im Gerichtssaal
-          sitzt jemand in Robe — doch die Akte kommt aus der Behörde, und das
-          Urteil muss zur Karriere passen. Wer zu hart urteilt, landet in einer
-          anderen Kammer; wer gefällig urteilt, steigt. Richter werden ernannt,
-          nicht vom Betroffenen bestimmt: nach Listen, Parteinähe, Gefälligkeit
-          — nicht nach Vertrauen derer, die unter dem Urteil leben. Für den, der
-          zusieht, wirkt es wie Macht in Roben: Die Paragraphen sind öffentlich,
-          die Handhabung wechselt mit der Regierung und mit der Frage, wen man
-          gerade braucht oder loswerden will. Verhaltensregeln, an die sich alle
-          gewöhnt haben, stehen nicht zur Diskussion — sie werden durchgesetzt,
-          verschärft oder ausgesetzt, ohne dass klar wird, wer sie gerade
-          uminterpretiert. Richten wird zum Verwaltungsakt: Der Richter spricht,
-          was das Amt verlangt — und nennt das Unabhängigkeit.
+          Hier ordnet der Staat: Richter sind Amtsträger, nicht von jedem vorab Gewählte. Sie sind verbeamtet, durchlaufen Laufbahnen und hängen an Beförderung und Versetzung. Die Staatsanwaltschaft ist weisungsgebunden: Der Justizminister kann einordnen, welche Delikte verfolgt werden und welche in der Schublade bleiben. Im Gerichtssaal sitzt jemand in Robe — doch die Akte kommt aus der Behörde, und das Urteil muss zur Karriere passen. Gegen Versetzung schützt den Richter das Grundgesetz — nicht gegen die Beurteilung, an der seine Beförderung hängt: Wer unbequem urteilt, bleibt, wo er ist; wer gefällig urteilt, steigt. Richter werden ernannt, nicht vom Betroffenen bestimmt: nach Listen, Parteinähe, Gefälligkeit — nicht nach Vertrauen derer, die unter dem Urteil leben. Für den, der zusieht, wirkt es wie Macht in Roben: Die Paragraphen sind öffentlich, die Handhabung wechselt mit der Regierung und mit der Frage, wen man gerade braucht oder loswerden will. Verhaltensregeln, an die sich alle gewöhnt haben, stehen nicht zur Diskussion — sie werden durchgesetzt, verschärft oder ausgesetzt, ohne dass klar wird, wer sie gerade uminterpretiert. Richten wird zum Verwaltungsakt: Der Richter spricht, was das Amt verlangt — und nennt das Unabhängigkeit.
         references:
+          - id: 5bfd8324-7604-4368-b3df-a5cded2cc43c
+            chunk_id: e7b5c0b9-c491-5ff5-a4f1-db0b431e4320
+            chunk_type: secondary_book
+            source_id: cec61afc-bc20-5ae6-bdac-d53ef6bce0b5
+            relation: zeigt_gegenbild
+            relevance: 0.9
+            begruendung: "Der Richter ist nicht ein juristischer Bürokrat, sondern wird aus dem geistigen Organismus bestellt, nicht aus staatlichen Bedürfnissen, sondern wie man den besten Erzieher an seinen Platz bringt — Gegenbild zur Amtsjustiz."
           - id: 19f3c0b8-20d6-44f2-97f7-b7096c6fab8f
             chunk_id: 7220a6a5-17e0-564d-8e1d-45b686f698d5
             chunk_type: secondary_book
@@ -2334,38 +2220,10 @@ felder:
       - schlagwort: Zensur
         schlagsatz: Wer nicht gehört wird, verstummt.
         kurztext: >
-          Der Einwand hat seinen vorgeschriebenen Weg — und der führt im Kreis.
-          Die Beschwerde geht an die Stelle, über die sie sich beschwert; die
-          Dienstaufsicht beaufsichtigt sich selbst. Zehntausend gleiche Einwände
-          bleiben zehntausend Einzelvorgänge. Wo öffentlich kommentiert werden
-          darf, geschieht es nach Vorprüfung: Freigegeben wird, was nicht stört.
-          Das Geistesleben verliert Korrektur und Widerspruch nicht durch ein
-          Verbot, das man anklagen könnte, sondern durch Zermürbung, die keinen
-          Täter kennt.
+          Der Einwand hat seinen vorgeschriebenen Weg — und der führt im Kreis. Die Beschwerde geht an die Stelle, über die sie sich beschwert; die Dienstaufsicht beaufsichtigt sich selbst. Zehntausend gleiche Einwände bleiben zehntausend Einzelvorgänge. Wo öffentlich kommentiert werden darf, geschieht es nach Vorprüfung: Freigegeben wird, was nicht stört. Das Geistesleben verliert Korrektur und Widerspruch nicht durch ein Verbot, das man anklagen könnte, sondern durch Zermürbung, die keinen Täter kennt.
         text: >
-          Der Einwand hat seinen vorgeschriebenen Weg — und der führt im Kreis.
-          Die Beschwerde geht an die Stelle, über die sie sich beschwert; die
-          Dienstaufsicht beaufsichtigt sich selbst. Der Eingang wird bestätigt,
-          die Sache versandet — nicht durch Verbot, sondern durch Verfahren.
-          Nichts wird gesammelt, nichts bleibt sichtbar: Zehntausend gleiche
-          Einwände bleiben zehntausend Einzelvorgänge, und niemand erfährt je,
-          was viele bewegt. Wo öffentlich kommentiert werden darf, geschieht es
-          nach Vorprüfung: Freigegeben wird, was nicht stört — gelöscht, was
-          unbequem ist. Die Plattform, die jedem eine Stimme verspricht,
-          entscheidet zugleich, welche Stimmen gehört werden; der Staat setzt
-          die Regeln, der Betreiber vollzieht sie. Wer keinen Namen trägt,
-          spricht ungehört; wer einen trägt, spricht auf Bewährung. So verliert
-          das Geistesleben das, wovon es lebt — Korrektur und Widerspruch —
-          nicht durch eine Unterdrückung, die man anklagen könnte, sondern durch
-          Zermürbung, Vorprüfung und Unsichtbarkeit, die keinen Täter kennen.
+          Der Einwand hat seinen vorgeschriebenen Weg — und der führt im Kreis. Die Beschwerde geht an die Stelle, über die sie sich beschwert; die Dienstaufsicht beaufsichtigt sich selbst. Der Eingang wird bestätigt, die Sache versandet — nicht durch Verbot, sondern durch Verfahren. Nichts wird gesammelt, nichts bleibt sichtbar: Zehntausend gleiche Einwände bleiben zehntausend Einzelvorgänge, und niemand erfährt je, was viele bewegt. Wo öffentlich kommentiert werden darf, geschieht es nach Vorprüfung: Freigegeben wird, was nicht stört — gelöscht, was unbequem ist. Die Plattform, die jedem eine Stimme verspricht, entscheidet zugleich, welche Stimmen gehört werden; der Staat setzt die Regeln, der Betreiber vollzieht sie. Wer keinen Namen trägt, spricht ungehört; wer einen trägt, spricht auf Bewährung. So verliert das Geistesleben das, wovon es lebt — Korrektur und Widerspruch — nicht durch eine Unterdrückung, die man anklagen könnte, sondern durch Zermürbung, Vorprüfung und Unsichtbarkeit, die keinen Täter kennen.
         references:
-          - id: 495c12ed-bbb3-4f4c-a5d4-c66187e9acf5
-            chunk_id: 0147fe1f-06da-552e-901d-20c50abbd785
-            chunk_type: secondary_book
-            source_id: 7bfb2f42-4765-5dd8-a7c6-931ca7b9eb88
-            relation: zeigt_gegenbild
-            relevance: 0.55
-            begruendung: Fordert Entstaatlichung des Geisteslebens und freie richterliche Persönlichkeit – Gegenbild zur staatlich gelenkten, vorprüfenden Zensur.
           - id: 67ee8be9-1cfa-4cfc-b180-4ca35410ede2
             chunk_id: 7cfdc8e8-0fac-589f-b6e3-9705e1caa704
             chunk_type: secondary_book
@@ -2394,6 +2252,13 @@ felder:
             relation: zeigt_gegenbild
             relevance: 0.5
             begruendung: Fordert freies Geistesleben und gesunden Staat jenseits bürgerlicher Ordnung – Gegenbild zur zirkulären Beschwerde und Vorprüfung.
+          - id: 0b8dfdc4-985f-424a-a610-4863a4973ba8
+            chunk_id: 77c1de24-3032-53bc-9eb0-5b93caabe204
+            chunk_type: secondary_book
+            source_id: 78157acc-5d2b-5d59-8f63-36416a3d7a53
+            relation: zeigt_gegenbild
+            relevance: 0.6
+            begruendung: "Auf dem Boden des Geisteslebens hat der Einzelne zu sprechen — Gegenbild zum Einwand, der vorgeprüft, vereinzelt und zermürbt wird."
         chunk_id: 012dd8d4-6b7a-43a7-9ea9-6419a5d963bc
     chunk_id: dd8cc16a-3fd8-422c-a4be-7b0d363e1315
 
