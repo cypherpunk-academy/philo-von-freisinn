@@ -4113,13 +4113,9 @@ felder:
     pol: krank
     titel: "Das Geld kauft unser Denken"
     kurz: >
-      Im kranken Feld lebt die Wirtschaft von geistiger Arbeit, ohne sie zu
-      tragen, und bestimmt, was gedacht und gesehen wird. Wissen verschwindet im
-      Betriebsgeheimnis, gerechnet wird in Quartalen, aus der Gabe wird Kauf und Kredit. Der Mensch wird als Humankapital bestellt,
-      Geldverwalter entscheiden über geistige Arbeit, und der Mensch wird zur
-      Zielgruppe, mit der gerechnet wird.
+      Im kranken Feld lebt die Wirtschaft von geistiger Arbeit, ohne sie zu tragen, und bestimmt, was gedacht und gesehen wird. Wer pflegt, worauf alle bauen, bleibt unbezahlt; Wissen verschwindet im Betriebsgeheimnis; gerechnet wird in Quartalen; aus der Gabe wird Kauf und Kredit. Die Schule liefert Humankapital, Geldverwalter urteilen über Arbeit, in der sie nicht stehen, und der Mensch wird zur Zielgruppe, mit der gerechnet wird.
     text: |
-      Im kranken Feld Wirtschaft -> Geist versorgt die Wirtschaft das Geistesleben nicht, sie verfügt über es. Wer das Geld gibt oder verwaltet, entscheidet über Fragen, Sichtbarkeit und Ergebnis. Aus dem Strom, der geistiges Leben tragen sollte, wird eine Mautstelle.
+      Im kranken Feld Wirtschaft -> Geist versorgt die Wirtschaft das Geistesleben nicht, sie verfügt über es. Wer das Geld gibt oder verwaltet, entscheidet über Fragen, Sichtbarkeit und Ergebnis. Aus dem Strom, der geistiges Leben tragen soll, wird eine Mautstelle.
 
       Sieben Aspekte zeigen, wie das geschieht. **Überlastung:** Tausend Firmen bauen auf einer Bibliothek, die einer nachts unbezahlt pflegt; die Wirtschaft finanziert ihre eigene Zukunft nicht. **Betriebsgeheimnis:** Wissen über Chemikalien, Algorithmen und Wirkungen wird der Prüfung entzogen. **Kurzsichtigkeit:** Verlage und Plattformen entscheiden nach Rendite, was sichtbar wird; Gedanken, die länger brauchen, denkt niemand mehr. **Preisschild:** Aus der Gabe wird Kauf und Kredit; was sich nicht bezahlen lässt, bekommt einen Preis. **Humankapital:** Die Wirtschaft sagt der Schule, wen sie braucht; gebildet wird, was die Stelle verlangt. **Lenkung:** Stiftungsräte und Fördergremien urteilen über Arbeit, in der sie nicht stehen, und prüfen vor allem, ob das Geld noch da ist. **Berechnung:** Inhalte richten sich nach Quote und Werbeertrag; verkauft wird nicht dem Menschen etwas, verkauft wird er.
 
@@ -4128,59 +4124,39 @@ felder:
       - schlagwort: Überlastung
         schlagsatz: Was niemand trägt, bricht unter allen zusammen.
         kurztext: >
-          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der
-          Maintainer, auf dessen Bibliothek tausend Firmen aufbauen, pflegt sie
-          nachts — oft unbezahlt. „139 packages are looking for funding“: Das
-          Bedürfnis ist sichtbar und folgenlos. Ein erschöpfter Programmierer, ein
-          geduldiger Angreifer, am Ende eine Hintertür in Software, die auf
-          einem Großteil der Server läuft — ein Sozialproblem, das als
-          Sicherheitsproblem auftritt. Die Wirtschaft gibt nach der
-          Katastrophe, nicht wenn es gebraucht wird. Copyleft schützt den Text
-          vor Einschließung, nicht den Menschen vor Erschöpfung. Die Wirtschaft
-          finanziert ihre eigene Zukunft nicht.
+          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Maintainer, auf dessen Bibliothek tausend Firmen aufbauen, pflegt sie nachts, oft unbezahlt. „139 packages are looking for funding“: Das Bedürfnis ist sichtbar und folgenlos. Ein erschöpfter Programmierer, ein geduldiger Angreifer, am Ende eine Hintertür — ein Sozialproblem, das als Sicherheitsproblem auftritt. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Die Wirtschaft finanziert ihre eigene Zukunft nicht.
         text: >
-          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Maintainer, der nachts die Bibliothek pflegt, auf der tausend Firmen aufbauen. Die Forscherin, die unbezahlt begutachtet, was andere veröffentlichen. Der Entwickler, der seit Jahren allein eine Software wartet, die auf Millionen Geräten läuft — ohne Vertrag, ohne Rückhalt, ohne dass ihn jemand kennt. Sechzig Prozent der Maintainer, die die digitale Infrastruktur der Welt tragen, werden nicht bezahlt. Bei jedem Build meldet die Paketverwaltung etwas wie „139 packages are looking for funding" — das Bedürfnis ist perfekt sichtbar, automatisch erhoben, und folgenlos; man kann die Meldung abschalten. Mit einer gesunden Wirtschaft erhält der Geistesarbeiter das Notwendige, damit er tun kann, was sonst niemand tut. Hier erhält er nichts — und verbrennt. Was übrig bleibt, ist die Angriffsfläche: Ein erschöpfter Programmierer, ein geduldiger Angreifer, der sich über Jahre als Nachfolger aufbaut, und am Ende eine Hintertür in einer Software, die auf einem Großteil der Server der Welt läuft. Das war kein Sicherheitsproblem, das sich sozial auswirkte — es war ein Sozialproblem, das sich als Sicherheitsproblem zeigte. Es fehlt nicht an Mitteln, es fehlt an der Form, in der sie ankommen: Auch wo großzügig gegeben wird, geschieht es nach dem Schock, nach der Pandemie, nach dem Einbruch — nie vor ihm. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Selbst das Copyleft, das Urheberrecht gegen sich selbst wendet, schützt den Text vor Einschließung, nicht den Menschen vor Erschöpfung. Weitergabe ja, Lebensunterhalt nein. Am Ende finanziert die Wirtschaft ihre eigene Zukunft nicht — und merkt es erst, wenn sie zusammenbricht.
+          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Maintainer, der nachts die Bibliothek pflegt, auf der tausend Firmen aufbauen. Die Forscherin, die unbezahlt begutachtet, was andere veröffentlichen. Der Entwickler, der seit Jahren allein eine Software wartet, die auf Millionen Geräten läuft — ohne Vertrag, ohne Rückhalt, ohne dass ihn jemand kennt. Sechzig Prozent der Maintainer arbeiten nach eigener Angabe unbezahlt. Bei jedem Build meldet die Paketverwaltung etwas wie „139 packages are looking for funding“ — das Bedürfnis ist perfekt sichtbar, automatisch erhoben, und folgenlos; man kann die Meldung abschalten. In einer gesunden Wirtschaft erhält der Geistesarbeiter das Notwendige, damit er tun kann, was sonst niemand tut. Hier erhält er nichts — und verbrennt. Was übrig bleibt, ist die Angriffsfläche: Ein erschöpfter Programmierer, ein geduldiger Angreifer, der sich über Jahre als Nachfolger aufbaut, und am Ende eine Hintertür in einer Software, die auf einem Großteil der Server der Welt läuft — zufällig entdeckt, kurz bevor sie sich verbreitete. Das war kein Sicherheitsproblem, das sich sozial auswirkte — es war ein Sozialproblem, das sich als Sicherheitsproblem zeigte. Es fehlt nicht an Mitteln, es fehlt an der Form, in der sie ankommen: Auch wo großzügig gegeben wird, geschieht es nach dem Schock, nach der Pandemie, nach dem Einbruch — nie vor ihm. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Selbst das Copyleft, das Urheberrecht gegen sich selbst wendet, schützt den Text vor Einschließung, nicht den Menschen vor Erschöpfung. Weitergabe ja, Lebensunterhalt nein. Am Ende finanziert die Wirtschaft ihre eigene Zukunft nicht — und merkt es erst, wenn sie zusammenbricht.
+        references:
+          - id: 77599b6c-bad5-4b3d-875c-b9e4ccefb19f
+            chunk_id: 2b1b0271-e70e-5237-9c81-bafc693906a5
+            chunk_type: secondary_book
+            source_id: 87debe49-9fa0-53c4-b62f-a328d86fadb0
+            relation: deckt_auf
+            relevance: 0.85
+            begruendung: "Die Assoziationen werden merken, dass die freie Geistesarbeit zurückgeht, wenn zu wenig geschenkt wird — deckt auf, dass die unversorgte Geistesarbeit am fehlenden Schenkungsstrom krankt."
+          - id: 579cc43a-5df7-4d74-b45e-95be1687cee4
+            chunk_id: 9ea087b6-3333-538a-8d99-6d3b4069bb51
+            chunk_type: secondary_book
+            source_id: 745dd9aa-e73d-550c-9fa8-9fa68b2a0d23
+            relation: erlaeutert
+            relevance: 0.8
+            begruendung: "Überschüsse, die nicht an die geistigen Institutionen geschenkt werden, stauen sich in Grund und Boden; diese Schenkung muss da sein — erläutert, dass es nicht an Mitteln fehlt, sondern an der Form, in der sie ankommen."
         chunk_id: 226e679c-f7f2-4152-ad76-5dc7080a7a28
       - schlagwort: Betriebsgeheimnis
         schlagsatz: Das Dach wird zum Deckel.
         kurztext: >
-          Unternehmen entziehen Wissen der öffentlichen Prüfung, obwohl sie in
-          Leben und Denken Dritter eingreifen: Chemikalien, Algorithmen,
-          Wirkungsdaten. Das Patent zeigt wenigstens den Zaun; das
-          Geschäftsgeheimnis hält den Geist in der Dunkelkammer. Steiner nannte
-          die Technik einen durchsichtigen Kristall: Was wir selbst gebaut
-          haben, überschauen wir ganz. Proprietäre Software erzeugt die
-          Undurchsichtigkeit neu. Gesund baut die Wirtschaft die Orte des
-          Geistes und betritt sie als Gast. Hier wird der Gast zum Hausherrn und
-          schließt ab. Was niemand prüfen kann, ist keine Erkenntnis mehr,
-          sondern Behauptung mit Marktzugang.
+          Unternehmen entziehen Wissen der öffentlichen Prüfung, obwohl sie in Leben und Denken Dritter eingreifen: Chemikalien, Algorithmen, Wirkungsdaten. Das Patent zeigt wenigstens den Zaun; das Geschäftsgeheimnis hält den Geist in der Dunkelkammer. Steiner nannte die Technik einen durchsichtigen Kristall; proprietäre Software erzeugt die Undurchsichtigkeit neu. Gesund betritt die Wirtschaft die Orte des Geistes als Gast; hier wird sie zum Hausherrn und schließt ab. Was niemand prüfen kann, ist keine Erkenntnis, sondern Behauptung mit Marktzugang.
         text: >
-          Unternehmen entziehen Wissen und Verfahren der öffentlichen Prüfung,
-          obwohl sie in Leben und Denken Dritter eingreifen: Chemikalien in
-          Produkten, Algorithmen, die den öffentlichen Diskurs sortieren,
-          Sicherheits- und Wirkungsdaten. Das Patent zeigt wenigstens, was es
-          einzäunt: Man sieht den Zaun und den Baum dahinter, nur pflücken darf
-          man nicht. Doch auch hier wird das Ausschließen wertvoller als das
-          Können — Patenttrolle, Patentdickichte, Sperrpatente auf Verfahren,
-          die niemand nutzen soll. Das Geschäftsgeheimnis dagegen hält den Geist
-          in der Dunkelkammer des Betriebs gefangen. Steiner nannte die Technik
-          „einen durchsichtigen Kristall" — natürlich seelisch verstanden: Was
-          wir selbst gebaut haben, überschauen wir ganz. Proprietäre Software
-          erzeugt die Undurchsichtigkeit neu, die die Technik gerade überwunden
-          hatte. In einem gesunden sozialen Leben baut und erhält die Wirtschaft
-          die Orte des Geistes und betritt sie nur als Gast: Die Wände sind ihr
-          Werk, der Raum dazwischen ist frei. Hier wird der Gast zum Hausherrn
-          und schließt ab, was drinnen geschieht. Was niemand prüfen kann, kann
-          niemand widerlegen — und was unwiderlegbar ist, ist keine Erkenntnis
-          mehr, sondern Behauptung mit Marktzugang.
+          Unternehmen entziehen Wissen und Verfahren der öffentlichen Prüfung, obwohl sie in Leben und Denken Dritter eingreifen: Chemikalien in Produkten, Algorithmen, die den öffentlichen Diskurs sortieren, Sicherheits- und Wirkungsdaten. Das Patent zeigt wenigstens, was es einzäunt: Man sieht den Zaun und den Baum dahinter, nur pflücken darf man nicht. Doch auch hier wird das Ausschließen wertvoller als das Können — Patenttrolle, Patentdickichte, Sperrpatente auf Verfahren, die niemand nutzen soll. Das Geschäftsgeheimnis dagegen hält den Geist in der Dunkelkammer des Betriebs gefangen. Steiner nannte die Technik „einen durchsichtigen Kristall“ — natürlich seelisch verstanden: Was wir selbst gebaut haben, überschauen wir ganz. Proprietäre Software erzeugt die Undurchsichtigkeit neu, die die Technik gerade überwunden hatte. In einem gesunden sozialen Leben baut und erhält die Wirtschaft die Orte des Geistes und betritt sie nur als Gast: Die Wände sind ihr Werk, der Raum dazwischen ist frei. Hier wird der Gast zum Hausherrn und schließt ab, was drinnen geschieht. Was niemand prüfen kann, kann niemand widerlegen — und was unwiderlegbar ist, ist keine Erkenntnis mehr, sondern Behauptung mit Marktzugang.
         references:
-          - id: b4ad3eb3-1f18-46db-8377-dff9fdb7cacd
-            chunk_id: 286823df-9338-56f5-a693-d8c4b89c39f2
+          - id: 349b9834-3811-4fa2-9d20-28a597d1dcaa
+            chunk_id: 8ed5d2c9-bd1e-5f9f-8df4-9d50927e9710
             chunk_type: secondary_book
-            source_id: bf7b8b7f-ea57-5ec3-a966-f6f113c39d57
-            relation: kritisiert
-            relevance: 0.55
-            begruendung: Steiner betont, dass das Geistesleben nicht aus dem Wirtschaftsleben herausgenommen, sondern gerade darin wirksam sein soll – gegen die Verselbständigung wirtschaftlicher Macht über den Geist.
+            source_id: 05e915ef-dd78-5715-8842-fff211836034
+            relation: zeigt_gegenbild
+            relevance: 0.9
+            begruendung: "Die Welt des Technischen ist wie ein durchsichtiger Kristall, seelisch verstanden — Quelle des Steiner-Bildes und Gegenbild zur Undurchsichtigkeit, die das Geschäftsgeheimnis neu erzeugt."
           - id: 2d20e891-d5e5-47a9-a165-0446693fd2d4
             chunk_id: df7a44c2-b6b1-55e7-a2e4-d8a63d43d2c0
             chunk_type: secondary_book
@@ -4188,13 +4164,6 @@ felder:
             relation: deckt_auf
             relevance: 0.6
             begruendung: Das Wirtschaftsleben macht alles zur Ware; was nicht Ware sein darf, muss herausgenommen werden – deckt die Tendenz auf, dass wirtschaftliche Verwertungslogik den Geist der Prüfung entzieht.
-          - id: 74791687-0fae-4803-a437-a1085b878b54
-            chunk_id: 310dfc75-46af-551c-8554-d55f9bf1a402
-            chunk_type: secondary_book
-            source_id: f17e87fc-874c-58a0-b01b-11fa93dd67e1
-            relation: zeigt_gegenbild
-            relevance: 0.65
-            begruendung: Geistesleben muss aus Sach- und Fachkenntnis des Einzelnen verwaltet werden, nicht demokratisch oder wirtschaftlich – Gegenbild zur undurchsichtigen wirtschaftlichen Kontrolle des Geistes.
           - id: 30eae295-76f8-496e-ac95-4b10b3f57c07
             chunk_id: 2feb234f-4ec3-5dc9-aaf4-6d9e219a5d6e
             chunk_type: secondary_book
@@ -4213,33 +4182,17 @@ felder:
       - schlagwort: Kurzsichtigkeit
         schlagsatz: Gerechnet wird in Quartalen, nicht in Jahren.
         kurztext: >
-          Verlage, Labels, Plattformen entscheiden nach Rendite, was öffentlich
-          sichtbar wird. Das Werturteil über ein Werk fällt in der Kalkulation:
-          Was sich nicht verkauft, existiert öffentlich nicht. Gesund zeigt sich
-          Fruchtbarkeit in der freien Aufnahme; hier bewertet die Wirtschaft
-          nach jedem Quartal — Auflage, Abruf, Verweildauer. Was wie Stillstand
-          aussieht, könnte Reifung sein; die Kalkulation streicht beides. Wer
-          nicht weiß, ob er im nächsten Jahr noch arbeiten kann, denkt nicht
-          weiter, als die Förderperiode reicht. Gedanken, die länger brauchen,
-          denkt dann niemand mehr.
+          Verlage, Labels, Plattformen entscheiden nach Rendite, was öffentlich sichtbar wird. Das Werturteil über ein Werk fällt in der Kalkulation, nicht in der Begegnung. Gesund zeigt sich Fruchtbarkeit in der freien Aufnahme; hier bewertet die Wirtschaft nach jedem Quartal. Was wie Stillstand aussieht, kann Reifung sein; die Kalkulation streicht beides. Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, denkt nicht über die Förderperiode hinaus. Gedanken, die länger brauchen, denkt niemand mehr.
         text: >
-          Verlage, Labels, Plattformen und Kinoketten entscheiden nach Rendite,
-          was öffentlich sichtbar wird. Das Werturteil über ein Werk — eine
-          ureigene Sache des Geistes — fällt in der Kalkulation, nicht in der
-          Begegnung: Was sich nicht verkauft, existiert öffentlich nicht. Damit
-          maßt sich die Wirtschaft genau das Urteil an, das ihr nicht zusteht.
-          Gesund zeigt sich die Fruchtbarkeit einer Arbeit allein in der freien
-          Aufnahme durch die Menschen, die es brauchen, und die Wirtschaft
-          trägt, ohne zu bewerten, ob dieses Jahr etwas hervorgebracht wurde.
-          Hier bewertet sie nach jedem Quartal — und misst mit Maßstäben, die
-          für geistige Arbeit blind sind: Auflage, Abruf, Verweildauer. Was von
-          außen wie Stillstand aussieht, könnte innere Reifung sein; die
-          Kalkulation kann den Unterschied nicht sehen und streicht beides. Ein
-          Mensch, der im gleichen Fachgebiet arbeitet, könnte es sehen. So wird
-          aus der Muße eine Frist: Wer nicht weiß, ob er im nächsten Jahr noch
-          arbeiten kann, denkt nicht weiter, als die Förderperiode reicht. Und
-          Gedanken, die länger brauchen, denkt dann niemand mehr.
+          Verlage, Labels, Plattformen und Kinoketten entscheiden nach Rendite, was öffentlich sichtbar wird. Das Werturteil über ein Werk — eine ureigene Sache des Geistes — fällt in der Kalkulation, nicht in der Begegnung: Was sich nicht verkauft, existiert öffentlich nicht. Damit maßt sich die Wirtschaft genau das Urteil an, das ihr nicht zusteht. Gesund zeigt sich die Fruchtbarkeit einer Arbeit allein in der freien Aufnahme durch die Menschen, die es brauchen, und die Wirtschaft trägt, ohne zu bewerten, ob dieses Jahr etwas hervorgebracht wurde. Hier bewertet sie nach jedem Quartal — und misst mit Maßstäben, die für geistige Arbeit blind sind: Auflage, Abruf, Verweildauer. Was von außen wie Stillstand aussieht, kann innere Reifung sein; die Kalkulation kann den Unterschied nicht sehen und streicht beides. Wer im gleichen Fach arbeitet oder das Werk aufnimmt, kann es sehen. So wird aus der Muße eine Frist: Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, denkt nicht weiter, als die Förderperiode reicht. Und Gedanken, die länger brauchen, denkt dann niemand mehr.
         references:
+          - id: c94a3ad3-27f5-4876-97bf-603f4cc88537
+            chunk_id: 088741df-c036-5ea4-803d-292ec12f045f
+            chunk_type: secondary_book
+            source_id: 44ca666e-c4db-543c-b80e-8a6728942068
+            relation: zeigt_gegenbild
+            relevance: 0.85
+            begruendung: "Steiners Verlag druckte ein Buch erst, wenn die Leserschaft gefunden war; die Arbeit begann damit, die Sache an die Menschen heranzubringen — Gegenbild zum Urteil der Renditekalkulation vor jeder Begegnung."
           - id: 7e7fddaa-8569-4b92-ad06-cdcefbd934cf
             chunk_id: 9e1e20c6-a122-5b2f-8476-5ab422b764bf
             chunk_type: secondary_book
@@ -4247,13 +4200,6 @@ felder:
             relation: deckt_auf
             relevance: 0.72
             begruendung: Zeigt am Beispiel des zehnjährigen Malens am Bild, dass wirtschaftliche Bewertung langfristige geistige Reifung nicht erfassen kann — direkt passend zur Quartals-Kurzsichtigkeit.
-          - id: 6b08ef57-dd6d-4ee8-a690-044136831cb9
-            chunk_id: 9d913504-ed24-517b-9ccc-57f5c06e11fe
-            chunk_type: secondary_book
-            source_id: 7de804f1-3e46-5653-acba-dfbfa5018dcb
-            relation: kritisiert
-            relevance: 0.55
-            begruendung: Thematisiert, dass Begriffe und Kalkulationen nach erzieherischem/ökonomischem Nutzen statt nach Wahrheit bewertet werden — Bezug zur wirtschaftlichen Steuerung des Geisteslebens.
           - id: 4577d571-e93e-4335-9ae1-7ee95cf197a1
             chunk_id: df7a44c2-b6b1-55e7-a2e4-d8a63d43d2c0
             chunk_type: secondary_book
@@ -4279,41 +4225,9 @@ felder:
       - schlagwort: Preisschild
         schlagsatz: Aus der Gabe wird Kauf und Kredit.
         kurztext: >
-          Das Geistesleben lebt eigentlich von Schenkung; aber hier muss es
-          verkaufen und borgen. Was sich nicht bezahlen lässt, bekommt einen
-          Preis: der Unterricht die Gebühr, das Wissen die Lizenz, die
-          Forschung die Bezahlschranke — die Bibliothek kauft die Arbeit ihrer
-          eigenen Institute zurück. Kaufen braucht Knappheit: Also wird
-          verknappt, was sich beim Teilen vermehrt. An die Stelle der
-          Wertschätzung tritt die Zahlungsfähigkeit. Und Geld, das nicht
-          altert, wird nicht Geschenk, sondern Kredit: Wer mit Schulden
-          studiert, wählt das Fach, das sie tilgt. Wer nicht zahlen kann, kommt
-          nicht hinein. Aus Möglichkeit wird Zahlungspflicht.
+          Das Geistesleben lebt von Schenkung; hier muss es verkaufen und borgen. Was sich nicht bezahlen lässt, bekommt einen Preis: der Unterricht die Gebühr, das Wissen die Lizenz, die Forschung die Bezahlschranke — die Bibliothek kauft die Arbeit ihrer eigenen Institute zurück. Kaufen braucht Knappheit, also wird verknappt, was sich beim Teilen vermehrt. Geld, das nicht altert, wird nicht Geschenk, sondern Kredit: Wer mit Schulden studiert, wählt das Fach, das sie tilgt. Aus Möglichkeit wird Zahlungspflicht.
         text: >
-          Das Geistesleben lebt von Schenkung; hier muss es verkaufen und
-          borgen. Alle drei Wege der Gabe kehren sich um. Statt des Unterhalts
-          gibt es den Stücklohn: Bezahlt wird nicht der Mensch, damit er
-          arbeiten kann, sondern das gelieferte Stück — die Stunde, die Zeile,
-          der Abruf —, obwohl sich nicht aufwiegen lässt, was ein Lehrer oder
-          eine Autorin gibt. Statt der freien Schenkung gibt es den Preis: Der
-          Unterricht bekommt die Gebühr, das Wissen die Lizenz, die Forschung
-          die Bezahlschranke. Kaufen braucht Knappheit; also wird künstlich
-          verknappt, was sich beim Teilen vermehrt. Öffentlich finanzierte
-          Forschung verschwindet hinter den Schranken kommerzieller Verlage:
-          Die Gutachter arbeiten unbezahlt, und die Bibliothek kauft die Arbeit
-          ihrer eigenen Institute zurück. An die Stelle der Wertschätzung tritt
-          die Zahlungsfähigkeit — es erhält nicht, wer es braucht, sondern wer
-          zahlen kann, und die Wissenschaft ärmerer Länder arbeitet an Fragen,
-          die anderswo längst beantwortet sind. Und statt des alternden Geldes
-          gibt es Geld, das nie zum Geschenk wird. Es staut sich, sucht Anlage
-          und kommt als Kredit zurück: In den USA beginnen Millionen ihr
-          Berufsleben mit Studienschulden. Geliehenes Geld will mit Zins
-          zurück; wer mit Schulden studiert, wählt das Fach, das sie tilgt, und
-          wer mit Wagniskapital forscht, forscht auf den Verkauf hin. Die Gabe
-          beendet den Anspruch, der Kredit verlängert ihn in das Leben des
-          Empfängers hinein: Aus Möglichkeit wird Zahlungspflicht. So wird aus
-          dem Strom, der Leben trägt, eine Mautstelle: Sie erzeugt nichts, sie
-          steht im Weg und kassiert.
+          Das Geistesleben lebt von Schenkung; hier muss es verkaufen und borgen. Alle drei Wege der Gabe kehren sich um. Statt des Unterhalts gibt es den Stücklohn: Bezahlt wird nicht der Mensch, damit er arbeiten kann, sondern das gelieferte Stück — die Stunde, die Zeile, der Abruf —, obwohl sich nicht aufwiegen lässt, was ein Lehrer oder eine Autorin gibt. Statt der freien Schenkung gibt es den Preis: Der Unterricht bekommt die Gebühr, das Wissen die Lizenz, die Forschung die Bezahlschranke. Kaufen braucht Knappheit; also wird künstlich verknappt, was sich beim Teilen vermehrt. Öffentlich finanzierte Forschung verschwindet hinter den Schranken kommerzieller Verlage: Die Gutachter arbeiten unbezahlt, und die Bibliothek kauft die Arbeit ihrer eigenen Institute zurück. An die Stelle der Wertschätzung tritt die Zahlungsfähigkeit — es erhält nicht, wer es braucht, sondern wer zahlen kann, und die Wissenschaft ärmerer Länder arbeitet an Fragen, die anderswo längst beantwortet sind. Und statt des alternden Geldes gibt es Geld, das nie zum Geschenk wird. Es staut sich, sucht Anlage und kommt als Kredit zurück: In den USA beginnen Millionen ihr Berufsleben mit Studienschulden. Geliehenes Geld will mit Zins zurück; wer mit Schulden studiert, wählt das Fach, das sie tilgt, und wer mit Wagniskapital forscht, forscht auf den Verkauf hin. Die Gabe beendet den Anspruch, der Kredit verlängert ihn in das Leben des Empfängers hinein: Aus Möglichkeit wird Zahlungspflicht. So wird aus dem Strom, der Leben trägt, eine Mautstelle: Sie erzeugt nichts, sie steht im Weg und kassiert.
         references:
           - id: b0754e57-d667-4c46-9b92-847012697ab7
             chunk_id: 1a8a3f0b-78fd-515e-85ac-d144bc010cc5
@@ -4354,71 +4268,39 @@ felder:
       - schlagwort: Humankapital
         schlagsatz: Bestellt wird der Mensch — passend zur Stelle.
         kurztext: >
-          Die Wirtschaft sagt der Schule, wen sie braucht. Bildung heißt
-          Beschäftigungsfähigkeit, der Mensch Humankapital: ein Bestand, in
-          den investiert wird und der Ertrag bringen soll. Lehrpläne folgen
-          dem Arbeitsmarkt; PISA, der bekannteste Schulvergleich der Welt,
-          kommt von einer Wirtschaftsorganisation. Gefragt wird, was der Mensch
-          für die bestehende Ordnung können muss — nicht, was in ihm veranlagt
-          ist. Aus der Anlage im Menschen wird eine Anlage in den Menschen. So
-          bekommt die Wirtschaft genau die Menschen, die sie bestellt hat, und
-          keinen, der mehr mitbringt. Wer nur Bestelltes heranzieht, dem wächst
-          nichts Neues zu.
+          Die Wirtschaft sagt der Schule, wen sie braucht. Bildung heißt Beschäftigungsfähigkeit, der Mensch Humankapital: ein Bestand, in den investiert wird. Lehrpläne folgen dem Arbeitsmarkt; PISA kommt von einer Wirtschaftsorganisation. Gefragt wird, was der Mensch für die bestehende Ordnung können muss — nicht, was in ihm veranlagt ist. Aus der Anlage im Menschen wird eine Anlage in den Menschen. Die Wirtschaft bekommt genau die Menschen, die sie bestellt hat, und keinen, der mehr mitbringt.
         text: >
-          Die Wirtschaft sagt der Schule, wen sie braucht — und die Schule
-          liefert. Bildung heißt dann Beschäftigungsfähigkeit, und der Mensch
-          heißt Humankapital: ein Bestand, in den investiert wird und der
-          Ertrag bringen soll. Das Wort ist ehrlich; es sagt, was geschieht.
-          Aus der Anlage im Menschen wird eine Anlage in den Menschen. Die
-          Lehrpläne folgen dem Arbeitsmarkt, die Studiengänge den
-          Berufsbildern, die Bologna-Reform nennt Beschäftigungsfähigkeit
-          ausdrücklich als Ziel. PISA, der bekannteste Schulvergleich der
-          Welt, kommt von der OECD, einer Wirtschaftsorganisation. Fehlen
-          Fachkräfte, soll die Schule sie nachliefern; was sich nicht
-          verwerten lässt, muss sich rechtfertigen oder wird gekürzt. Steiner
-          stellt die Frage genau umgekehrt: „Nicht gefragt soll werden: Was
-          braucht der Mensch zu wissen und zu können für die soziale Ordnung,
-          die besteht; sondern: Was ist im Menschen veranlagt und was kann in
-          ihm entwickelt werden?“ Staat und Wirtschaft sollen die Menschen
-          empfangen, die das Geistesleben heranbildet — ihren Bildungsgang
-          vorschreiben sollen sie nicht. Hier schreiben sie ihn vor: Die
-          bestehende Ordnung macht aus der heranwachsenden Generation, was sie
-          braucht, und nimmt sich damit selbst die Erneuerung. Wer für die
-          Stellen von heute ausgebildet wird, findet die Aufgaben von morgen
-          nicht. Auf der gesunden Seite ist der Verzicht auf den nahen Nutzen
-          die Bedingung des fernen; hier greift die Wirtschaft nach dem nahen
-          und verliert den fernen. Sie bekommt genau die Menschen, die sie
-          bestellt hat — brauchbar, angepasst.
+          Die Wirtschaft sagt der Schule, wen sie braucht — und die Schule liefert. Bildung heißt dann Beschäftigungsfähigkeit, und der Mensch heißt Humankapital: ein Bestand, in den investiert wird und der Ertrag bringen soll. Das Wort ist ehrlich; es sagt, was geschieht. Aus der Anlage im Menschen wird eine Anlage in den Menschen. Die Lehrpläne folgen dem Arbeitsmarkt, die Studiengänge den Berufsbildern, die Bologna-Reform nennt Beschäftigungsfähigkeit ausdrücklich als Ziel. PISA, der bekannteste Schulvergleich der Welt, kommt von der OECD, einer Wirtschaftsorganisation. Fehlen Fachkräfte, soll die Schule sie nachliefern; was sich nicht verwerten lässt, muss sich rechtfertigen oder wird gekürzt. Steiner stellt die Frage genau umgekehrt: „Nicht gefragt soll werden: Was braucht der Mensch zu wissen und zu können für die soziale Ordnung, die besteht; sondern: Was ist im Menschen veranlagt und was kann in ihm entwickelt werden?“ Staat und Wirtschaft sollen die Menschen empfangen, die das Geistesleben heranbildet — ihren Bildungsgang vorschreiben sollen sie nicht. Hier schreiben sie ihn vor: Die bestehende Ordnung macht aus der heranwachsenden Generation, was sie braucht, und nimmt sich damit selbst die Erneuerung. Wer für die Stellen von heute ausgebildet wird, findet die Aufgaben von morgen nicht. Auf der gesunden Seite ist der Verzicht auf den nahen Nutzen die Bedingung des fernen; hier greift die Wirtschaft nach dem nahen und verliert den fernen. Sie bekommt genau die Menschen, die sie bestellt hat — brauchbar, angepasst.
+        references:
+          - id: 9ec345ad-588e-475d-bb3e-823f5367674c
+            chunk_id: 30416210-bfb5-50b4-9dbf-750c37dcfcb3
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: zeigt_gegenbild
+            relevance: 0.95
+            begruendung: "Nicht gefragt soll werden, was der Mensch für die bestehende soziale Ordnung wissen und können muss, sondern was in ihm veranlagt ist; sonst wird aus der heranwachsenden Generation gemacht, was die bestehende Organisation aus ihr machen will — Quelle des Steiner-Zitats."
+          - id: 33b881f4-94a5-4136-87b4-fe5976ae6b88
+            chunk_id: 4d66aa46-620a-57a9-90d6-05e52059d13e
+            chunk_type: secondary_book
+            source_id: ad8f3976-697e-56a9-a611-b6f38ac7572c
+            relation: zeigt_gegenbild
+            relevance: 0.85
+            begruendung: "Wir haben zu warten, was die neuen Kräfte ins Leben hineintragen, und dürfen sie nicht durch bestehende Gesetze oder Organisationen tyrannisieren — Gegenbild zur Schule, die nach Bestellung liefert."
         chunk_id: 8ee29c24-7d23-46f0-9031-48b09ad85a12
       - schlagwort: Lenkung
         schlagsatz: Wer das Geld verwaltet, lenkt den Geist.
         kurztext: >
-          Stiftungsräte, Fördergremien, Vergabestellen entscheiden über geistige
-          Arbeit, in der sie selbst nicht stehen. Das Urteil fällt nach
-          Antragsprosa, Wirkungsindikatoren, strategischer Passung. Gesund
-          entscheidet, wer die Sache kennt, weil er sie betreibt. In einer
-          Stiftung entscheidet, wer das Geld kennt, weil er es verwaltet. Der
-          Kapitalstock muss erhalten bleiben, also braucht es Rendite —
-          ausgeschüttet werden nur die Erträge. Die Schenkung ist der
-          nachrangige Zweck. Die Aufsicht prüft nicht, ob gut gefördert wird —
-          sie prüft, ob das Geld noch da ist.
+          Stiftungsräte, Fördergremien, Vergabestellen entscheiden über geistige Arbeit, in der sie selbst nicht stehen, nach Antragsprosa, Wirkungsindikatoren, strategischer Passung. Gesund entscheidet, wer die Sache kennt, weil er sie betreibt, und wer sie frei aufnimmt. In einer Stiftung entscheidet, wer das Geld kennt, weil er es verwaltet. Der Kapitalstock muss in der Regel erhalten bleiben; ausgeschüttet werden nur die Erträge. Die Aufsicht prüft nicht, ob gut gefördert wird — sie prüft, ob das Geld noch da ist.
         text: >
-          Stiftungsräte, Fördergremien, Vergabestellen — überall entscheiden
-          Menschen über geistige Arbeit, in der sie selbst nicht stehen. Beim
-          Humankapital, dem vorigen Aspekt, wird wenigstens offen gesagt, wen die
-          Schule liefern soll; hier wird von außen beurteilt, was förderungswürdig ist, und das
-          Urteil fällt nach Kriterien, die dem Feld fremd sind: Antragsprosa,
-          Wirkungsindikatoren, strategische Passung. Gesund entscheidet über
-          geistige Arbeit, wer selbst in ihr drinsteht — wer die Sache kennt,
-          weil er sie betreibt oder aus eigener Erfahrung kennt. In einer
-          Stiftung entscheidet, wer das Geld kennt, weil er es verwaltet. Das
-          Geld wird dabei nicht hingegeben, sondern zurückgehalten: Der
-          Kapitalstock muss erhalten bleiben, also braucht es Rendite, also muss
-          das Vermögen in ertragbringenden Verhältnissen angelegt bleiben.
-          Ausgeschüttet werden nur die Erträge — die Schenkung ist der
-          nachrangige Zweck. Die Aufsicht prüft nicht, ob gut gefördert wird —
-          sie prüft, ob das Geld noch da ist.
+          Stiftungsräte, Fördergremien, Vergabestellen — überall entscheiden Menschen über geistige Arbeit, in der sie selbst nicht stehen. Beim Humankapital, dem vorigen Aspekt, wird wenigstens offen gesagt, wen die Schule liefern soll; hier wird von außen beurteilt, was förderungswürdig ist, und das Urteil fällt nach Kriterien, die dem Feld fremd sind: Antragsprosa, Wirkungsindikatoren, strategische Passung. Gesund entscheidet über geistige Arbeit, wer selbst in ihr drinsteht — wer die Sache kennt, weil er sie betreibt oder aus eigener Erfahrung kennt —, und wer sie frei aufnimmt. In einer Stiftung entscheidet, wer das Geld kennt, weil er es verwaltet. Das Geld wird dabei nicht hingegeben, sondern zurückgehalten: In der Regel muss der Kapitalstock erhalten bleiben, also braucht es Rendite, also muss das Vermögen in ertragbringenden Verhältnissen angelegt bleiben. Ausgeschüttet werden nur die Erträge — die Schenkung ist der nachrangige Zweck. Die Aufsicht prüft nicht, ob gut gefördert wird — sie prüft, ob das Geld noch da ist.
         references:
+          - id: a772b331-1d17-45ee-84f6-5b807688085a
+            chunk_id: 310dfc75-46af-551c-8554-d55f9bf1a402
+            chunk_type: book
+            source_id: f17e87fc-874c-58a0-b01b-11fa93dd67e1
+            relation: zeigt_gegenbild
+            relevance: 0.85
+            begruendung: "Das Geistesleben muss man verwalten aus Sach- und Fachkenntnis des Einzelnen, Maßgebenden — Gegenbild zum Urteil derer, die nur das Geld kennen, weil sie es verwalten."
           - id: 5025e590-a56d-42a9-96ac-46f5f32cada0
             chunk_id: 19358885-6b0f-5590-a5be-7a1d6f8e1ef3
             chunk_type: secondary_book
@@ -4458,36 +4340,17 @@ felder:
       - schlagwort: Berechnung
         schlagsatz: Gerechnet wird mit dem Menschen, nicht für ihn.
         kurztext: >
-          Journalistische Inhalte richten sich nach Quote und Werbeumsatz, bis
-          hin zur Plattform, deren Algorithmus nach Werbeertrag sortiert. Wer
-          die Anzeigen bezahlt, bestimmt, was gesehen wird. Der Mensch ist nicht
-          mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird:
-          nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern
-          Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. Am
-          reinsten zeigt sich Brüderlichkeit, wo die Wirtschaft dem Geist gibt,
-          der nichts tauschen kann; am schärfsten ihr Fehlen, wo genau dieser
-          zur Ware gemacht wird.
+          Inhalte richten sich nach Quote und Werbeumsatz. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird. Der Mensch ist nicht mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird: nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. Wo die Wirtschaft dem Geist gibt, zeigt sich Brüderlichkeit am reinsten; wo sie ihn zur Ware macht, ihr Fehlen am schärfsten.
         text: >
-          Journalistische Inhalte richten sich nach Quote und Werbeumsatz statt
-          nach Aufklärungswert, bis hin zur Plattform, deren Algorithmus allein
-          nach Werbeertrag sortiert. „If you're not paying for it, you're not
-          the customer; you're the product being sold", schrieb Andrew Lewis
-          2010. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird — die
-          Öffentlichkeit wird zur Reichweitenware. Damit ist die tiefste Schicht
-          getroffen: Der Mensch ist nicht mehr der, für den gearbeitet wird,
-          sondern das, womit gerechnet wird. Er ist nicht Leser, sondern
-          Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht
-          ihm etwas — verkauft wird er. Und wie die Brüderlichkeit in einer
-          gesunden Wirtschaft das Fundament ist, ohne das keine Struktur trägt,
-          ist ihr Bruch hier das Fundament von Krankheiten: Die Überlastung
-          lässt ihn allein, die Kurzsichtigkeit übersieht ihn, die Lenkung
-          verfügt über ihn, das Preisschild kassiert ihn, das Humankapital bestellt ihn,
-          das Betriebsgeheimnis verbirgt ihn. Wer rechnet, sieht keinen
-          Bruder — er sieht einen Posten. Am reinsten zeigt sich Brüderlichkeit
-          dort, wo die Wirtschaft dem Geist gibt, der nichts tauschen kann; am
-          schärfsten zeigt sich ihr Fehlen dort, wo genau dieser zur Ware
-          gemacht wird.
+          Journalistische Inhalte richten sich nach Quote und Werbeumsatz statt nach Aufklärungswert, bis hin zur Plattform, deren Algorithmus allein nach Werbeertrag sortiert. „If you are not paying for it, you're not the customer; you're the product being sold“, schrieb 2010 ein Nutzer namens blue_beetle. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird — die Öffentlichkeit wird zur Reichweitenware. Damit ist die tiefste Schicht getroffen: Der Mensch ist nicht mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird. Er ist nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. Und wie die Brüderlichkeit in einer gesunden Wirtschaft das Fundament ist, ohne das keine Struktur trägt, ist ihr Bruch hier das Fundament von Krankheiten: Die Überlastung lässt ihn allein, die Kurzsichtigkeit übersieht ihn, die Lenkung verfügt über ihn, das Preisschild kassiert ihn, das Humankapital bestellt ihn, das Betriebsgeheimnis verbirgt ihn. Wer rechnet, sieht keinen Bruder — er sieht einen Posten. Am reinsten zeigt sich Brüderlichkeit dort, wo die Wirtschaft dem Geist gibt, der nichts tauschen kann; am schärfsten zeigt sich ihr Fehlen dort, wo genau dieser zur Ware gemacht wird.
         references:
+          - id: f56e9592-bd1c-4472-a239-e0046c14c7c4
+            chunk_id: 5650b2a3-3ec6-5def-9408-19617c4cddac
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: deckt_auf
+            relevance: 0.9
+            begruendung: "Der Kapitalismus ist die Macht geworden, die noch einem Rest des Menschenwesens den Charakter der Ware aufdrückt: der Arbeitskraft — deckt den Weg auf, der heute bis zur verkauften Aufmerksamkeit führt."
           - id: 7ca0906c-e223-48fa-b8f4-be38ba8188a8
             chunk_id: df7a44c2-b6b1-55e7-a2e4-d8a63d43d2c0
             chunk_type: secondary_book
@@ -4495,13 +4358,6 @@ felder:
             relation: deckt_auf
             relevance: 0.82
             begruendung: Zeigt direkt, dass das Wirtschaftsleben alles zur Ware macht und dass das, was nicht Ware sein darf, herausgenommen werden muss — genau die Diagnose, dass der Mensch zur Rechengröße/Ware wird.
-          - id: ad4bb693-c368-456d-9932-c49e573ca4c7
-            chunk_id: 7024517e-ebe5-5d0e-8501-041173fa33a8
-            chunk_type: secondary_book
-            source_id: 12ba016a-3148-55df-8a20-a5cd5a6f7723
-            relation: kritisiert
-            relevance: 0.74
-            begruendung: Thematisiert das Geld als abstrakte Substanz, an die der Geist angewendet wird — die Verschränkung von Geld und Geist, die im Aspekt als Kontrollmechanismus kritisiert wird.
           - id: 7306757f-d2f0-4102-9c44-d7cd0d0ac174
             chunk_id: 75efbee8-0017-5a3e-9b10-2f0b6cf5fd0e
             chunk_type: secondary_book
@@ -4516,13 +4372,6 @@ felder:
             relation: kritisiert
             relevance: 0.68
             begruendung: Kritisiert das unpersönliche Getriebe des Kapitalismus, in dem die Menschenleistung nicht mehr durchsichtig entgolten wird — der Mensch wird berechnet statt adressiert.
-          - id: dab9632a-bfab-4655-ae9b-7841f21b5d91
-            chunk_id: 2088b86a-5155-5a03-b581-0716cff9485f
-            chunk_type: secondary_book
-            source_id: c98c5a9c-1e03-5640-8a8b-992251d26f59
-            relation: zeigt_gegenbild
-            relevance: 0.6
-            begruendung: Kontrastiert die geistig-sittlichen Mächte mit der proletarischen Erfahrung ihres Fehlens — verweist auf das Fehlen von Brüderlichkeit, wo der Geist zur Ware wird.
         chunk_id: a4b79cab-8999-49bf-ae9d-37379d73fcc0
     chunk_id: 9be0fd9d-b3be-4948-bb9f-52bd6770843d
 
