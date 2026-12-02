@@ -2993,13 +2993,7 @@ felder:
     pol: gesund
     titel: "Die Wirtschaft trägt den Staat"
     kurz: >
-      Das Rechtsleben erzeugt keine Güter und braucht doch Menschen, Mittel und
-      Zeit. Die Wirtschaft trägt es: Sie versorgt die Menschen im Rechtsleben,
-      baut und liefert die Infrastruktur, trägt den Unterhalt derer, die nicht
-      verdienen können, sorgt über Steuermarken dafür, dass beim Kauf die
-      Ausgabensteuer entrichtet ist, führt ein verlässliches Geldsystem und
-      stellt Bürger für ihr Mitwirken frei. Über die Verwendung bestimmt sie
-      nicht: Wer zahlt, bestimmt nicht.
+      Das Rechtsleben erzeugt keine Güter und braucht doch Menschen, Mittel und Zeit. Die Wirtschaft trägt es: Sie versorgt die Menschen im Rechtsleben, baut und liefert die Infrastruktur, trägt den Unterhalt derer, die nicht verdienen können, sorgt über Steuermarken dafür, dass beim Kauf die Ausgabensteuer entrichtet ist, führt ein verlässliches Geldsystem und stellt Bürger für ihr Mitwirken frei. Über die Verwendung bestimmt sie nicht: Wer zahlt, bestimmt nicht.
     text: |
       Im gesunden Feld Wirtschaft -> Recht trägt die Wirtschaft den Staat, wie das Fundament das Haus trägt: Es entscheidet nicht, wer darin wohnt. Die Herkunft der Mittel ist wirtschaftlich, ihre Verwendung ist es nicht.
 
@@ -3010,31 +3004,24 @@ felder:
       - schlagwort: Versorgung
         schlagsatz: Das Recht erzeugt nichts — es braucht Versorgung. Persönliche Versorgung.
         kurztext: >
-          Das Wirtschaftsleben versorgt das Rechtsleben: Richter, Abgeordnete
-          und Beamte erhalten Nahrung, Wohnung und Kleidung wie jeder andere
-          Verbraucher. In den Assoziationen ist das Rechtsleben die
-          Konsumentenseite: Es bestellt, die Wirtschaft liefert — ohne Vorrecht
-          und ohne Weisung. Der Rechtsstaat wirtschaftet nicht selbst; die
-          Versorgung kommt von außen und ist kein Geschäft. Mit ihr endet der
-          Beitrag. So hält die Wirtschaft dem Recht den Rücken frei.
+          Das Wirtschaftsleben versorgt das Rechtsleben: Richter, Abgeordnete und Beamte erhalten Nahrung, Wohnung und Kleidung wie jeder andere Verbraucher. In den Assoziationen ist das Rechtsleben die Konsumentenseite: Es bestellt, die Wirtschaft liefert — ohne Vorrecht und ohne Weisung. Der Rechtsstaat wirtschaftet nicht selbst; die Versorgung kommt von außen und ist kein Geschäft. Mit ihr endet der Beitrag. So hält die Wirtschaft dem Recht den Rücken frei.
         text: >
-          Das Wirtschaftsleben versorgt das Rechtsleben: Richter, Abgeordnete
-          und Beamte erhalten Nahrung, Wohnung und Kleidung — persönlich, wie
-          jeder andere Verbraucher. Formal steht der Rechtsstaat dem
-          Wirtschaftskreislauf als Konsumorganisation gegenüber. In den
-          Assoziationen heißt das: Das Rechtsleben ist die Konsumentenseite,
-          die Wirtschaft die Produktions- und Lieferseite. Das Recht spricht den
-          Bedarf aus; die Wirtschaft antwortet mit dem, was sie hervorbringen
-          kann. Es hat kein Vorrecht und keine Weisungsbefugnis gegenüber der
-          Wirtschaft, und die Wirtschaft macht keinen Unterschied, ob ihr ein
-          Urteil gefällt. Der Rechtsstaat wirtschaftet nicht selbst. Er
-          betreibt keine eigenen Betriebe, um sich zu ernähren; als Rechtsstaat
-          hat er am Wirtschaftsleben keinen Anteil. Die Versorgung kommt darum
-          ganz von außen und ist reine Versorgung, kein Geschäft. Mit ihr endet
-          der Beitrag der Wirtschaft: Was die Versorgten leisten, gehört allein
-          dem Rechtsleben. So hält die Wirtschaft dem Recht den Rücken frei,
-          damit es sich ganz seiner Aufgabe widmet.
+          Das Wirtschaftsleben versorgt das Rechtsleben: Richter, Abgeordnete und Beamte erhalten Nahrung, Wohnung und Kleidung — persönlich, wie jeder andere Verbraucher. Formal steht der Rechtsstaat dem Wirtschaftskreislauf als Konsumorganisation gegenüber. In den Assoziationen heißt das: Das Rechtsleben ist die Konsumentenseite, die Wirtschaft die Produktions- und Lieferseite. Das Recht spricht den Bedarf aus; die Wirtschaft antwortet mit dem, was sie hervorbringen kann. Es hat kein Vorrecht und keine Weisungsbefugnis gegenüber der Wirtschaft, und die Wirtschaft macht keinen Unterschied, ob ihr ein Urteil gefällt. Der Rechtsstaat wirtschaftet nicht selbst. Er betreibt keine eigenen Betriebe, um sich zu ernähren; als Rechtsstaat hat er am Wirtschaftsleben keinen Anteil. Die Versorgung kommt darum ganz von außen und ist reine Versorgung, kein Geschäft. Mit ihr endet der Beitrag der Wirtschaft: Was die Versorgten leisten, gehört allein dem Rechtsleben. So hält die Wirtschaft dem Recht den Rücken frei, damit es sich ganz seiner Aufgabe widmet.
         references:
+          - id: a1146afc-7122-4e06-8833-e4c9149686c8
+            chunk_id: c85d6c47-f3de-5690-82f2-d26644358c92
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: begruendet
+            relevance: 0.85
+            begruendung: "Der Rechtsstaat steht dem Wirtschaftskreislauf formal als Konsumorganisation gegenüber, wie eine Konsumassoziation einer Produktionsgenossenschaft — begründet das Rechtsleben als Konsumentenseite der Versorgung."
+          - id: 44654298-03cc-4386-b222-4a875aacd040
+            chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: bestaetigt
+            relevance: 0.8
+            begruendung: "Wenn der Rechtsstaat in gar keinem Wirtschaftszweig mitwirtschaftet, schafft er nur Einrichtungen aus dem Rechtsbewusstsein — bestätigt, dass der Rechtsstaat nicht selbst wirtschaftet und versorgt wird."
           - id: 45b6f560-4e3f-4de9-a932-790786097a08
             chunk_id: 7a0cf888-b7e8-5c72-9a7d-19e8ad7fc597
             chunk_type: secondary_book
@@ -3074,41 +3061,13 @@ felder:
       - schlagwort: Infrastruktur
         schlagsatz: Das Recht entscheidet mithilfe des Geisteslebens, welche Infrastruktur gebraucht wird; die Wirtschaft liefert, was sie kann.
         kurztext: >
-          Die Wirtschaft baut und liefert, was das Rechtsleben und was alle
-          brauchen: Sachmittel für Polizei, Justiz, Verwaltung und
-          Verteidigung ebenso wie Straßen, Netze und Register. Sie liefert im
-          Rahmen von Arbeitskraft, Material und Naturgrundlage und meldet
-          ehrlich ihre Grenzen. Das Recht entscheidet mithilfe des
-          Geisteslebens, ob und wofür gebaut wird; die Wirtschaft, wie es am
-          besten geschieht. Der Auftrag ist ein Vertrag: Das Recht bestellt
-          und bindet sich.
+          Die Wirtschaft baut und liefert, was das Rechtsleben und was alle brauchen: Sachmittel für Polizei, Justiz, Verwaltung und Verteidigung ebenso wie Straßen, Netze und Register. Sie liefert im Rahmen von Arbeitskraft, Material und Naturgrundlage und meldet ehrlich ihre Grenzen. Das Recht entscheidet mithilfe des Geisteslebens, ob und wofür gebaut wird; die Wirtschaft, wie es am besten geschieht. Der Auftrag ist ein Vertrag: Das Recht bestellt und bindet sich.
         text: >
-          Die Wirtschaft stellt her, baut, betreibt und unterhält, was
-          gebraucht wird: die Sachmittel, mit denen das Rechtsleben wirkt —
-          Gebäude, Fahrzeuge, Ausrüstung und Technik für Polizei, Justiz,
-          Verwaltung und Verteidigung —, und die allgemeine Infrastruktur für
-          alle Menschen, etwa Straßen, Netze und Register. Das Recht
-          entscheidet mithilfe des Geisteslebens, welche Infrastruktur
-          gebraucht wird; die Wirtschaft liefert, was sie kann.
+          Die Wirtschaft stellt her, baut, betreibt und unterhält, was gebraucht wird: die Sachmittel, mit denen das Rechtsleben wirkt — Gebäude, Fahrzeuge, Ausrüstung und Technik für Polizei, Justiz, Verwaltung und Verteidigung —, und die allgemeine Infrastruktur für alle Menschen, etwa Straßen, Netze und Register. Das Recht entscheidet mithilfe des Geisteslebens, welche Infrastruktur gebraucht wird; die Wirtschaft liefert, was sie kann.
 
-          Wie bei der Versorgung ist das Rechtsleben in den Assoziationen die
-          Konsumentenseite: Es bestellt, was gebraucht wird; die Wirtschaft
-          antwortet als Produktions- und Lieferseite mit den Sachmitteln der
-          Sicherheit und mit dem, was als gemeinsame Aufgabe bestellt ist. Sie
-          liefert im Rahmen dessen, was an Arbeitskraft, Material und
-          Naturgrundlage tatsächlich vorhanden ist, und meldet ehrlich, wo
-          diese Grenzen liegen. Ihre Sachkenntnis betrifft die Frage, wie
-          etwas am besten gebaut wird, nicht ob es gebaut wird.
+          Wie bei der Versorgung ist das Rechtsleben in den Assoziationen die Konsumentenseite: Es bestellt, was gebraucht wird; die Wirtschaft antwortet als Produktions- und Lieferseite mit den Sachmitteln der Sicherheit und mit dem, was als gemeinsame Aufgabe bestellt ist. Sie liefert im Rahmen dessen, was an Arbeitskraft, Material und Naturgrundlage tatsächlich vorhanden ist, und meldet ehrlich, wo diese Grenzen liegen. Ihre Sachkenntnis betrifft die Frage, wie etwas am besten gebaut wird, nicht ob es gebaut wird.
 
-          Die Verantwortung ist sauber geteilt. Das Ob und Wofür bestimmt das
-          Rechtsleben unter Gleichen — jeder mündige Bürger hat daran teil —
-          mithilfe des Geisteslebens; das Wie verantwortet die Wirtschaft aus
-          eigener Kompetenz, verhandelt in ihren Assoziationen.
-          Der Auftrag ist ein Vertrag: Das Recht bestellt und bindet sich, die
-          Wirtschaft füllt die Abmachung und liefert. Über den Einsatz der
-          Mittel der Sicherheit entscheidet allein das Rechtsleben. So dient
-          die Wirtschaft dem Gemeinwesen, ohne ihm zu gehören — und das
-          Gemeinwesen empfängt, ohne selbst wirtschaften zu müssen.
+          Die Verantwortung ist sauber geteilt. Das Ob und Wofür bestimmt das Rechtsleben unter Gleichen — jeder mündige Bürger hat daran teil — mithilfe des Geisteslebens; das Wie verantwortet die Wirtschaft aus eigener Kompetenz, verhandelt in ihren Assoziationen. Der Auftrag ist ein Vertrag: Das Recht bestellt und bindet sich, die Wirtschaft füllt die Abmachung und liefert. Über den Einsatz der Mittel der Sicherheit entscheidet allein das Rechtsleben. So dient die Wirtschaft dem Gemeinwesen, ohne ihm zu gehören — und das Gemeinwesen empfängt, ohne selbst wirtschaften zu müssen.
         references:
           - id: aed49449-5f18-44b1-9843-5a9374bd5278
             chunk_id: 46db8ebd-054e-5c1e-8137-4498b1d78811
@@ -3191,37 +3150,9 @@ felder:
       - schlagwort: Unterhalt
         schlagsatz: Wer nicht verdienen kann, hat Anspruch — das Recht setzt ihn fest, die Wirtschaft trägt ihn.
         kurztext: >
-          Alte Menschen, Arbeitsunfähige, Allein-Gebliebene und Kranke haben
-          Anspruch auf Lebensunterhalt, so wie Kinder auf Schutz, Geborgenheit
-          und Sicherheit. Seine Höhe setzt das Rechtsbewusstsein fest, nicht
-          der Markt. Die Wirtschaft trägt ihn: Er ist in die Preise
-          eingerechnet und fließt als Schenkungsgeld. Die Arbeitenden haben
-          entsprechend weniger, doch dieses „Weniger“ tragen alle gleichmäßig.
-          Niemand fällt heraus, nur weil er noch nicht oder gerade nicht oder
-          nicht mehr leisten kann.
+          Alte Menschen, Arbeitsunfähige, Allein-Gebliebene und Kranke haben Anspruch auf Lebensunterhalt, so wie Kinder auf Schutz, Geborgenheit und Sicherheit. Seine Höhe setzt das Rechtsbewusstsein fest, nicht der Markt. Die Wirtschaft trägt ihn: Er ist in die Preise eingerechnet und fließt als Schenkungsgeld. Die Arbeitenden haben entsprechend weniger, doch dieses „Weniger“ tragen alle gleichmäßig. Niemand fällt heraus, nur weil er noch nicht oder gerade nicht oder nicht mehr leisten kann.
         text: >
-          Nicht jeder kann verdienen. Alte Menschen, Arbeitsunfähige,
-          Allein-Gebliebene und Kranke haben ein Recht auf Lebensunterhalt, so
-          wie Kinder ein Recht auf Schutz, Geborgenheit und Sicherheit haben.
-          Dieser Anspruch entsteht
-          nicht aus einer Leistung, die jemand vollbringt, sondern daraus, dass
-          einer Mensch ist. Darum setzt nicht der Markt seine Höhe fest,
-          sondern das Rechtsbewusstsein, in dem jeder mündige Mensch gleich
-          zählt. Es ist die ureigene Aufgabe der Wirtschaft, das zu tragen,
-          was das Recht festgelegt hat. Was den Nichtverdienenden zusteht, ist
-          in die Preise
-          eingerechnet: Einen wirklichen Wertmaßstab hat man erst, wenn alles
-          einbezogen ist, was für die aufgebracht werden muss, die nicht
-          arbeiten können. Das Geld, das so fließt, wird gegeben, ohne dass
-          etwas zurückkommt. Die
-          Arbeitenden haben von ihrer Leistung entsprechend weniger, aber
-          dieses „Weniger“ tragen alle gleichmäßig — und niemand, der nicht
-          verdienen kann, bleibt unversorgt. Davon zu unterscheiden ist, was
-          ein Erzeuger für die Seinen braucht: Das steckt schon im richtigen
-          Preis des Produkts, an dem er mitarbeitet. So verwandelt sich der
-          Überschuss der Wirtschaft in rechtliche Gewissheit: Niemand fällt
-          heraus, nur weil er noch nicht oder gerade nicht oder nicht mehr
-          leisten kann.
+          Nicht jeder kann verdienen. Alte Menschen, Arbeitsunfähige, Allein-Gebliebene und Kranke haben ein Recht auf Lebensunterhalt, so wie Kinder ein Recht auf Schutz, Geborgenheit und Sicherheit haben. Dieser Anspruch entsteht nicht aus einer Leistung, die jemand vollbringt, sondern daraus, dass einer Mensch ist. Darum setzt nicht der Markt seine Höhe fest, sondern das Rechtsbewusstsein, in dem jeder mündige Mensch gleich zählt. Es ist die ureigene Aufgabe der Wirtschaft, das zu tragen, was das Recht festgelegt hat. Was den Nichtverdienenden zusteht, ist in die Preise eingerechnet: Einen wirklichen Wertmaßstab hat man erst, wenn alles einbezogen ist, was für die aufgebracht werden muss, die nicht arbeiten können. Das Geld, das so fließt, wird gegeben, ohne dass etwas zurückkommt. Die Arbeitenden haben von ihrer Leistung entsprechend weniger, aber dieses „Weniger“ tragen alle gleichmäßig — und niemand, der nicht verdienen kann, bleibt unversorgt. Davon zu unterscheiden ist, was ein Erzeuger für die Seinen braucht: Das steckt schon im richtigen Preis des Produkts, an dem er mitarbeitet. So verwandelt sich der Überschuss der Wirtschaft in rechtliche Gewissheit: Niemand fällt heraus, nur weil er noch nicht oder gerade nicht oder nicht mehr leisten kann.
         references:
           - id: beb4fbde-ae21-4053-a9fd-5922b4563c84
             chunk_id: c5c88038-6b5d-58c5-8264-8eca9149dc8e
@@ -3276,50 +3207,24 @@ felder:
       - schlagwort: Steuer
         schlagsatz: Die Wirtschaft stellt sicher, dass jeder Steuern bezahlt.
         kurztext: >
-          Das Rechtsleben braucht Mittel aus dem Wirtschaftskreislauf. Die
-          Wirtschaft stellt sicher, dass jeder Steuern zahlt: Steuermarken
-          werden online gekauft, das Geld fließt direkt an das Rechtsleben,
-          und bei jedem Verkauf entwertet sie die vorgeschriebene Zahl an
-          Marken. Sie verwaltet kein Steuergeld, und das Recht muss dafür
-          nicht selbst in die Betriebe hineinregieren. Besteuert wird die
-          Ausgabe, nicht das Einkommen. Bedarf und Verwendung bestimmt das
-          Recht.
+          Das Rechtsleben braucht Mittel aus dem Wirtschaftskreislauf. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt: Steuermarken werden online gekauft, das Geld fließt direkt an das Rechtsleben, und bei jedem Verkauf entwertet sie die vorgeschriebene Zahl an Marken. Sie verwaltet kein Steuergeld, und das Recht muss dafür nicht selbst in die Betriebe hineinregieren. Besteuert wird die Ausgabe, nicht das Einkommen. Bedarf und Verwendung bestimmt das Recht.
         text: >
-          Das Rechtsleben braucht Mittel, die aus dem Wirtschaftskreislauf
-          kommen. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt — und
-          zwar so, dass das Recht nicht selbst in die Betriebe hineinregieren
-          muss. Steuermarken werden online gekauft, und das Geld fließt dabei
-          direkt an das Rechtsleben. Bei jedem Verkauf entwertet die
-          Wirtschaft die vorgeschriebene Zahl an Marken und sorgt so dafür,
-          dass mit jedem Geschäft die Steuer tatsächlich entrichtet ist. Sie
-          verwaltet kein Steuergeld. Besteuert wird, was wirklich
-          wirtschaftet: wenn der Einzelne ausgibt und das Geld in den Prozess
-          übergeht — auch wenn er es bei einer Bank anlegt, damit es dort für
-          den wirtschaftlichen Prozess verwendet wird. Das ist eine Art von
-          Ausgabe. Nicht besteuert wird die abstrakte Zeile im Konto, auf die
-          eine Einkommensteuer zielt. Das ist die Ausgabensteuer: Sie fließt
-          aus dem Portemonnaie des einzelnen Menschen, nicht aus Konsortien. So ist die Steuer Hingabe
-          des Kreislaufs an die Allgemeinheit, kein Parasit an ihm. Welcher
-          Steuerbedarf gilt und wofür die Mittel verwendet werden, regelt das
-          Rechtsleben unter Gleichen. Wie viel Steuer welcher Wirtschaftszweig
-          trägt, legen die Assoziationen der Wirtschaft fest. Die Wirtschaft
-          stellt sicher, dass gezahlt wird; über die Verwendung entscheidet
-          sie nicht.
+          Das Rechtsleben braucht Mittel, die aus dem Wirtschaftskreislauf kommen. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt — und zwar so, dass das Recht nicht selbst in die Betriebe hineinregieren muss. Steuermarken werden online gekauft, und das Geld fließt dabei direkt an das Rechtsleben. Bei jedem Verkauf entwertet die Wirtschaft die vorgeschriebene Zahl an Marken und sorgt so dafür, dass mit jedem Geschäft die Steuer tatsächlich entrichtet ist. Sie verwaltet kein Steuergeld. Besteuert wird, was wirklich wirtschaftet: wenn der Einzelne ausgibt und das Geld in den Prozess übergeht — auch wenn er es bei einer Bank anlegt, damit es dort für den wirtschaftlichen Prozess verwendet wird. Das ist eine Art von Ausgabe. Nicht besteuert wird die abstrakte Zeile im Konto, auf die eine Einkommensteuer zielt. Das ist die Ausgabensteuer: Sie fließt aus dem Portemonnaie des einzelnen Menschen, nicht aus Konsortien. So ist die Steuer Hingabe des Kreislaufs an die Allgemeinheit, kein Parasit an ihm. Welcher Steuerbedarf gilt und wofür die Mittel verwendet werden, regelt das Rechtsleben unter Gleichen. Wie viel Steuer welcher Wirtschaftszweig trägt, legen die Assoziationen der Wirtschaft fest. Die Wirtschaft stellt sicher, dass gezahlt wird; über die Verwendung entscheidet sie nicht.
         references:
-          - id: 73567970-4f70-49e9-8d5b-5c6d1798628d
-            chunk_id: 73567970-4f70-49e9-8d5b-5c6d1798628d
-            chunk_type: lecture
-            source_id: null
+          - id: 5cd5e35d-22cf-4d44-8f8e-1174783c4385
+            chunk_id: a8033d62-7220-51a7-ac29-b22c6298fe0a
+            chunk_type: secondary_book
+            source_id: 7879ca81-485f-5163-92c8-337d39ca904f
             relation: bestaetigt
             relevance: 0.95
             begruendung: "Zürich 25.10.1919, Abs. 57: Was wirklich wirtschaftet, gibt Mittel für die Gemeinschaft als Ausgabensteuer, niemals als Einkommensteuer."
-          - id: e0c47538-0641-4f10-9636-42c2cba867e6
-            chunk_id: e0c47538-0641-4f10-9636-42c2cba867e6
-            chunk_type: lecture
-            source_id: null
+          - id: 3e417c22-32d4-49c4-98a1-6bc4434eeb36
+            chunk_id: fbc84c2c-85e9-5231-8398-13ac1175d791
+            chunk_type: secondary_book
+            source_id: 7879ca81-485f-5163-92c8-337d39ca904f
             relation: begruendet
             relevance: 0.9
-            begruendung: "Zürich 25.10.1919, Abs. 53–54: Einkommensteuer trifft den Kontozufluss; wirtschaftlich wird Geld erst bei der Ausgabe — direkte Verbindung mit Gütern."
+            begruendung: "Zürich 25.10.1919, Abs. 54–55: Geld ist fließende Buchhaltung; wirtschaftlich wird es erst bei der Ausgabe, und auch die Anlage bei der Bank ist eine Art Ausgabe — begründet, dass die Ausgabe besteuert wird, nicht der Kontozufluss."
           - id: e459f18c-4755-564a-87bb-ef496847f601
             chunk_id: e459f18c-4755-564a-87bb-ef496847f601
             chunk_type: book
@@ -3327,62 +3232,41 @@ felder:
             relation: begruendet
             relevance: 0.78
             begruendung: "Kernpunkte, Kap. II: Rechtseinrichtungen und Lebenshaltung — im gesunden Organismus getrennte Herkunft der Mittel für das Recht."
-          - id: c85d6c47-f3de-5690-82f2-d26644358c92
+          - id: ea9ffcbf-0bf9-472a-baca-fd7b010ff257
             chunk_id: c85d6c47-f3de-5690-82f2-d26644358c92
             chunk_type: book
             source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
             relation: erlaeutert
-            relevance: 0.76
-            begruendung: "Aufsätze Dreigliederung: Rechtsstaat als Konsumorganisation dem Wirtschaftskreislauf gegenüber."
-          - id: 3dca0a78-9753-43fc-8135-b3d920b1ceeb
-            chunk_id: 3dca0a78-9753-43fc-8135-b3d920b1ceeb
-            chunk_type: book
-            source_id: null
-            relation: erlaeutert
             relevance: 0.85
-            begruendung: "Aufsätze Dreigliederung, Abs. 6: Rechtsleben regelt allgemeinen Steuerbedarf und Steuerverwendung."
-          - id: 9c733a37-face-4145-a606-0c191db6852f
-            chunk_id: 9c733a37-face-4145-a606-0c191db6852f
-            chunk_type: book
-            source_id: null
-            relation: erlaeutert
-            relevance: 0.85
-            begruendung: "Aufsätze Dreigliederung, Abs. 7: Assoziationen verteilen die Steuerforderung auf die Zweige; Rechtsstaat steht dem Kreislauf als Konsumorganisation gegenüber."
-          - id: 73d9adf0-7464-4742-be9e-8ac66a956aea
-            chunk_id: 73d9adf0-7464-4742-be9e-8ac66a956aea
-            chunk_type: lecture
-            source_id: null
-            relation: begruendet
-            relevance: 0.88
-            begruendung: "Zürich 25.10.1919, Abs. 55: Anlage bei der Bank gilt als Ausgabe; Kapital wird besteuert, wenn es produktiv wird."
-          - id: bacab0e5-f769-466c-9d35-cfa8b38ed693
-            chunk_id: bacab0e5-f769-466c-9d35-cfa8b38ed693
-            chunk_type: lecture
-            source_id: null
+            begruendung: "Aufsätze, Abs. 7: Der Rechtsstaat steht dem Wirtschaftskreislauf als Konsumorganisation gegenüber; im Rechtsleben werden Steuerbedarf und Steuerverwendung geregelt, die Verteilung der Steuerforderungen auf die Wirtschaftsgebiete obliegt den Assoziationen."
+          - id: 0deef64a-85a9-44c0-93d5-cc8bdc65082a
+            chunk_id: b2c22810-1110-514b-9798-62d75aadf71b
+            chunk_type: secondary_book
+            source_id: 7879ca81-485f-5163-92c8-337d39ca904f
             relation: erlaeutert
             relevance: 0.87
-            begruendung: "Zürich 25.10.1919, Abs. 56: Nicht indirekte oder direkte Steuer, sondern der Zeitpunkt des Übergangs in den Wirtschaftsprozess."
-          - id: b320b9ee-efcb-4a55-886f-e4e5ceea9ea5
-            chunk_id: b320b9ee-efcb-4a55-886f-e4e5ceea9ea5
+            begruendung: "Zürich 25.10.1919, Abs. 56: Nicht indirekte oder direkte Steuer, sondern Besteuerung im Augenblick des Übergangs in den Wirtschaftsprozess — Hingabe des Kreislaufs an die Allgemeinheit statt Parasit."
+          - id: 394a9fd1-39fc-4574-bb29-f0e3bcaaf8c9
+            chunk_id: 93ff1c0a-8e95-5e94-b91c-ba389c80f812
             chunk_type: book
-            source_id: null
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
             relation: begruendet
             relevance: 0.82
-            begruendung: "Kernpunkte der sozialen Frage, Kap. II, Abs. 41: Steuerrecht durch Harmonisierung der Forderungen des Rechtsbewusstseins mit denen des Wirtschaftslebens."
-          - id: ea8a70ba-305e-4c1b-a75a-4006acbc52b8
-            chunk_id: ea8a70ba-305e-4c1b-a75a-4006acbc52b8
-            chunk_type: lecture
-            source_id: null
+            begruendung: "Kernpunkte, Kap. II, Abs. 41: Was der politische Staat für seine Erhaltung fordert, wird durch das Steuerrecht aufgebracht, das sich durch Harmonisierung der Forderungen des Rechtsbewusstseins mit denen des Wirtschaftslebens ausbildet."
+          - id: bf02f725-726f-40a9-a273-2c05f239f9a8
+            chunk_id: 06e39af3-4fda-5810-8291-f39fb517e938
+            chunk_type: secondary_book
+            source_id: 7bf874e2-fa18-5049-8c46-18294b48e641
             relation: veranschaulicht
             relevance: 0.8
-            begruendung: "Stuttgart 3.5.1919, Abs. 18: Dem Staat fließt zu, was aus dem Portemonnaie des einzelnen Menschen kommt, nicht von wirtschaftlichen Gruppen."
-          - id: 5b106c55-41cf-4a81-817a-817f44fe489b
+            begruendung: "Stuttgart 03.05.1919, Abs. 18: Was dem Staat zufließt, darf nur aus dem Portemonnaie des einzelnen Menschen kommen, nicht von wirtschaftlichen Gruppen."
+          - id: 4f70c2fd-0fc0-4ca0-9980-c3c9552fa749
             chunk_id: 0e0ba24a-e7a3-5357-82fc-42ac7f8d99e9
             chunk_type: book
             source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
-            relation: erlaeutert
-            relevance: 0.55
-            begruendung: Ergänzt den Zusammenhang von Steuerrecht und Erhaltung des politischen Staates aus dem Wirtschaftsleben.
+            relation: bestaetigt
+            relevance: 0.8
+            begruendung: "Aufsätze, Abs. 6: Was der politische Staat für seine Erhaltung fordert, bringt das Steuerrecht auf, gebildet aus der Harmonisierung von Rechtsbewusstsein und Wirtschaftsleben."
           - id: dc533dc8-4805-43eb-bf3f-f59ee0bd4e28
             chunk_id: 7a0cf888-b7e8-5c72-9a7d-19e8ad7fc597
             chunk_type: secondary_book
@@ -3411,42 +3295,49 @@ felder:
             relation: erlaeutert
             relevance: 0.4
             begruendung: Erläutert, dass im wirtschaftlich Zustandegebrachten das staatlich-rechtliche Verhältnis steckt — veranschaulicht die Verschränkung von Ertrag und Recht.
+          - id: 8361b4e9-3a84-4ecc-aa8d-1718643b2377
+            chunk_id: b2489e81-d235-5e17-8a6c-64ce6154fa8d
+            chunk_type: secondary_book
+            source_id: 2097962e-459d-515e-8a2f-defcc299b6b6
+            relation: bestaetigt
+            relevance: 0.8
+            begruendung: "Steuern sind von einzelnen Menschen zu zahlen, nicht von juristischen Personen; eine Verbrauchssteuer ist nötig, denn Geld erlangt erst Bedeutung, wenn es ausgegeben wird — bestätigt die Ausgabensteuer aus dem Portemonnaie des Einzelnen."
         chunk_id: b68bb785-a81c-47f7-a2d5-c818193e1936
       - schlagwort: Geldsystem
         schlagsatz: Die Wirtschaft stellt allen ein Geldsystem zur Verfügung.
         kurztext: >
-          Die Wirtschaft führt das Geldsystem als wandernde Buchhaltung ihrer
-          Leistungen und bindet die Währung an Produktionsmittel und
-          Naturgrundlage. Im Zentrum steht der richtige Preis: Wer etwas
-          erzeugt, erhält so viel, bis er dasselbe wieder herstellen kann —
-          nicht Lohn, sondern den Anteil am Preis, den er braucht. Es gibt
-          Kaufgeld, Leihgeld und Schenkgeld. So erhält auch das Rechtsleben
-          verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen.
+          Die Wirtschaft führt das Geldsystem als wandernde Buchhaltung ihrer Leistungen und bindet die Währung an Produktionsmittel und Naturgrundlage. Im Zentrum steht der richtige Preis: Wer etwas erzeugt, erhält so viel, bis er dasselbe wieder herstellen kann — nicht Lohn, sondern den Anteil am Preis, den er braucht. Es gibt Kaufgeld, Leihgeld und Schenkgeld. So erhält auch das Rechtsleben verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen.
         text: >
-          Die Wirtschaft stellt allen ein Geldsystem zur Verfügung. Sie
-          übernimmt die Verwaltung des Geldes, die heute beim Staat liegt, und
-          führt es als wandernde Buchhaltung ihrer Leistungen. Sie bindet die
-          Währung an das, was an brauchbaren Produktionsmitteln und an
-          Naturgrundlage tatsächlich da ist, und gibt dem Geld damit festen
-          Boden. So erhält auch das Rechtsleben ein verlässliches Geld, ohne
-          selbst den Geldwert festlegen zu müssen. Im Zentrum dieses Geldsystems steht der Preis.
-          Der richtige Preis entsteht nicht durch staatliche Festsetzung und
-          nicht durch Spekulation, sondern in den Assoziationen aus dem
-          lebendigen Zusammenspiel von Erzeugung und Bedarf. Wer etwas
-          erzeugt, erhält dafür so viel, dass er seine Bedürfnisse befriedigen
-          kann, bis er dasselbe Produkt wieder hergestellt hat. Nicht der Lohn
-          für die Arbeit wird festgesetzt, sondern der Anteil am Preis, den er
-          braucht.
-          Geld berechtigt nur dazu, Waren zu bekommen — und das gilt erst,
-          wenn die Waren wirklich hergestellt und geliefert sind. Dabei sind
-          drei Arten von Geld zu unterscheiden, die qualitativ ganz
-          verschieden sind: Kaufgeld für den Verbrauch, Leihgeld für
-          Unternehmungen und Schenkgeld für das, was das freie Geistesleben
-          braucht. Nur wenn das Geld so geführt wird und im Kreislauf mit
-          Gütern verbunden bleibt — nicht als abstrakte Zeile im Konto —,
-          dient es dem Rechtsleben und bleibt Sache der Wirtschaft, nicht des
-          Staates.
+          Die Wirtschaft stellt allen ein Geldsystem zur Verfügung. Sie übernimmt die Verwaltung des Geldes, die heute beim Staat liegt, und führt es als wandernde Buchhaltung ihrer Leistungen. Sie bindet die Währung an das, was an brauchbaren Produktionsmitteln und an Naturgrundlage tatsächlich da ist, und gibt dem Geld damit festen Boden. So erhält auch das Rechtsleben ein verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen. Im Zentrum dieses Geldsystems steht der Preis. Der richtige Preis entsteht nicht durch staatliche Festsetzung und nicht durch Spekulation, sondern in den Assoziationen aus dem lebendigen Zusammenspiel von Erzeugung und Bedarf. Wer etwas erzeugt, erhält dafür so viel, dass er seine Bedürfnisse befriedigen kann, bis er dasselbe Produkt wieder hergestellt hat. Nicht der Lohn für die Arbeit wird festgesetzt, sondern der Anteil am Preis, den er braucht. Geld berechtigt nur dazu, Waren zu bekommen — und das gilt erst, wenn die Waren wirklich hergestellt und geliefert sind. Dabei sind drei Arten von Geld zu unterscheiden, die qualitativ ganz verschieden sind: Kaufgeld für den Verbrauch, Leihgeld für Unternehmungen und Schenkgeld für das, was das freie Geistesleben braucht. Nur wenn das Geld so geführt wird und im Kreislauf mit Gütern verbunden bleibt — nicht als abstrakte Zeile im Konto —, dient es dem Rechtsleben und bleibt Sache der Wirtschaft, nicht des Staates.
         references:
+          - id: abaa2d83-5224-4f64-9823-5927fba08270
+            chunk_id: 0e616c19-2469-5362-b3c3-fb700a0c913f
+            chunk_type: secondary_book
+            source_id: 4ba32799-0912-586e-a741-aa14e59f21f1
+            relation: begruendet
+            relevance: 0.95
+            begruendung: "Die einzige gesunde Währung ist die Summe der brauchbaren Produktionsmittel; auf dem Geld als fliegender Buchhaltung der Weltwirtschaft soll stehen, wie viel Arbeit an einem Naturprodukt es bedeutet — begründet die Bindung der Währung an Produktionsmittel und Naturgrundlage."
+          - id: eaf84531-69a0-4bf3-98cf-92511f9796da
+            chunk_id: f71581c3-c039-5291-972e-1bacda409793
+            chunk_type: secondary_book
+            source_id: 4ba32799-0912-586e-a741-aa14e59f21f1
+            relation: erlaeutert
+            relevance: 0.85
+            begruendung: "Geld kann nichts anderes sein als Ausdruck für die Summe der brauchbaren Produktionsmittel eines Gebiets, in erster Linie Grund und Boden — erläutert die Deckung durch Produktionsmittel und Naturgrundlage."
+          - id: 45da378d-068a-4006-9387-023c3479ac11
+            chunk_id: d806a65e-26a5-53ef-8ef6-45a7edafe20f
+            chunk_type: secondary_book
+            source_id: b9e10e3b-9f54-5e1b-8120-cea32e74f2d3
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Stellt man das Wirtschaftsleben auf sich selbst, muss man dem Staat das Geld, die Verwaltung über die Währung, abnehmen und dem Wirtschaftsleben zurückgeben — begründet, dass die Wirtschaft die Geldverwaltung übernimmt."
+          - id: bb3fc57b-322e-48b7-ad33-4d8e3a2c3aa8
+            chunk_id: 1a9531da-b106-5d89-b99e-270551768af3
+            chunk_type: secondary_book
+            source_id: b516edf9-7daf-5dcd-a783-6a235da7c744
+            relation: bestaetigt
+            relevance: 0.8
+            begruendung: "Ein Wirtschaftsleben, das nicht durch eine Rechenoperation den Preis feststellt, sondern dahin tendiert, dass er von selbst herauskommt, ist gesund — bestätigt, dass der richtige Preis in den Assoziationen entsteht."
           - id: 4b0ca8a2-a317-4766-8e8d-7ab84db584cd
             chunk_id: 6e50a938-5ba6-5a43-9078-7574485efaac
             chunk_type: secondary_book
@@ -3454,13 +3345,13 @@ felder:
             relation: veranschaulicht
             relevance: 0.6
             begruendung: Definiert Geld als Mittel gemeinsamer Wirtschaftsführung — veranschaulicht die Formel 'Geld ist Versprechen', das erst durch reale Wirtschaft eingelöst wird.
-          - id: c7ea53a5-50cb-4b66-8a6f-5cdd2fddc7f6
-            chunk_id: e0c47538-0641-4f10-9636-42c2cba867e6
-            chunk_type: lecture
-            source_id: null
+          - id: 3bdb67ec-b601-4974-89a4-c6aed8ce240e
+            chunk_id: fbc84c2c-85e9-5231-8398-13ac1175d791
+            chunk_type: secondary_book
+            source_id: 7879ca81-485f-5163-92c8-337d39ca904f
             relation: erlaeutert
-            relevance: 0.6
-            begruendung: "Zürich 25.10.1919, Abs. 53–54: Wirtschaftlich wird Geld erst bei der Ausgabe — direkte Verbindung mit Gütern; stützt, dass Geld an reale Güter gebunden ist."
+            relevance: 0.8
+            begruendung: "Zürich 25.10.1919, Abs. 54: Geld ist bloß ein Zeichen für Güter, eine fließende Buchhaltung; jedes Geldzeichen muss für irgendein Gut stehen — erläutert das Geld als wandernde Buchhaltung."
           - id: c495e097-9343-4085-b7f1-46442369958f
             chunk_id: 780897ba-0d93-5e40-b388-659ef7523174
             chunk_type: secondary_book
@@ -3468,50 +3359,35 @@ felder:
             relation: begruendet
             relevance: 0.9
             begruendung: "Nationalökonomischer Kurs, Vortrag 9: drei qualitativ verschiedene Arten von Geld — Kaufgeld, Leihgeld, Schenkungsgeld."
-          - id: aa646518-0523-468e-b551-0910a4edc549
-            chunk_id: ae65cc43-50b1-5f4c-8584-185776c6c8b2
-            chunk_type: lecture
-            source_id: null
+          - id: 30b9a017-2b6e-4d4f-993b-d92130398242
+            chunk_id: 48b902d1-b868-589e-b665-72eb3429eea7
+            chunk_type: secondary_book
+            source_id: 7879ca81-485f-5163-92c8-337d39ca904f
             relation: begruendet
             relevance: 0.9
-            begruendung: "Zürich 25.10.1919: Urzelle des Wirtschaftslebens — für das Erzeugte so viel erhalten, bis ein gleiches Produkt wieder hergestellt ist; Bestimmung der gegenseitigen Preise."
+            begruendung: "Zürich 25.10.1919, Abs. 88–89: Die Arbeit wird nicht bezahlt, sondern einem Rechtsverhältnis unterstellt; die Urzelle des Wirtschaftslebens: für das Erzeugte so viel erhalten, bis ein gleiches Produkt wieder hergestellt ist."
         chunk_id: 257a9b10-15f1-4d14-8f94-5c42a1630c06
       - schlagwort: Freistellung
         schlagsatz: Menschen aus der Wirtschaft helfen dem Recht.
         kurztext: >
-          Die Wirtschaft arbeitet so effizient, dass Menschen für
-          Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt
-          werden können, ohne ihr Auskommen zu verlieren. Sie organisiert die
-          Arbeit so, dass genug Zeit bleibt, sich zu informieren, mitzuhelfen
-          und mitzuentscheiden. Damit schafft sie die Voraussetzung, dass
-          Bürger mündig im Rechtsleben urteilen können. Denn Gesetze, die jeder
-          verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie
-          mitgestalten können.
+          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird. Die Wirtschaft arbeitet so effizient, dass sie den Ausfall trägt; niemand verliert sein Auskommen, und es bleibt genug Zeit, sich zu informieren und mitzuentscheiden. So können Bürger mündig im Rechtsleben urteilen. Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen.
         text: >
-          Die Wirtschaft arbeitet so effizient, dass Menschen für
-          Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt
-          werden können, ohne ihr Auskommen zu verlieren. Sie organisiert die
-          Arbeit so, dass genug Zeit bleibt, sich zu informieren, mitzuhelfen
-          und mitzuentscheiden. Damit schafft sie die Voraussetzung, dass
-          Bürger mündig im Rechtsleben urteilen können. Demokratie lebt nicht allein von Geld, sondern von
-          Menschen, die ihre Zeit einbringen: Abgeordnete, Schöffen,
-          Wahlhelfer, Bürger an Projekten für die Allgemeinheit. Deshalb gibt
-          die Wirtschaft hier ihre knappste Ressource ab: Arbeitszeit. Sie
-          trägt den Ausfall und hält den Arbeitsplatz offen — wer zurückkehrt,
-          findet seinen Platz im Betrieb unverändert vor. Denn Gesetze, die
-          jeder verstehen können muss, brauchen Menschen aus der Wirtschaft,
-          die sie mitgestalten können. Wie das Recht den Menschen aus dem
-          Warenverkehr
-          herausnimmt, gibt die Wirtschaft den Bürger frei: für die Zeit, in
-          der er nicht Arbeitskraft ist, sondern Rechtsgenosse unter Gleichen.
+          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird; die Wirtschaft arbeitet so effizient, dass sie den Ausfall trägt, ohne dass jemand sein Auskommen verliert. Sie richtet die Arbeit danach ein, dass genug Zeit bleibt, sich zu informieren, mitzuhelfen und mitzuentscheiden. Damit schafft sie die Voraussetzung, dass Bürger mündig im Rechtsleben urteilen können. Demokratie lebt nicht allein von Geld, sondern von Menschen, die ihre Zeit einbringen: Abgeordnete, Schöffen, Wahlhelfer, Bürger an Projekten für die Allgemeinheit. Deshalb gibt die Wirtschaft hier ihre knappste Ressource ab: Arbeitszeit. Sie trägt den Ausfall und hält den Arbeitsplatz offen — wer zurückkehrt, findet seinen Platz im Betrieb unverändert vor. Denn Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen können. Wie das Recht den Menschen aus dem Warenverkehr herausnimmt, gibt die Wirtschaft den Bürger frei: für die Zeit, in der er nicht Arbeitskraft ist, sondern Rechtsgenosse unter Gleichen.
         references:
+          - id: 7f691485-74ee-40d0-8f47-a9ee8ad5d7e6
+            chunk_id: 25a8f2b5-9cf0-5781-a40f-e672c42f311a
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: begruendet
+            relevance: 0.85
+            begruendung: "Das Arbeitsrecht (Art, Maß, Zeit der Arbeit) wird in der Rechtsgemeinschaft geregelt; über die Ausnutzung seiner Arbeitskraft entscheidet der Arbeiter als mündiger Mensch auf dem demokratischen Rechtsboden mit — begründet, dass das Recht die Freistellung festlegt und die Wirtschaft sie trägt."
           - id: 35fd88e0-b013-41fa-a0ed-9304a6e09621
             chunk_id: da5ad2b1-621a-5777-9c4a-5dd143a138a3
             chunk_type: secondary_book
             source_id: 85234f8b-3edf-5581-95bb-4e3b2d91088c
             relation: veranschaulicht
             relevance: 0.55
-            begruendung: Behandelt die Frage, ob ein per Parlamentsbeschluss verkuerzter Arbeitstag (Freistellung/Arbeitszeit) fuer die Fuehrung des Wirtschaftslebens ausreicht — direkt anschlussfaehig an das Motiv 'Die Wirtschaft gibt Arbeitszeit ab'.
+            begruendung: Behandelt die Frage, ob ein per Parlamentsbeschluss verkürzter Arbeitstag (Freistellung/Arbeitszeit) für die Führung des Wirtschaftslebens ausreicht — direkt anschlussfaehig an das Motiv 'Die Wirtschaft gibt Arbeitszeit ab'.
           - id: 23928c21-cc11-469b-a0b0-404881e77bdd
             chunk_id: d9a89773-766f-524f-a3db-426397eb0535
             chunk_type: secondary_book
@@ -3523,52 +3399,45 @@ felder:
             chunk_id: 48b902d1-b868-589e-b665-72eb3429eea7
             chunk_type: secondary_book
             source_id: 7879ca81-485f-5163-92c8-337d39ca904f
-            relation: begruendet
+            relation: begründet
             relevance: 0.5
-            begruendung: Arbeit wird einem Rechtsverhaeltnis unterstellt statt als Ware bezahlt — begruendet, warum der Buerger als Rechtsgenosse und nicht nur als Arbeitskraft zaehlt.
+            begruendung: Arbeit wird einem Rechtsverhältnis unterstellt statt als Ware bezahlt — begründet, warum der Bürger als Rechtsgenosse und nicht nur als Arbeitskraft zaehlt.
           - id: b651a4dd-c26f-49b7-b2e1-6f13be859f3a
             chunk_id: 08259cbe-2f3b-5bb2-9173-10cfe5a36ee8
             chunk_type: secondary_book
             source_id: 66ee0b14-82ba-55f8-aa48-8cc3d1e91c8a
             relation: bestaetigt
             relevance: 0.5
-            begruendung: Die menschliche Arbeitskraft muss aus dem Wirtschaftsleben heraus in den Rechtsbereich — stuetzt die These, dass die Wirtschaft ihre knappste Ressource (Arbeitszeit) an das Recht abgibt.
+            begruendung: Die menschliche Arbeitskraft muss aus dem Wirtschaftsleben heraus in den Rechtsbereich — stützt die These, dass die Wirtschaft ihre knappste Ressource (Arbeitszeit) an das Recht abgibt.
           - id: cbcb31dd-5db4-46d9-a30c-d2afe97ed67c
             chunk_id: c5b7d6aa-9b64-5a91-8e52-bf58def22128
             chunk_type: secondary_book
             source_id: e784e17d-d6f2-5f21-85bc-9f496c3271d6
             relation: erlaeutert
             relevance: 0.45
-            begruendung: Spricht von rechtlichem Boden, auf dem Abhilfe geschaffen wird, wenn Arbeitskraft nicht geleistet werden kann — beruehrt Freistellung/Ausfall und rechtliche Traegerschaft.
+            begruendung: Spricht von rechtlichem Boden, auf dem Abhilfe geschaffen wird, wenn Arbeitskraft nicht geleistet werden kann — berührt Freistellung/Ausfall und rechtliche Traegerschaft.
         chunk_id: a8fbb636-b62e-4aa6-acad-056c49f5312e
       - schlagwort: Enthaltung
         schlagsatz: Wer zahlt, bestimmt nicht.
         kurztext: >
-          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das
-          Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie
-          verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus
-          Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das
-          Recht, in dem jeder mündige Mensch gleich zählt. Die Versuchung
-          liegt in der Sache: Wer zahlt, will bestimmen. Erst diese
-          Trennung macht alle anderen Beiträge gesund. Mit ihr wird das Tragen
-          zum Dienst statt zum Deal.
+          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das Recht, in dem jeder mündige Mensch gleich zählt. Die Versuchung liegt in der Sache: Wer zahlt, will bestimmen. Erst diese Trennung macht alle anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt zum Deal.
         text: >
-          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das
-          Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie
-          verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus
-          Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das
-          Recht, in dem jeder mündige Mensch gleich zählt. Diese Enthaltung
-          ist der schwerste Beitrag der Wirtschaft, denn die Versuchung liegt
-          in der Sache: Wer zahlt, will bestimmen. Das Recht zieht
-          von außen die Grenze, dass Geld nur Waren kaufen kann; die
-          Wirtschaft hält sie von innen ein, indem sie gibt, ohne mit der Gabe
-          etwas zu erwarten. Erst diese Trennung von Zahlen und Bestimmen macht alle
-          anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt
-          zum Deal, ohne sie würde es zur Leine. Das Geld kann die Regeln
-          nicht kaufen, nach
-          denen es selbst gilt: Die Unbestechlichkeit des Rechts ist keine
-          Frage des Charakters, sondern eine Frage der Ordnung.
+          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das Recht, in dem jeder mündige Mensch gleich zählt. Diese Enthaltung ist der schwerste Beitrag der Wirtschaft, denn die Versuchung liegt in der Sache: Wer zahlt, will bestimmen. Das Recht zieht von außen die Grenze, dass Geld nur Waren kaufen kann; die Wirtschaft hält sie von innen ein, indem sie gibt, ohne mit der Gabe etwas zu erwarten. Erst diese Trennung von Zahlen und Bestimmen macht alle anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt zum Deal, ohne sie wird es zur Leine. Das Geld kann die Regeln nicht kaufen, nach denen es selbst gilt: Die Unbestechlichkeit des Rechts ist keine Frage des Charakters, sondern eine Frage der Ordnung.
         references:
+          - id: c9e1cfc4-3896-485c-8ed0-7705dfc24bce
+            chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: begruendet
+            relevance: 0.95
+            begruendung: "Können die Wirtschaftsassoziationen ihre Interessen in der Wirtschaftsorganisation vertreten, drängen sie nicht in Gesetzgebung und Verwaltung des Rechtsstaats, etwa als Bund der Landwirte oder Partei der Industriellen — begründet die Enthaltung: Wer zahlt, bestimmt nicht."
+          - id: 3472823a-3762-4621-9661-1357268a781b
+            chunk_id: de4ee892-cac4-5573-8ee0-fe1baa551236
+            chunk_type: secondary_book
+            source_id: 9a9a8330-1539-5479-becd-ace182a5ee49
+            relation: bestaetigt
+            relevance: 0.8
+            begruendung: "Das Recht reguliert das Wirtschaftsleben richtig, wenn nicht die Rechte nur verwirklichte Interessen des Wirtschaftslebens sind, wenn nicht im Reichstag der Bund der Landwirte sitzt — bestätigt die Trennung von Zahlen und Bestimmen."
           - id: 48554310-4c46-4443-b78b-0da8c4a8a7fd
             chunk_id: 7a0cf888-b7e8-5c72-9a7d-19e8ad7fc597
             chunk_type: secondary_book
