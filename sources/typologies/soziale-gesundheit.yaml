@@ -1557,46 +1557,28 @@ felder:
     pol: gesund
     titel: "Der Staat bewahrt die Freiheit des Einzelnen"
     kurz: >
-      Das Rechtsleben bestimmt keine Inhalte des Geisteslebens, es schafft den
-      äußeren Rahmen, in dem es frei ist. Es garantiert die Freiheit des
-      Denkens, den Zugang zum Wissen und gleiche Chancen zur Entfaltung. Es
-      sichert den Zufluss geschenkter Mittel, ohne über ihre Verwendung zu
-      entscheiden, schützt den inneren Raum der Arbeit und das persönliche
-      Richten. Jeder darf Ergebnisse ohne Vorprüfung kommentieren.
+      Das Rechtsleben bestimmt keine Inhalte des Geisteslebens, es schafft den äußeren Rahmen, in dem es frei ist. Es garantiert die Freiheit des Denkens, den Zugang zum Wissen und gleiche Chancen zur Entfaltung. Es sichert den Zufluss geschenkter Mittel, ohne über ihre Verwendung zu entscheiden, schützt den inneren Raum der Arbeit und das persönliche Richten. Jeder darf Ergebnisse ohne Vorprüfung kommentieren.
     text: |
       Im gesunden Feld Recht -> Geist bewahrt der Staat die Freiheit des Geisteslebens, statt es zu lenken. Er stellt diese Freiheit nicht her, er gibt sie frei: als garantiertes Recht, nicht als Privileg.
 
-      Sieben Aspekte zeigen, wie das geschieht. **Freiheit:** Das Rechtsleben schützt die innere Freiheit gegen staatliche Bevormundung und wirtschaftlichen Druck; der Lehrer findet die Inhalte in der Begegnung mit dem Kind. **Zugang:** Jeder hat Anspruch auf das Wissen, das er zum Urteilen braucht, und das Kind auf seine Bildung. **Chancen:** Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse. **Schenkung:** Geistige Arbeit wird aus Schenkung getragen; das Recht sichert den Zufluss, das Geistesleben entscheidet, wohin die Mittel fließen. **Schutzraum:** Entwurf und Austausch bleiben privat, solange nichts geteilt ist; gläsern ist der Staat, geschützt der Bürger. **Richten:** Der Angeklagte wählt seinen Richter auf Zeit, und das Recht schützt dieses Richten vor Weisung und Abhängigkeit. **Mitreden:** Jeder kann Ergebnisse kommentieren und Verbesserungen vorschlagen, ohne Vorprüfung und mit seinem Namen.
+      Sieben Aspekte zeigen, wie das geschieht. **Freiheit:** Das Rechtsleben schützt die innere Freiheit gegen staatliche Bevormundung und wirtschaftlichen Druck; der Lehrer findet die Inhalte in der Begegnung mit dem Kind. **Zugang:** Jeder hat Anspruch auf das Wissen, das er zum Urteilen braucht, und das Kind auf seine Bildung. **Chancen:** Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse. **Schenkung:** Geistige Arbeit wird aus Schenkung getragen; das Recht sichert den Zufluss, das Geistesleben entscheidet, wohin die Mittel fließen. **Schutzraum:** Entwurf und Austausch bleiben privat, solange nichts geteilt ist; gläsern ist der Staat, geschützt der Bürger. **Richten:** Jeder wählt seinen Richter auf Zeit, bevor es zu einem Fall kommt, und das Recht schützt dieses Richten vor Weisung und Abhängigkeit. **Mitreden:** Jeder kann Ergebnisse kommentieren und Verbesserungen vorschlagen, ohne Vorprüfung und mit seinem Namen.
 
       Der Gegenpol ist „Die Politik bestimmt, was wir wissen sollen“: Dort legt der Staat Inhalte fest, hält Wissen zurück und bindet seine Mittel an Bedingungen.
     aspekte:
       - schlagwort: Freiheit
         schlagsatz: Niemand greift dir ins Denken.
         kurztext: >
-          Das Rechtsleben schützt die innere Freiheit gegen staatliche
-          Bevormundung und wirtschaftlichen Druck. Es bestimmt keine Inhalte, es
-          schafft nur den äußeren Rahmen. In der Schule heißt das: Der Lehrer
-          findet die Inhalte in der Begegnung mit dem Kind. Mitbestimmen darf
-          nur, wer selbst unterrichtet. Die Freiheit des Geisteslebens ist kein
-          Privileg, sondern ein garantiertes Recht: Das Rechtsleben stellt sie
-          nicht her — es gibt sie frei.
+          Das Rechtsleben schützt die innere Freiheit gegen staatliche Bevormundung und wirtschaftlichen Druck. Es bestimmt keine Inhalte, es schafft nur den äußeren Rahmen. In der Schule heißt das: Der Lehrer findet die Inhalte in der Begegnung mit dem Kind. Mitbestimmen darf nur, wer selbst unterrichtet. Die Freiheit des Geisteslebens ist kein Privileg, sondern ein garantiertes Recht: Das Rechtsleben stellt sie nicht her — es gibt sie frei.
         text: >
-          Das Rechtsleben schützt die innere Freiheit nach zwei Seiten: gegen
-          staatliche Bevormundung und gegen wirtschaftlichen Druck. Es sorgt
-          dafür, dass keiner dem anderen seine Gedanken aufzwingt. Dabei
-          bestimmt es keine Inhalte — es schafft nur den äußeren Rahmen, in dem
-          geistige Arbeit ungehindert geschehen kann. In der Schule heißt das:
-          Die Lehrinhalte werden in der Begegnung mit den Schülern und Studenten
-          gefunden. Der Lehrer schaut das Kind an und entscheidet, was es jetzt
-          braucht; was trägt, wird weitergegeben, was nicht mehr trägt, fällt
-          weg. Über Inhalte und Methoden bestimmen nur die, die selbst
-          unterrichten und erziehen — kein Parlament, keine Behörde, niemand,
-          der einmal unterrichtet hat, es aber nicht mehr tut. Was du denkst,
-          erkennst und gestaltest, bleibt allein dir und dem freien Geistesleben
-          überlassen. So ist die Freiheit, die das Geistesleben braucht, kein
-          Privileg, das es sich selbst verleiht, sondern ein garantiertes Recht:
-          Das Rechtsleben stellt sie nicht her — es gibt sie frei.
+          Das Rechtsleben schützt die innere Freiheit nach zwei Seiten: gegen staatliche Bevormundung und gegen wirtschaftlichen Druck. Es sorgt dafür, dass keiner dem anderen seine Gedanken aufzwingt. Dabei bestimmt es keine Inhalte — es schafft nur den äußeren Rahmen, in dem geistige Arbeit ungehindert geschehen kann. In der Schule heißt das: Die Lehrinhalte werden in der Begegnung mit den Schülern und Studenten gefunden. Der Lehrer schaut das Kind an und entscheidet, was es jetzt braucht; was trägt, wird weitergegeben, was nicht mehr trägt, fällt weg. Über Inhalte und Methoden bestimmen nur die, die selbst unterrichten und erziehen — kein Parlament, keine Behörde, niemand, der einmal unterrichtet hat, es aber nicht mehr tut. Was du denkst, erkennst und gestaltest, bleibt allein dir und dem freien Geistesleben überlassen. So ist die Freiheit, die das Geistesleben braucht, kein Privileg, das es sich selbst verleiht, sondern ein garantiertes Recht: Das Rechtsleben stellt sie nicht her — es gibt sie frei.
         references:
+          - id: e29c3c7d-e728-4e54-a3e1-cf70a37a05b6
+            chunk_id: f684afc5-5105-5a62-85f6-c547ef1141ef
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: bestaetigt
+            relevance: 0.85
+            begruendung: "Verwaltung der Unterrichtsanstalten, Lehrgänge und Lehrziele werden nur von Personen besorgt, die zugleich lehren oder sonst im Geistesleben schaffen — bestätigt, dass über Inhalte nur bestimmt, wer selbst unterrichtet."
           - id: 7edce685-341c-4778-b937-9d9fa564cf1c
             chunk_id: 2568f9b5-69d5-5d81-b4eb-103fb5edaecf
             chunk_type: book
@@ -1636,29 +1618,24 @@ felder:
       - schlagwort: Zugang
         schlagsatz: Wissen ist Anspruch, nicht Entgegenkommen.
         kurztext: >
-          Das Rechtsleben garantiert jedem das Wissen, das er zum Urteilen
-          braucht: über politisches Handeln, die Herstellung der Dinge und was
-          der Staat weiß. Alles wird veröffentlicht, binnen Wochen, nicht
-          Monaten. Gesetze, Urteile, Diagnosen, Algorithmen müssen verstehbar
-          sein. Bildung ist Anspruch des Kindes: Will es in die Schule, zu
-          seinem Lehrer oder den Mitschülern, dürfen nicht einmal die Eltern das
-          verweigern. Das Recht verleiht kein Wissen, es öffnet die Tür.
+          Das Rechtsleben garantiert jedem das Wissen, das er zum Urteilen braucht: über politisches Handeln, die Herstellung der Dinge und was der Staat weiß. Alles wird veröffentlicht, binnen Wochen, nicht Monaten. Gesetze, Urteile, Diagnosen, Algorithmen müssen verstehbar sein. Bildung ist Anspruch des Kindes: Will es in die Schule, zu seinem Lehrer oder den Mitschülern, dürfen nicht einmal die Eltern das verweigern. Das Recht verleiht kein Wissen, es öffnet die Tür.
         text: >
-          Das Rechtsleben sichert den Zugang zu allen Informationen, die für ein
-          eigenes Urteil nötig sind: was die Politik im Einzelnen tut, wie die
-          Dinge produziert wurden, die man verwendet, und allgemein alles, was
-          der Staat weiß. Wo sofortige Freigabe nicht möglich ist, sind
-          Verzögerungen begrenzt — Wochen, nicht Monate. Darüber hinaus sichert
-          es die Einsicht in die Funktionsweise dessen, was das Zusammenleben
-          bestimmt: Gesetze, Urteile, Baupläne, Diagnosen, Algorithmen müssen in
-          ihrem Wirken verstehbar sein — denn was verschlossen bleibt, entzieht
-          sich der Prüfung. Auch Schule und Studium sind ein Anspruch, und zwar
-          der des Kindes selbst: Will das Kind in die Schule, zu seinem Lehrer
-          oder zu seinen Mitschülern, dann gilt dieser Anspruch, und nicht
-          einmal die Eltern dürfen ihm das verweigern. Das Recht verleiht kein
-          Wissen, es öffnet die Tür und macht sichtbar, was dahinter geschieht;
-          was aus dem Zugang wird, entscheidet das freie Geistesleben.
+          Das Rechtsleben sichert den Zugang zu allen Informationen, die für ein eigenes Urteil nötig sind: was die Politik im Einzelnen tut, wie die Dinge produziert wurden, die man verwendet, und allgemein alles, was der Staat weiß. Wo sofortige Freigabe nicht möglich ist, sind Verzögerungen begrenzt — Wochen, nicht Monate. Darüber hinaus sichert es die Einsicht in die Funktionsweise dessen, was das Zusammenleben bestimmt: Gesetze, Urteile, Baupläne, Diagnosen, Algorithmen müssen in ihrem Wirken verstehbar sein — denn was verschlossen bleibt, entzieht sich der Prüfung. Auch Schule und Studium sind ein Anspruch, und zwar der des Kindes selbst: Will das Kind in die Schule, zu seinem Lehrer oder zu seinen Mitschülern, dann gilt dieser Anspruch, und nicht einmal die Eltern dürfen ihm das verweigern. Das Recht verleiht kein Wissen, es öffnet die Tür und macht sichtbar, was dahinter geschieht; was aus dem Zugang wird, entscheidet das freie Geistesleben.
         references:
+          - id: 8860da3d-85b5-4e10-b5a3-dd2e05d23dc9
+            chunk_id: 4b48bf3b-212f-5f16-85f2-5232e1cb0e3c
+            chunk_type: secondary_book
+            source_id: 570fe13f-c959-5a86-8847-823a0206e0f2
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Besteht das Recht des Kindes auf Erziehung, kann man Eltern, die ihr Kind nicht in die Schule schicken, einen Erziehungsvormund setzen, der das Recht des Kindes vertritt — begründet, dass Bildung Anspruch des Kindes ist, den nicht einmal die Eltern verweigern dürfen."
+          - id: 97253cfa-eff8-4ca8-8b36-2dde292c0e15
+            chunk_id: 2176bc66-e07c-5b06-9869-f0495cbf91d7
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: bestaetigt
+            relevance: 0.75
+            begruendung: "Ein Organismus, der Rechte aus rein menschlichen Verhältnissen sieht: Kinder werden das Recht auf Erziehung haben — bestätigt Bildung als Rechtsanspruch."
           - id: 3aee20c5-860c-4e1f-bd61-e889d224a9e8
             chunk_id: 7918111a-47aa-5a1b-bbdb-20e388438195
             chunk_type: book
@@ -1698,29 +1675,9 @@ felder:
       - schlagwort: Chancen
         schlagsatz: Gleiche Voraussetzung für die eigene Entfaltung.
         kurztext: >
-          Das Rechtsleben sichert gleiche Chancen zu Bildung und Kultur, über
-          das ganze Leben hinweg: die eigenen Talente zu entdecken und
-          Fähigkeiten zu üben — handwerklich, künstlerisch, organisatorisch,
-          sozial. Zugang öffnet die Tür, Chancen ebnen den Weg dahinter. Die
-          Wege dürfen verschieden sein: Anerkannt wird, was einer im Werkstück,
-          im Gespräch, in der Zusammenarbeit zeigt, gleich wo er es gelernt hat.
-          Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse.
+          Das Rechtsleben sichert gleiche Chancen zu Bildung und Kultur, über das ganze Leben hinweg: die eigenen Talente zu entdecken und Fähigkeiten zu üben — handwerklich, künstlerisch, organisatorisch, sozial. Zugang öffnet die Tür, Chancen ebnen den Weg dahinter. Die Wege dürfen verschieden sein: Anerkannt wird, was einer im Werkstück, im Gespräch, in der Zusammenarbeit zeigt, gleich wo er es gelernt hat. Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse.
         text: >
-          Was im Geistesleben als Entfaltung geschieht, sichert das Rechtsleben
-          als Bedingung: gleiche Chancen zu Bildung und Kultur, über das ganze
-          Leben hinweg. Es geht darum, die eigenen Talente entdecken und die
-          eigenen Fähigkeiten üben zu können. Talente und Fähigkeiten meinen
-          dabei alle Kräfte der Seele — handwerkliche, künstlerische,
-          organisatorische, technische, soziale. Der Unterschied zum Zugang
-          liegt in der Richtung: Zugang öffnet die Tür, Chancen ebnen den Weg
-          dahinter — dass du nicht nur hineingelangst, sondern darin auch
-          vorankommst. Dieser Weg muss nicht für alle derselbe sein. Niemand
-          muss denselben Lehrgang durchlaufen, um anerkannt zu werden: Anerkannt
-          wird, was einer im Leben zeigen kann — im Werkstück, im Gespräch, in
-          der Zusammenarbeit —, gleich wo und wann er es gelernt hat. Das Recht
-          gleicht die Startbedingungen aus, nicht die Ergebnisse: Es wahrt die
-          Gleichheit der Voraussetzungen, das Geistesleben die Verschiedenheit
-          der Entfaltung.
+          Was im Geistesleben als Entfaltung geschieht, sichert das Rechtsleben als Bedingung: gleiche Chancen zu Bildung und Kultur, über das ganze Leben hinweg. Es geht darum, die eigenen Talente entdecken und die eigenen Fähigkeiten üben zu können. Talente und Fähigkeiten meinen dabei alle Kräfte der Seele — handwerkliche, künstlerische, organisatorische, technische, soziale. Der Unterschied zum Zugang liegt in der Richtung: Zugang öffnet die Tür, Chancen ebnen den Weg dahinter — dass du nicht nur hineingelangst, sondern darin auch vorankommst. Dieser Weg muss nicht für alle derselbe sein. Niemand muss denselben Lehrgang durchlaufen, um anerkannt zu werden: Anerkannt wird, was einer im Leben zeigen kann — im Werkstück, im Gespräch, in der Zusammenarbeit —, gleich wo und wann er es gelernt hat. Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse: Es wahrt die Gleichheit der Voraussetzungen, das Geistesleben die Verschiedenheit der Entfaltung.
         references:
           - id: c149e900-2822-4478-bc1d-fc640e2dc974
             chunk_id: ebf1d04e-809c-5a9f-9579-2eb3723f3eff
@@ -1757,44 +1714,42 @@ felder:
             relation: veranschaulicht
             relevance: 0.4
             begruendung: Veranschaulicht, wie freies Geistesgut gesunde Ansichten und befriedigende Arbeitsverhältnisse hervorbringt — illustriert die Ermöglichung eigener Entfaltung durch geistig-rechtliche Ordnung.
+          - id: 8ebd4bdb-64d2-4b33-8ac2-9631eb705c4f
+            chunk_id: cb412baf-01e9-5c1f-a989-058963666618
+            chunk_type: secondary_book
+            source_id: 09739c07-c342-5b38-a092-74c4d6274753
+            relation: zeigt_gegenbild
+            relevance: 0.7
+            begruendung: "„Freie Bahn dem Tüchtigen“ bleibt Phrase, wenn am Ende doch Neffe oder Geschwisterkind als der Tüchtigste gilt; ernst gemacht werden muss mit der Pflege der Begabung — Gegenbild zu Chancen, die von Herkunft statt von Fähigkeit abhängen."
         chunk_id: 7a4144e1-a3c3-4f31-9b1e-b5e7403791bd
       - schlagwort: Schenkung
         schlagsatz: Dem Fähigen wird geschenkt, bevor das Ergebnis feststeht.
         kurztext: >
-          Geistiges entsteht, bevor jemand weiß, was herauskommt; es ist nicht
-          an Bedürfnisse gebunden. Darum wird es durch Schenkung finanziert —
-          aus Überschüssen des assoziativen Wirtschaftslebens für Forschung,
-          Schule, Kunst und Heilkunst. Das Rechtsleben sichert den Zufluss,
-          nicht die Wahl. Geschenkt wird, wessen Begabung und Fähigkeit das
-          Geistesleben pflegt; das kann scheitern. Wer ohne Anlage immer wieder
-          dasselbe versucht, bekommt nicht auf Dauer Mittel. Wohin die Mittel
-          fließen, entscheidet das Geistesleben.
+          Geistiges entsteht, bevor jemand weiß, was herauskommt; es ist nicht an Bedürfnisse gebunden. Darum wird es durch Schenkung finanziert — aus Überschüssen der Wirtschaft für Forschung, Schule, Kunst und Heilkunst. Das Recht sichert den Zufluss — für die Erziehung als Recht des Kindes. Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben pflegt; das kann scheitern. Wer ohne Anlage dasselbe immer wieder versucht, bekommt nicht auf Dauer Mittel. Wohin die Mittel fließen, entscheidet das Geistesleben.
         text: >
-          Bildung und Kultur sind dem Markt entzogen. Geistiges entsteht, bevor
-          jemand weiß, was herauskommt. Es zielt auf ein Bedürfnis, aber wer
-          weiß, ob es trifft. Darum ist Schenkung die dem gemäße Finanzierung:
-          aus Überschüssen des assoziativen Wirtschaftslebens in Forschung,
-          Schule, Kunst, Heilkunst. Das Rechtsleben sichert den Mittelzufluss.
-          Schenkung ist keine Gnade, sondern Notwendigkeit — damit Überschüsse
-          nicht in Grund und Boden stauen, sondern dem Geistesleben zufließen.
-          Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben erkennt
-          — nicht jedem gleich viel, sondern dem, dessen Anlage Fachgenossen
-          beurteilen. Das kann scheitern, solange das Ergebnis offen ist. Wer
-          ohne Anlage immer wieder dasselbe versucht, erhält nicht auf Dauer:
-          Prüfung am Werk und am Urteil der Fachgenossen, nicht an Paragraphen.
-          Recht sichert Überschuss und öffnet Zufluss; wer empfängt und wofür,
-          ist keine demokratische Rechtsfrage — nur das sachverständige
-          Geistesleben entscheidet. Wie das fertige Gesetz vom Geist ins Recht
-          geht, fließen Mittel vom Recht ins Geistesleben — das Rechtsleben
-          bestimmt nur, dass es fließen soll, nicht wohin.
+          Bildung und Kultur sind dem Markt entzogen. Geistiges entsteht, bevor jemand weiß, was herauskommt. Es zielt auf ein Bedürfnis, aber wer weiß, ob es trifft. Darum ist Schenkung die dem gemäße Finanzierung: aus Überschüssen des assoziativen Wirtschaftslebens in Forschung, Schule, Kunst, Heilkunst. Für die Erziehung sichert das Recht den Zufluss, weil das Kind ein Recht darauf hat; für Forschung, Kunst und Heilkunst sichert es, dass frei geschenkt werden kann — direkt und mit Vernunft, nicht im Nebel der Steuer. Schenkung ist keine Gnade, sondern Notwendigkeit — damit Überschüsse nicht in Grund und Boden stauen, sondern dem Geistesleben zufließen. Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben erkennt — nicht jedem gleich viel, sondern dem, dessen Anlage Fachgenossen beurteilen. Das kann scheitern, solange das Ergebnis offen ist. Wer ohne Anlage immer wieder dasselbe versucht, erhält nicht auf Dauer: Prüfung am Werk und am Urteil der Fachgenossen, nicht an Paragraphen. Recht sichert Überschuss und öffnet Zufluss; wer empfängt und wofür, ist keine demokratische Rechtsfrage — nur das sachverständige Geistesleben entscheidet. Wie das Gesetz mit seinen Reglern vom Geist ins Recht geht, fließen Mittel vom Recht ins Geistesleben — das Rechtsleben bestimmt nur, dass es fließen soll, nicht wohin.
         references:
-          - id: ca50d8da-28c9-4577-be03-2dbb63e9e6b1
-            chunk_id: b048aa30-7ce2-51f7-8700-9579f5debff4
+          - id: 6f5e4e86-ab22-401d-8388-8f72e057a56f
+            chunk_id: 7628e3e7-30ac-509e-b253-31e637ff860a
+            chunk_type: secondary_book
+            source_id: b22e8aa5-9404-5f01-aa82-358f54a8c13d
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Schenkungsgeld ist alles, was für die Erziehung ausgegeben wird, und alles, was verhindert, dass sich Kapital auf Grund und Boden staut — begründet Schenkung als Notwendigkeit, damit Überschüsse dem Geistesleben zufließen."
+          - id: da7b19ab-f319-4586-b281-619ece114e61
+            chunk_id: c5c88038-6b5d-58c5-8264-8eca9149dc8e
             chunk_type: book
             source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: begruendet
+            relevance: 0.85
+            begruendung: "Kinder haben das Recht auf Erziehung; was dafür zufließt, ergibt sich aus dem Rechtsbewusstsein, und das Wirtschaftsleben wird davon abhängig — begründet, dass das Recht den Zufluss für die Erziehung sichert."
+          - id: d0dc0cea-e97d-4eb8-b147-8beb023f575e
+            chunk_id: 1a8a3f0b-78fd-515e-85ac-d144bc010cc5
+            chunk_type: secondary_book
+            source_id: b22e8aa5-9404-5f01-aa82-358f54a8c13d
             relation: erlaeutert
-            relevance: 0.72
-            begruendung: Belegt den Zufluss vom selbstverwalteten geistigen Organismus zu Staat und Wirtschaft, was die Schenkungslogik (Mittel fließen aus dem Geistesleben) stützt.
+            relevance: 0.75
+            begruendung: "Wird über die Steuer geschenkt, verschwindet es im allgemeinen Nebel des Wirtschaftens; schenkt man direkt, ist Vernunft darin — erläutert, warum das Recht die freie, direkte Schenkung ermöglicht, statt selbst zu verteilen."
           - id: 2b7d07a5-7e63-452e-8c20-d410ec76a3f9
             chunk_id: 69a1572a-67a9-59a1-9c13-03d1afa2411b
             chunk_type: secondary_book
@@ -1827,33 +1782,9 @@ felder:
       - schlagwort: Schutzraum
         schlagsatz: Was reift, braucht Ruhe.
         kurztext: >
-          Das Rechtsleben schützt den inneren Raum der heutigen Arbeit: Entwurf,
-          KI-Dialog und Austausch, solange nichts geteilt ist. Privatsphäre ist
-          nicht Ausnahme von der Offenheit, sondern ihr notwendiges Gegenstück.
-          Gläsern ist der Staat, geschützt der Bürger — niemand darf mitlesen
-          oder auswerten. Öffentlich wird erst, was jemand einbringt; das Denken
-          davor gehört ihm allein.
+          Das Rechtsleben schützt den inneren Raum der heutigen Arbeit: Entwurf, KI-Dialog und Austausch, solange nichts geteilt ist. Privatsphäre ist nicht Ausnahme von der Offenheit, sondern ihr notwendiges Gegenstück. Gläsern ist der Staat, geschützt der Bürger — niemand darf mitlesen oder auswerten. Öffentlich wird erst, was jemand einbringt; das Denken davor gehört ihm allein.
         text: >
-          Das Rechtsleben schützt den inneren Raum des Einzelnen — dort, wo
-          heute gedacht und gearbeitet wird: beim Entwerfen Notiz, Skizze und
-          Entwurf in der Cloud; beim Erarbeiten mit KI der Dialog, bevor sein
-          Ergebnis veröffentlicht wird; beim schriftlichen Austausch private
-          Mail und Messenger-Thread, die noch nicht geteilt sind; beim
-          unmittelbaren Gespräch das Wort unter Beteiligten ohne Mitschreiben.
-          Privatsphäre ist keine Ausnahme von der Offenheit, sondern ihr
-          notwendiges Gegenstück — die Grenze, an der die Zuständigkeit des
-          Rechts nach innen endet. Gläsern ist der Staat, geschützt der Bürger:
-          Das Recht sorgt dafür, dass niemand mitliest, mithört, aufzeichnet
-          oder aus Metadaten Rückschlüsse zieht, was nicht für andere bestimmt
-          ist. Verschlüsselung, Kommunikationsgeheimnis und Vertraulichkeit sind
-          keine Zugeständnisse, sondern Rechte, die das Geistesleben braucht,
-          weil ein Gedanke das Unbeobachtete braucht, um zu reifen. Wo der
-          Zugang alles Öffentliche öffnet, wahrt der Schutzraum alles, was noch
-          nicht öffentlich ist — und umgekehrt: Ohne Schutzraum würde die
-          Offenheit zur Durchleuchtung. Die Grenze liegt dort, wo etwas
-          öffentlich wird: Erst wer seinen Beitrag einbringt, tritt ins Offene;
-          das Denken davor gehört ihm allein. So gibt das Recht dem Geistesleben
-          nicht Ruhe als Gnade, sondern Ruhe als Bedingung.
+          Das Rechtsleben schützt den inneren Raum des Einzelnen — dort, wo heute gedacht und gearbeitet wird: beim Entwerfen Notiz, Skizze und Entwurf in der Cloud; beim Erarbeiten mit KI der Dialog, bevor sein Ergebnis veröffentlicht wird; beim schriftlichen Austausch private Mail und Messenger-Thread, die noch nicht geteilt sind; beim unmittelbaren Gespräch das Wort unter Beteiligten ohne Mitschreiben. Privatsphäre ist keine Ausnahme von der Offenheit, sondern ihr notwendiges Gegenstück — die Grenze, an der die Zuständigkeit des Rechts nach innen endet. Gläsern ist der Staat, geschützt der Bürger: Das Recht sorgt dafür, dass niemand mitliest, mithört, aufzeichnet oder aus Metadaten Rückschlüsse zieht, was nicht für andere bestimmt ist. Verschlüsselung, Kommunikationsgeheimnis und Vertraulichkeit sind keine Zugeständnisse, sondern Rechte, die das Geistesleben braucht, weil ein Gedanke das Unbeobachtete braucht, um zu reifen. Wo der Zugang alles Öffentliche öffnet, wahrt der Schutzraum alles, was noch nicht öffentlich ist — und umgekehrt: Ohne Schutzraum würde die Offenheit zur Durchleuchtung. Die Grenze liegt dort, wo etwas öffentlich wird: Erst wer seinen Beitrag einbringt, tritt ins Offene; das Denken davor gehört ihm allein. So gibt das Recht dem Geistesleben nicht Ruhe als Gnade, sondern Ruhe als Bedingung.
         references:
           - id: cd7f2815-eebf-447b-9db7-bb94d2e6e0f8
             chunk_id: c1dd277f-8883-578a-933e-a55ffeaef11f
@@ -1894,33 +1825,17 @@ felder:
       - schlagwort: Richten
         schlagsatz: Persönliches Richten ohne Vorgabe.
         kurztext: >
-          Der Richter wird vom Angeklagten für eine bestimmte Zeit gewählt —
-          noch vor der Anklage, aus Sachkenntnis und persönlicher Kenntnis. Das
-          Richten entspringt der Urteilskraft des Einzelnen, nicht staatlicher
-          Vorgabe. Das Rechtsleben schützt es vor Weisung und wirtschaftlicher
-          Abhängigkeit, macht transparent, welche Verhaltensnormen die
-          Gesellschaft vereinbart hat, und verleiht die Geltung, die das
-          Geistesleben nicht selbst leisten kann. Das Urteil gilt auch für die,
-          die den Richter nicht gewählt haben. Der Geist urteilt, das Recht
-          trägt das Urteil.
+          Jeder wählt seinen Richter auf Zeit, noch bevor es zu einem Fall kommt, aus Lebensnähe und Vertrauen; die Verwaltung des Geisteslebens stellt die Richter auf. Das Richten entspringt der Urteilskraft des Einzelnen, nicht staatlicher Vorgabe. Das Rechtsleben schützt es vor Weisung und Abhängigkeit, legt die Verhaltensnormen offen und verleiht dem Urteil Geltung — auch für den Kläger, der den Richter nicht gewählt hat. Der Geist urteilt, das Recht trägt das Urteil.
         text: >
-          Dass Richter aus Sachkenntnis und persönlicher Kenntnis des
-          Angeklagten wirken, ist eine innere Angelegenheit des Geisteslebens:
-          Der Richter wird vom Angeklagten selbst für eine bestimmte Zeit
-          gewählt — noch bevor es zur Anklage kommt. Das Richten entspringt der
-          begründeten Urteilskraft des Einzelnen, nicht einer staatlichen
-          Vorgabe. Das Rechtsleben schafft dafür nur den Rahmen — es schützt das
-          Richten vor staatlichen Weisungen und wirtschaftlichen Abhängigkeiten
-          und macht transparent, auf welche Verhaltensnormen sich die
-          Gesellschaft geeinigt hat. Was es dann hinzufügt, kann das
-          Geistesleben nicht selbst leisten: die Geltung. Das Rechtsleben macht
-          es für alle verbindlich und sorgt dafür, dass es vollzogen wird — auch
-          gegenüber denen, die den Richter nicht gewählt haben. So bleibt das
-          Richten eine freie geistige Tat, die im Rechtsleben ihre äußere
-          Geltung findet: Der Geist urteilt, das Recht trägt das Urteil. Und so
-          kehrt das Richten zurück zu seinen Ursprüngen: dem Richten im Sinne
-          von Berichtigen.
+          Dass Richter aus Lebensnähe und Vertrauen wirken, ist eine innere Angelegenheit des Geisteslebens: Die Verwaltung des Geisteslebens stellt die Richter auf, und jeder wählt sich aus ihnen für eine bestimmte Zeit seinen Richter — noch bevor es zu einem Fall kommt. Ein Kläger wendet sich an den Richter, den der Beklagte gewählt hat. Das Richten entspringt der begründeten Urteilskraft des Einzelnen, nicht einer staatlichen Vorgabe. Das Rechtsleben schafft dafür nur den Rahmen — es schützt das Richten vor staatlichen Weisungen und wirtschaftlichen Abhängigkeiten und macht transparent, auf welche Verhaltensnormen sich die Gesellschaft geeinigt hat. Was es dann hinzufügt, kann das Geistesleben nicht selbst leisten: die Geltung. Das Rechtsleben macht es für alle verbindlich und sorgt dafür, dass es vollzogen wird — auch gegenüber denen, die den Richter nicht gewählt haben. So bleibt das Richten eine freie geistige Tat, die im Rechtsleben ihre äußere Geltung findet: Der Geist urteilt, das Recht trägt das Urteil. Und so kehrt das Richten zurück zu seinen Ursprüngen: dem Richten im Sinne von Berichtigen.
         references:
+          - id: fcd81439-1399-43a9-b92d-ee5428ef3f91
+            chunk_id: 91e4c7bf-78dc-508f-aabd-fd6e6db5953e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: bestaetigt
+            relevance: 0.9
+            begruendung: "Die Verwaltung der geistigen Organisation stellt die Richter auf; jeder wählt sich für fünf oder zehn Jahre die Persönlichkeit, zu der er Vertrauen hat; der Kläger wendet sich an den Richter des Angeklagten — bestätigt die Wahl auf Zeit vor jedem Fall."
           - id: 22731730-4ccb-40e4-a33d-2c07bfad0cc3
             chunk_id: 0147fe1f-06da-552e-901d-20c50abbd785
             chunk_type: secondary_book
@@ -1960,29 +1875,9 @@ felder:
       - schlagwort: Mitreden
         schlagsatz: Kein Einwand geht verloren.
         kurztext: >
-          Das Geistesleben lebt vom Einwand, von der Korrektur, vom Widerspruch,
-          von neuen Ideen, neuen Verbindungen. Darum garantiert das Rechtsleben
-          jedem, Ergebnisse zu kommentieren und Verbesserungen vorzuschlagen —
-          ohne Vorprüfung. Ein Archiv sammelt und sortiert, macht es sichtbar,
-          urteilt aber nicht. Wer öffentlich einbringt, zeichnet mit seinem
-          Namen: Autorschaft macht den Einwand verbindlich. Offenheit gilt für
-          das, was jemand öffentlich einbringt, nie für das Denken davor. Was
-          der Rechtssinn von innen leistet, leistet dieses Recht von außen.
+          Das Geistesleben lebt vom Einwand, von der Korrektur, vom Widerspruch, von neuen Ideen. Darum garantiert das Rechtsleben jedem, Ergebnisse zu kommentieren und Verbesserungen vorzuschlagen — ohne Vorprüfung. Ein Archiv sammelt und sortiert, macht es sichtbar, urteilt aber nicht. Wer öffentlich einbringt, zeichnet mit seinem Namen: Autorschaft macht den Einwand verbindlich. Offenheit gilt für das, was jemand öffentlich einbringt, nie für das Denken davor. Was der Rechtssinn von innen leistet, leistet dieses Recht von außen.
         text: >
-          Das Geistesleben lebt vom Einwand, von der Korrektur, vom Widerspruch,
-          von neuen Ideen, neuen Verbindungen. Wer etwas verbessern will, muss
-          gehört werden können. Darum garantiert das Rechtsleben jedem das
-          Recht, Ergebnisse des Geisteslebens zu kommentieren und Verbesserungen
-          vorzuschlagen — ohne Vorprüfung der Beiträge. Ein Archiv sammelt und
-          sortiert: Es erfasst die Beiträge formal, bündelt sie technisch, macht
-          sichtbar, was viele bewegt — urteilt aber nicht. Wer öffentlich
-          einbringt, zeichnet mit seinem Namen — nicht weil der Staat es wissen
-          will, sondern weil Verantwortung zur Freiheit gehört: Erst die
-          Autorschaft macht den Einwand verbindlich und den Beitrag zurechenbar.
-          Offenheit gilt für das, was jemand öffentlich einbringt, nie für das
-          Denken davor — der Entwurf, der noch irren darf, bleibt geschützt. Was
-          der Rechtssinn von innen leistet, leistet dieses Recht von außen: Es
-          hält das Geistesleben in Bewegung, damit es nicht erstarrt.
+          Das Geistesleben lebt vom Einwand, von der Korrektur, vom Widerspruch, von neuen Ideen, neuen Verbindungen. Wer etwas verbessern will, muss gehört werden können. Darum garantiert das Rechtsleben jedem das Recht, Ergebnisse des Geisteslebens zu kommentieren und Verbesserungen vorzuschlagen — ohne Vorprüfung der Beiträge. Ein Archiv sammelt und sortiert: Es erfasst die Beiträge formal, bündelt sie technisch, macht sichtbar, was viele bewegt — urteilt aber nicht. Wer öffentlich einbringt, zeichnet mit seinem Namen — nicht weil der Staat es wissen will, sondern weil Verantwortung zur Freiheit gehört: Erst die Autorschaft macht den Einwand verbindlich und den Beitrag zurechenbar. Offenheit gilt für das, was jemand öffentlich einbringt, nie für das Denken davor — der Entwurf, der noch irren darf, bleibt geschützt. Was der Rechtssinn von innen leistet, leistet dieses Recht von außen: Es hält das Geistesleben in Bewegung, damit es nicht erstarrt.
         references:
           - id: e7d4847e-4abe-4c67-aabd-25d5947642c6
             chunk_id: 62ca148b-6bb6-561e-ae05-fff7074d25fb
