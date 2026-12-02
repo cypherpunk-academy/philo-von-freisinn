@@ -26,7 +26,7 @@ Theme folders in `curated-texts/`:
 - **Die Dreigliederung des sozialen Organismus** — money, work, taxes, open source and the threefold order
 - **Die nächste Stufe der Demokratie** — *Die Mitmachdemokratie* (open draft, v0.1, also as PDF) and *Stell dir vor, du wählst deinen Richter selbst*
 - **Die Philosophie der Freiheit** — freedom, decisions and the epistemic basis of Steiner's work
-- **Die Geisteswissenschaft Rudolf Steiners** — technology and reality
+- **Die Geisteswissenschaft Rudolf Steiners** — technology and reality, the birth dates of the two Jesus boys
 - **Für eine neue Schule** — the teacher of the future
 - **Soziale Strömungen in Bezug zur Dreigliederung** — portraits of 22 social thinkers, from Robert Owen to Linus Torvalds
 - **Rudolf Steiner, Waldorfschulen und die Hacker Kultur**
