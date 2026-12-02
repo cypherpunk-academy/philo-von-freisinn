@@ -3484,7 +3484,7 @@ felder:
     kurz: >
       Im kranken Feld wird der Beitrag der Wirtschaft zum Druckmittel. Konzerne holen die günstigsten Bedingungen heraus und drohen zur Not mit Abwanderung; Streit geht vor private Tribunale; Schutzrechte fallen oder das Geschäft wird um sie herumgebaut. Richter und Aufsicht werden mit Geld und Vorteilen gebunden, wer zu groß ist, erpresst die Politik, Arbeitskraft wird gehandelt wie Ware. Mit Spenden und fertigen Entwürfen kauft die Wirtschaft das Gesetz, bevor es entsteht.
     text: |
-      Im kranken Feld Wirtschaft -> Recht gibt die Wirtschaft nicht mehr, ohne mit der Gabe etwas zu erwerben. Das Fundament verhandelt über die Statik: Die Mittel, die das Recht tragen sollten, werden zum Hebel, mit dem es gelenkt wird.
+      Im kranken Feld Wirtschaft -> Recht gibt die Wirtschaft nicht mehr, ohne mit der Gabe etwas zu erwerben. Das Fundament verhandelt über die Statik: Die Mittel, die das Recht tragen sollen, werden zum Hebel, mit dem es gelenkt wird.
 
       Sieben Aspekte zeigen, wie das geschieht. **Ausnutzung:** Das Recht ist abhängig, die Wirtschaft stellt Forderungen; Konzerne holen die günstigsten Bedingungen heraus und drohen zur Not mit Abwanderung. **Privatjustiz:** Schiedsklauseln, Konzernklagen gegen Staaten und Nutzungsbedingungen bilden ein paralleles Rechtssystem. **Schutzabbau:** Die Wirtschaft macht, was sie will, die Politik lässt sie — Arbeits-, Umwelt- und Verbraucherschutz fallen, oder das Geschäft wird um sie herumgebaut. **Bestechung:** Geld und Vorteile sichern die Loyalität der Politik; Drehtür und Beziehung erreichen die Hand, die urteilen soll. **Machtspiel:** Die Wirtschaft erpresst die Politik; wer zu groß ist, wird gerettet statt bestraft. **Sklaventum:** Der Mensch bleibt Arbeitskraft, kein Rechtsgenosse — Maß und Art der Arbeit vereinbart der Markt. **Lobbykauf:** Wer zahlt, bestimmt — Spenden und fertige Gesetzentwürfe kaufen das Gesetz schon im Entwurf.
 
@@ -3493,17 +3493,31 @@ felder:
       - schlagwort: Ausnutzung
         schlagsatz: Das Recht ist abhängig, die Wirtschaft stellt Forderungen.
         kurztext: >
-          Konzerne prüfen, wo sie welche Bedingungen bekommen, und holen heraus, was sich herausholen lässt: Sonderregelungen, Steuerbefreiungen, niedrigere Standards. Gibt der Standort nicht nach, folgt zur Not die Drohung mit Abwanderung. Die Abgabe, die den Rechtsstaat tragen sollte, wird zum Druckmittel: Nicht der Beitrag verschafft Gewicht, sondern die Möglichkeit, ihn zu entziehen. Gemeinden unterbieten einander, Steueroasen bieten Briefkästen statt Standorte. Steiner nannte diese Konkurrenz zwischen Wirtschaftsgebieten eine Vorform des Krieges. Bezahlt wird das Entgegenkommen von denen, die nicht ausweichen können: Handwerk und Angestellte tragen, was die anderen sich ersparen. Das Fundament verhandelt über die Statik.
+          Konzerne prüfen, wo sie welche Bedingungen bekommen, und holen heraus, was sich herausholen lässt: Sonderregelungen, Steuerbefreiungen, niedrigere Standards. Gibt der Standort nicht nach, droht die Abwanderung. Die Abgabe, die den Rechtsstaat tragen soll, wird zum Druckmittel. Gemeinden unterbieten einander, Steueroasen bieten Briefkästen statt Standorte. Bezahlt wird das Entgegenkommen von denen, die nicht ausweichen können: Handwerk und Angestellte tragen, was die anderen sich ersparen. Das Fundament verhandelt über die Statik.
         text: >
-          Konzerne vergleichen, wo sie die günstigsten Bedingungen bekommen und von wem, und holen heraus, was sich herausholen lässt: Sonderregelungen, Steuerbefreiungen, die Absenkung von Sozialstandards. Gibt ein Standort nicht nach, folgt zur Not die Drohung mit Abwanderung — das Recht wird zum Verhandlungsobjekt. Die Abgabe, die den Rechtsstaat tragen sollte, wird als Druckmittel eingesetzt: Nicht der Beitrag verschafft Gewicht, sondern die Möglichkeit, ihn zu entziehen. Je größer der Zahler, desto gewichtiger die Forderung — und desto williger das Entgegenkommen: Gemeinden unterbieten einander mit Gewerbesteuersätzen, Staaten konkurrieren um die niedrigsten Standards, Steueroasen bieten Briefkästen statt Standorte — und wer am glaubwürdigsten gehen kann, diktiert den Bleibenden die Bedingungen. Steiner nannte diese Konkurrenz zwischen Wirtschaftsgebieten eine Vorform des Krieges; sie beginnt beim Gewerbesteuersatz und geht über Sanktionen und Handelskriege bis zu militärischen Auseinandersetzungen. Bezahlt wird das Entgegenkommen von denen, die nicht ausweichen können: Der Handwerksbetrieb, die Angestellte, die Bäckerei an der Ecke zahlen den vollen Satz und tragen mit, was die anderen sich ersparen — sie sind an den Ort gebunden, den der Konzern als Faustpfand hält. So kehrt sich das Tragen um: Das Fundament trägt das Haus nicht mehr — es verhandelt über die Statik und lässt gelegentlich spüren, dass es auch nachgeben könnte.
+          Konzerne vergleichen, wo sie die günstigsten Bedingungen bekommen und von wem, und holen heraus, was sich herausholen lässt: Sonderregelungen, Steuerbefreiungen, die Absenkung von Sozialstandards. Gibt ein Standort nicht nach, folgt zur Not die Drohung mit Abwanderung — das Recht wird zum Verhandlungsobjekt. Die Abgabe, die den Rechtsstaat tragen soll, wird als Druckmittel eingesetzt: Nicht der Beitrag verschafft Gewicht, sondern die Möglichkeit, ihn zu entziehen. Je größer der Zahler, desto gewichtiger die Forderung — und desto williger das Entgegenkommen: Gemeinden unterbieten einander mit Gewerbesteuersätzen, Staaten konkurrieren um die niedrigsten Standards, Steueroasen bieten Briefkästen statt Standorte — und wer am glaubwürdigsten gehen kann, diktiert den Bleibenden die Bedingungen. Steiner sah einen großen Teil der Kriegsursachen darin, dass Staaten das Wirtschaftsleben für ihre Macht nutzten und die Wirtschaft den Staat für ihre Interessen; das beginnt beim Gewerbesteuersatz und geht über Sanktionen und Handelskriege bis zu militärischen Auseinandersetzungen. Bezahlt wird das Entgegenkommen von denen, die nicht ausweichen können: Der Handwerksbetrieb, die Angestellte, die Bäckerei an der Ecke zahlen den vollen Satz und tragen mit, was die anderen sich ersparen — sie sind an den Ort gebunden, den der Konzern als Faustpfand hält. So kehrt sich das Tragen um: Das Fundament trägt das Haus nicht mehr — es verhandelt über die Statik und lässt gelegentlich spüren, dass es auch nachgeben könnte.
         references:
-          - id: 6b862006-ac3a-471c-97d7-67755596071c
-            chunk_id: fdcffabb-b1c0-5d26-a733-da589ac35801
+          - id: 1e5fc0c5-da3b-4d7c-a4a8-94df1a146ec2
+            chunk_id: ec3512f1-70e2-571b-bd1c-6b61fd1e5635
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: deckt_auf
+            relevance: 0.85
+            begruendung: "Ein großer Teil der Kriegsursachen liegt darin, dass die Staaten das Wirtschaftsleben zur Verstärkung ihrer Macht ausnützten oder die Wirtschaftenden durch die Staaten ihre Interessen förderten — deckt die Konkurrenz der Standorte als Verquickung von Staat und Wirtschaft auf."
+          - id: 456731a6-662e-4365-b063-684e72b37e7c
+            chunk_id: 06e39af3-4fda-5810-8291-f39fb517e938
+            chunk_type: secondary_book
+            source_id: 7bf874e2-fa18-5049-8c46-18294b48e641
+            relation: zeigt_gegenbild
+            relevance: 0.8
+            begruendung: "Was dem Staat zufließt, darf nur aus dem Portemonnaie des einzelnen Menschen kommen, kein Gewinn eines Konsortiums — Gegenbild zum Konzern, der über seine Abgabe verhandelt."
+          - id: 68899c17-e1ae-41a0-a8fa-ad8ea7846ced
+            chunk_id: b2489e81-d235-5e17-8a6c-64ce6154fa8d
             chunk_type: secondary_book
             source_id: 2097962e-459d-515e-8a2f-defcc299b6b6
-            relation: deckt_auf
-            relevance: 0.72
-            begruendung: Zeigt, dass beim Kauf von Grund und Boden ein Recht statt einer Ware gekauft wird und benennt dies als 'Krebsschaden der heutigen sozialen Ordnung' – deckt den strukturellen Missbrauch von Rechtsverhältnissen als wirtschaftliches Druckmittel auf.
+            relation: zeigt_gegenbild
+            relevance: 0.75
+            begruendung: "Steuern sind von einzelnen Menschen zu zahlen, nicht von juristischen Personen — Gegenbild zur Steuer als Verhandlungsmasse großer Zahler."
           - id: 623fa705-5a76-4b93-9624-92505cd9ce58
             chunk_id: 0e0ba24a-e7a3-5357-82fc-42ac7f8d99e9
             chunk_type: book
@@ -3525,44 +3539,21 @@ felder:
             relation: zeigt_gegenbild
             relevance: 0.6
             begruendung: Beschreibt die Dreigliederung, in der das Wirtschaftsleben klar an Rechtsleben und Naturordnung grenzt – Gegenbild zur Entgrenzung, in der Wirtschaft das Recht erpresst.
-          - id: 420e09d9-aa40-454a-97ae-a4c6bd4eb9bb
-            chunk_id: b10be3db-1d92-5322-b8d6-32b66f1ed334
-            chunk_type: book
-            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
-            relation: kritisiert
-            relevance: 0.55
-            begruendung: Betont, dass befruchtende Gedanken für Rechts- und Wirtschaftsleben nur von einem selbstständigen Geistesleben kommen – kritisiert die Abhängigkeit des Rechtslebens von wirtschaftlichen Interessen.
         chunk_id: 11be084d-b3b1-4da7-962e-6feb79acb68a
       - schlagwort: Privatjustiz
         schlagsatz: Die Wirtschaft richtet sich selbst.
         kurztext: >
-          Die Wirtschaft liefert sich selbst die Urteile. Private Tribunale und
-          Schiedsgerichte entscheiden Streit, ohne dass ein öffentliches Gericht
-          nachprüft. Konzernklagen gegen Staaten treffen Gesetze, die die
-          Rendite schmälern. Nutzungsbedingungen und AGBs gelten als Gesetz für
-          Milliarden — ohne Einspruch, ohne öffentliche Verhandlung. Interne
-          Compliance ermittelt und sanktioniert ohne Verfahren. So umgeht die
-          Wirtschaft den Staat nicht, indem sie sein Recht bricht, sondern indem
-          sie um es herumliefert.
+          Die Wirtschaft liefert sich selbst die Urteile. Private Tribunale entscheiden Streit; die Schiedsrichter bestimmt der Stärkere im Vertrag, und kein öffentliches Gericht prüft nach. Konzernklagen gegen Staaten treffen Gesetze, die die Rendite schmälern. Nutzungsbedingungen und AGBs gelten als Gesetz für Milliarden — ohne Einspruch, ohne öffentliche Verhandlung. Interne Compliance ermittelt und sanktioniert ohne Verfahren. So umgeht die Wirtschaft den Staat nicht, indem sie sein Recht bricht, sondern indem sie um es herumliefert.
         text: >
-          Die Wirtschaft liefert sich selbst die Urteile. Private Tribunale und
-          Schiedsgerichte entscheiden Streitigkeiten, die kein Parlament gewählt
-          hat und deren Sprüche kein Gericht nachprüft. Schiedsverfahren (z. B.
-          ISDS) erlauben Konzernen, Staaten vor privaten Schiedsgerichten zu
-          verklagen, wenn Gesetze ihre Rendite schmälern — das Recht, das die
-          Wirtschaft schützen soll, wird zum Angriffsziel der Wirtschaft.
-          Nutzungsbedingungen und AGBs gelten als Gesetz für Milliarden: Sie
-          regeln Zugang, Ausschluss und Bestrafung ohne demokratische
-          Legitimation, ohne Einspruch, ohne öffentliche Verhandlung — und wer
-          nicht zustimmt, darf nicht teilnehmen. Interne Compliance-Abteilungen
-          ermitteln, urteilen und sanktionieren, ohne dass ein öffentliches
-          Verfahren stattfände. So baut sich die Wirtschaft ein paralleles
-          Rechtssystem: Sie umgeht den Staat nicht, indem sie sein Recht bricht,
-          sondern indem sie um es herumliefert — eigene Gerichte, eigene Regeln,
-          eigene Vollstreckung. Der Auftrag, der ein Vertrag sein sollte, wird
-          zur Eigenjustiz; die Lieferung, die dem Gemeinwesen dienen sollte,
-          ersetzt es.
+          Die Wirtschaft liefert sich selbst die Urteile. Private Tribunale und Schiedsgerichte entscheiden Streitigkeiten: Die Schiedsrichter bestimmt der Stärkere im Vertrag, nicht jeder vorab aus Vertrauen; geurteilt wird nach dem Vertrag des Konzerns, nicht nach dem Recht, das unter Gleichen gilt; und kein öffentliches Gericht prüft die Sprüche nach. Schiedsverfahren (z. B. ISDS) erlauben Konzernen, Staaten vor privaten Schiedsgerichten zu verklagen, wenn Gesetze ihre Rendite schmälern — das Recht, das die Wirtschaft schützen soll, wird zum Angriffsziel der Wirtschaft. Nutzungsbedingungen und AGBs gelten als Gesetz für Milliarden: Sie regeln Zugang, Ausschluss und Bestrafung ohne demokratische Legitimation, ohne Einspruch, ohne öffentliche Verhandlung — und wer nicht zustimmt, darf nicht teilnehmen. Interne Compliance-Abteilungen ermitteln, urteilen und sanktionieren, ohne dass ein öffentliches Verfahren stattfindet. So baut sich die Wirtschaft ein paralleles Rechtssystem: Sie umgeht den Staat nicht, indem sie sein Recht bricht, sondern indem sie um es herumliefert — eigene Gerichte, eigene Regeln, eigene Vollstreckung. Der Auftrag, der ein Vertrag sein soll, wird zur Eigenjustiz; die Lieferung, die dem Gemeinwesen dienen soll, ersetzt es.
         references:
+          - id: ba2528c2-f9d9-4748-a70b-a1627f68ec7c
+            chunk_id: 91e4c7bf-78dc-508f-aabd-fd6e6db5953e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: zeigt_gegenbild
+            relevance: 0.85
+            begruendung: "Die Richter stellt die Verwaltung des geistigen Organismus auf, jeder wählt sich auf Zeit den Richter seines Vertrauens, die Urteilsvollstreckung fällt dem Rechtsstaat zu — Gegenbild zum Schiedsrichter, den der Stärkere bestimmt, und zur privaten Vollstreckung."
           - id: 8c119bee-1637-4f34-a080-b49c2014575b
             chunk_id: fdcffabb-b1c0-5d26-a733-da589ac35801
             chunk_type: secondary_book
@@ -3602,41 +3593,17 @@ felder:
       - schlagwort: Schutzabbau
         schlagsatz: Die Wirtschaft macht, was sie will, die Politik lässt sie.
         kurztext: >
-          Wirtschaftsakteure erzwingen die Abschaffung von Arbeits-, Umwelt- und
-          Verbraucherschutz — im Namen der Wettbewerbsfähigkeit, in Wahrheit um
-          Haftung zu umgehen. Deregulierung klingt nach Befreiung; befreit wird
-          die Macht von der Pflicht. Gestrichen wird nicht das überflüssige
-          Formular, sondern die Vorschrift, die den Schwächeren deckte. Was
-          jedem zustand, weil er Mensch ist, soll sich rechnen, für die
-          Wirtschaft. Neue Zähne werden schon lange nicht mehr bezahlt.
-          Daneben die leisere Strategie: das Geschäft so bauen, dass das Gesetz
-          nicht greift. Arbeit über Apps umgeht das Arbeitsrecht,
-          Scheinselbstständigkeit das Sozialrecht — man schafft den Schutz nicht
-          ab, man baut um ihn herum.
+          Wirtschaftsakteure erzwingen die Abschaffung von Arbeits-, Umwelt- und Verbraucherschutz — im Namen der Wettbewerbsfähigkeit, in Wahrheit um Haftung zu umgehen. Gestrichen wird nicht das überflüssige Formular, sondern die Vorschrift, die den Schwächeren deckte. Was jedem zustand, weil er Mensch ist, soll sich rechnen. Neue Zähne werden nur noch zum kleinen Teil bezahlt. Leiser ist die andere Strategie: Arbeit über Apps umgeht das Arbeitsrecht, Scheinselbstständigkeit das Sozialrecht — man baut um den Schutz herum.
         text: >
-          Wirtschaftsakteure erzwingen die Abschaffung von Schutzgesetzen —
-          Arbeitsrecht, Umweltrecht, Verbraucherschutz — mit dem Argument der
-          Wettbewerbsfähigkeit, tatsächlich aber, um Haftung und Verantwortung
-          zu umgehen, und um den Börsenkurs zu erhöhen. „Deregulierung" klingt
-          nach Befreiung; befreit wird aber nicht der Mensch vom Amt, sondern
-          die Macht von der Pflicht. Was als Bürokratieabbau firmiert, ist
-          Schutzabbau: Gestrichen wird nicht das überflüssige Formular, sondern
-          die Vorschrift, die den Schwächeren deckte — der Kündigungsschutz, der
-          Grenzwert, das Widerrufsrecht. Die Sicherung läuft damit rückwärts: In
-          einer gesunden Wirtschaft verwandelt sich Überschuss in rechtliche
-          Gewissheit — dass keiner fällt, nur weil ihn niemand mehr braucht.
-          Hier verwandelt sich rechtliche Gewissheit zurück in wirtschaftliches
-          Risiko, das der Einzelne trägt: Der Kranke verhandelt mit der Kasse,
-          der Alte rechnet mit der Rente, der Entlassene steht im Wettbewerb um
-          seinen eigenen Schutz. Was jedem zustand, weil er Mensch ist, soll
-          sich rechnen, für die Wirtschaft — und was sich nicht rechnet,
-          verfällt. Neue Zähne werden schon lange nicht mehr bezahlt. Neben
-          der offenen Abschaffung gibt es die leisere Strategie: das Geschäft
-          so bauen, dass das Gesetz nicht greift. Arbeit über Apps umgeht das
-          Arbeitsrecht, Scheinselbstständigkeit das Sozialrecht, Software as a
-          Service die Copyleft-Pflicht — man schafft den Schutz nicht ab, man
-          baut um ihn herum, und das Ergebnis ist dasselbe.
+          Wirtschaftsakteure erzwingen die Abschaffung von Schutzgesetzen — Arbeitsrecht, Umweltrecht, Verbraucherschutz — mit dem Argument der Wettbewerbsfähigkeit, tatsächlich aber, um Haftung und Verantwortung zu umgehen, und um den Börsenkurs zu erhöhen. „Deregulierung" klingt nach Befreiung; befreit wird aber nicht der Mensch vom Amt, sondern die Macht von der Pflicht. Was als Bürokratieabbau firmiert, ist Schutzabbau: Gestrichen wird nicht das überflüssige Formular, sondern die Vorschrift, die den Schwächeren deckte — der Kündigungsschutz, der Grenzwert, das Widerrufsrecht. Die Sicherung läuft damit rückwärts: In einer gesunden Wirtschaft verwandelt sich Überschuss in rechtliche Gewissheit — dass keiner fällt, nur weil ihn niemand mehr braucht. Hier verwandelt sich rechtliche Gewissheit zurück in wirtschaftliches Risiko, das der Einzelne trägt: Der Kranke verhandelt mit der Kasse, der Alte rechnet mit der Rente, der Entlassene steht im Wettbewerb um seinen eigenen Schutz. Was jedem zustand, weil er Mensch ist, soll sich rechnen, für die Wirtschaft — und was sich nicht rechnet, verfällt. Neue Zähne werden nur noch zum kleinen Teil bezahlt. Neben der offenen Abschaffung gibt es die leisere Strategie: das Geschäft so bauen, dass das Gesetz nicht greift. Arbeit über Apps umgeht das Arbeitsrecht, Scheinselbstständigkeit das Sozialrecht, Software as a Service die Copyleft-Pflicht — man schafft den Schutz nicht ab, man baut um ihn herum, und das Ergebnis ist dasselbe.
         references:
+          - id: 9d8f06b8-ff7e-4f4d-acd5-538809a06271
+            chunk_id: c5c88038-6b5d-58c5-8264-8eca9149dc8e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: zeigt_gegenbild
+            relevance: 0.8
+            begruendung: "Altgewordenen, Invaliden, Witwen und Kranken steht das Recht auf Lebensunterhalt zu; seine Höhe ergibt sich aus dem Rechtsbewusstsein, und das Wirtschaftsleben wird davon abhängig — Gegenbild zum Schutz, der sich rechnen soll."
           - id: 787c3e33-7744-4255-93ca-2731a4f4773e
             chunk_id: db5094a4-88b5-5663-8c48-56d8da66f801
             chunk_type: secondary_book
@@ -3676,71 +3643,45 @@ felder:
       - schlagwort: Bestechung
         schlagsatz: Geld und Vorteile sichern die Loyalität der Politik.
         kurztext: >
-          Richter, Staatsanwälte, Aufsicht sollen Verstöße nicht verfolgen. Der
-          grobe Weg ist die Bestechung; leiser wirkt die Drohung; am
-          unauffälligsten die Beziehung. Am weitesten reicht die Drehtür: Der
-          Aufseher von heute ist der Vorstand von morgen — die milde Prüfung ist
-          die Bewerbung für später. Gesund trägt die Wirtschaft die Träger des
-          Rechts und trägt ihnen nichts auf. Hier sucht sich die Zahlung den
-          direkten Weg in die Hand, die urteilen soll. Ein gekaufter Richter
-          richtet nicht mehr — er liefert. Und wer weiß, dass Urteile käuflich
-          sind, glaubt auch dem unbestochenen nicht mehr.
+          Richter, Staatsanwälte, Aufsicht sollen Verstöße nicht verfolgen. Der grobe Weg ist die Bestechung, leiser die Drohung, am unauffälligsten die Beziehung. Am weitesten reicht die Drehtür: Der Aufseher von heute ist der Vorstand von morgen. Gesund trägt die Wirtschaft die Träger des Rechts und trägt ihnen nichts auf; hier sucht sich die Zahlung den Weg in die Hand, die urteilen soll. Ein gekaufter Richter richtet nicht mehr — er liefert.
         text: >
-          Das Ziel ist immer dasselbe: Richter, Staatsanwälte oder
-          Aufsichtsbehörden sollen Rechtsverstöße nicht verfolgen oder nur milde
-          ahnden. Der gröbste Weg dahin ist die Bestechung. Leiser wirkt die
-          Drohung, oft genügt schon die Andeutung, dass man etwas weiß. Am
-          unauffälligsten wirkt die Beziehung: der gemeinsame Golfclub, das
-          Abendessen, die Gefälligkeit, über die niemand spricht und die doch
-          jeder versteht. Am weitesten aber reicht die Drehtür: Der Aufseher von
-          heute ist der Vorstand von morgen — und weiß es heute schon. Die milde
-          Prüfung ist die Bewerbung für später; die Zahlung heißt Karriere und
-          wird erst nach dem Ausscheiden fällig, wenn keine Vorschrift mehr
-          greift. Niemand muss bestochen werden — die Aussicht genügt. Damit
-          kippt die Versorgung in ihr Gegenteil: Gesund trägt die Wirtschaft die
-          Träger des Rechts — ernährt, kleidet, behaust sie — und trägt ihnen
-          nichts auf. Hier sucht sich die Zahlung den direkten Weg: nicht über
-          Kassen und Besoldung, durch die alle gleich versorgt werden, sondern
-          an der Ordnung vorbei in die Hand, die urteilen soll. Aus dem
-          Unterhalt, der unabhängig macht, wird der Umschlag, der abhängig
-          macht; aus der Versorgung, die keine Anweisung begründet, die Anweisung
-          selbst. Ein gekaufter Richter richtet nicht mehr — er liefert. Und wer
-          weiß, dass Urteile käuflich sind, glaubt auch dem unbestochenen
-          Richter nicht mehr.
+          Das Ziel ist immer dasselbe: Richter, Staatsanwälte oder Aufsichtsbehörden sollen Rechtsverstöße nicht verfolgen oder nur milde ahnden. Der gröbste Weg dahin ist die Bestechung. Leiser wirkt die Drohung, oft genügt schon die Andeutung, dass man etwas weiß. Am unauffälligsten wirkt die Beziehung: der gemeinsame Golfclub, das Abendessen, die Gefälligkeit, über die niemand spricht und die doch jeder versteht. Am weitesten aber reicht die Drehtür: Der Aufseher von heute ist der Vorstand von morgen — und weiß es heute schon. Die milde Prüfung ist die Bewerbung für später; die Zahlung heißt Karriere und wird erst nach dem Ausscheiden fällig, wenn keine Vorschrift mehr greift. Niemand muss bestochen werden — die Aussicht genügt. Damit kippt die Versorgung in ihr Gegenteil: Gesund trägt die Wirtschaft die Träger des Rechts — ernährt, kleidet, behaust sie — und trägt ihnen nichts auf. Hier sucht sich die Zahlung den direkten Weg: nicht über Kassen und Besoldung, durch die alle gleich versorgt werden, sondern an der Ordnung vorbei in die Hand, die urteilen soll. Aus dem Unterhalt, der unabhängig macht, wird der Umschlag, der abhängig macht; aus der Versorgung, die keine Anweisung begründet, die Anweisung selbst. Ein gekaufter Richter richtet nicht mehr — er liefert. Und wer weiß, dass Urteile käuflich sind, glaubt auch dem unbestochenen Richter nicht mehr.
+        references:
+          - id: b1d9d67d-2c5d-402c-ac5c-814fbbd013ad
+            chunk_id: b22ab5d7-7390-552a-b1ee-c73df13c8e90
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: deckt_auf
+            relevance: 0.85
+            begruendung: "Die Staaten wollen, dass ihre Kapitalisten sich in ihren Dienst stellen; die Kapitalisten wollen, dass die im Staat konzentrierte Macht ihren wirtschaftlichen Interessen dienstbar werde — deckt den Griff der Wirtschaft nach der Hand des Rechts auf."
+          - id: ed05d9f8-d0a2-419e-809e-f23231342bd4
+            chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: warnt
+            relevance: 0.8
+            begruendung: "Die Gesundheit des sozialen Organismus wird untergraben, wenn im Staat die Vertreter des Wirtschaftslebens aus dessen Interessen heraus Gesetze beschließen — warnt vor der Zahlung, die an der Ordnung vorbei wirkt."
+          - id: 632ac55a-b255-421f-96f8-687734aaf619
+            chunk_id: e7b5c0b9-c491-5ff5-a4f1-db0b431e4320
+            chunk_type: secondary_book
+            source_id: cec61afc-bc20-5ae6-bdac-d53ef6bce0b5
+            relation: zeigt_gegenbild
+            relevance: 0.7
+            begruendung: "Der Richter ist kein juristischer Bürokrat und wird nicht aus staatlichen Bedürfnissen bestellt, sondern aus Vertrauen — Gegenbild zum Richter, der liefert, statt zu richten."
+          - id: f6698757-45e3-489c-9bb5-cc17e6dc4e28
+            chunk_id: c85d6c47-f3de-5690-82f2-d26644358c92
+            chunk_type: book
+            source_id: 3b38df84-e9bc-4e70-9032-d3fa65517cfd
+            relation: zeigt_gegenbild
+            relevance: 0.65
+            begruendung: "Der Rechtsstaat steht dem Wirtschaftskreislauf als Konsumorganisation gegenüber — Gegenbild: Versorgung über Kassen und Besoldung, nicht der Umschlag in die Hand des Einzelnen."
         chunk_id: 4b46fa7b-e31f-4f01-9570-8d1b7c47487b
       - schlagwort: Machtspiel
         schlagsatz: Die Wirtschaft erpresst die Politik.
         kurztext: >
-          Wenn der Staat auf Steuern oder Kredite großer Akteure angewiesen ist,
-          fehlt ihm die Kraft, gegen sie vorzugehen. Die Bank, deren
-          Zusammenbruch das Land erschüttern würde, wird gerettet statt
-          bestraft. Die Werkzeuge sind da — Gerichte, Paragraphen —, aber die
-          Hand gehorcht der Abhängigkeit. Der Ladendieb wird bestraft, der
-          Bilanzfälscher bekommt eine Abfindung. Hinter der juristischen Person
-          verschwindet die Verantwortung. Substanzlose Finanztitel machen den
-          Akteur „systemrelevant“: nicht weil er etwas Wertvolles hält, sondern
-          weil sein Zusammenbruch alles andere mitrisse. Nichts zersetzt den
-          Rechtssinn gründlicher als Geltung, die vor der Größe haltmacht.
+          Ist der Staat auf Steuern oder Kredite großer Akteure angewiesen, fehlt ihm die Kraft, gegen sie vorzugehen. Die Bank, deren Zusammenbruch das Land erschüttert, wird gerettet statt bestraft. Der Ladendieb wird bestraft, der Bilanzfälscher bekommt eine Abfindung. Hinter der juristischen Person verschwindet die Verantwortung. Substanzlose Finanztitel machen „systemrelevant“, weil der Sturz alles mitreißt. Nichts zersetzt den Rechtssinn gründlicher als Geltung, die vor der Größe haltmacht.
         text: >
-          Wenn der Staat auf Steuern oder Kredite großer Akteure angewiesen ist,
-          fehlt ihm die Kraft, rechtlich gegen sie vorzugehen. Die Bank, deren
-          Zusammenbruch — oft durch Korruption — das Land erschütterte, wird
-          gerettet statt bestraft; der Konzern, an dem eine Region hängt,
-          geschont statt geprüft; der Gläubiger der Anleihen hofiert. Gerichte,
-          Behörden, Paragraphen sind da — aber die Hand gehorcht der
-          Abhängigkeit: Man vollstreckt nicht gegen den, von dem man lebt. Recht
-          mit Größenvorbehalt greift nur noch nach unten: Ladendieb bestraft,
-          Bilanzfälscher mit Abfindung; Schwarzfahrerin sitzt, Steuertrickser
-          verhandelt — bei genügend Millionen nicht einmal das. Gleichheit
-          endet, wo Abhängigkeit beginnt; das weiß jeder. Die juristische Person
-          verschärft es: haftet keine Person, sondern eine Rechtsform —
-          Verantwortung verschwindet. Wer nicht persönlich haftet, droht
-          leichter; der Staat fragt, wen er belangen soll, wenn Vorstand,
-          Aufsichtsrat und Markt sich gegenseitig abschirmen. Substanzlose
-          Finanztitel — Derivate, Verbriefungen — machen den Akteur
-          „systemrelevant": nicht weil er Wert hält, sondern weil sein Sturz
-          alles mitreißt. Nichts zersetzt den Rechtssinn gründlicher als
-          Geltung, die vor der Größe haltmacht.
+          Wenn der Staat auf Steuern oder Kredite großer Akteure angewiesen ist, fehlt ihm die Kraft, rechtlich gegen sie vorzugehen. Die Bank, deren Zusammenbruch — oft durch Korruption — das Land erschütterte, wird gerettet statt bestraft; der Konzern, an dem eine Region hängt, geschont statt geprüft; der Gläubiger der Anleihen hofiert. Gerichte, Behörden, Paragraphen sind da — aber die Hand gehorcht der Abhängigkeit: Man vollstreckt nicht gegen den, von dem man lebt. Recht mit Größenvorbehalt greift nur noch nach unten: Ladendieb bestraft, Bilanzfälscher mit Abfindung; Schwarzfahrerin sitzt, Steuertrickser verhandelt — bei genügend Millionen nicht einmal das. Gleichheit endet, wo Abhängigkeit beginnt; das weiß jeder. Die juristische Person verschärft es: haftet keine Person, sondern eine Rechtsform — Verantwortung verschwindet. Wer nicht persönlich haftet, droht leichter; der Staat fragt, wen er belangen soll, wenn Vorstand, Aufsichtsrat und Markt sich gegenseitig abschirmen. Substanzlose Finanztitel — Derivate, Verbriefungen — machen den Akteur „systemrelevant": nicht weil er Wert hält, sondern weil sein Sturz alles mitreißt. Nichts zersetzt den Rechtssinn gründlicher als Geltung, die vor der Größe haltmacht.
         references:
           - id: 46d5a32c-5794-4004-ada1-260baa3d2a90
             chunk_id: b2489e81-d235-5e17-8a6c-64ce6154fa8d
@@ -3777,36 +3718,42 @@ felder:
             relation: deckt_auf
             relevance: 0.35
             begruendung: Beschreibt Industrien, die Geld nutzen, um willkürliche Gesetzgebung zu beeinflussen — deckt den Machtmechanismus 'Wirtschaft kauft Politik' auf.
+          - id: acff3a39-a0d1-4011-a2c5-8ea2bf8018fe
+            chunk_id: cb7526d5-c042-5a58-8a6b-c2dbb3629d86
+            chunk_type: secondary_book
+            source_id: e63443a8-cf9b-5add-882a-ef52d9ea4a6e
+            relation: deckt_auf
+            relevance: 0.75
+            begruendung: "Dass sich Geld vermehrt, wenn man es bloß hat, ist das Unnatürlichste, was es geben kann; Geld soll als Äquivalent der Waren zirkulieren und sich vermindern — deckt die Macht substanzloser Titel auf."
+          - id: 2afdac87-e06d-42c6-84d8-8388e04202cd
+            chunk_id: 0e616c19-2469-5362-b3c3-fb700a0c913f
+            chunk_type: secondary_book
+            source_id: 4ba32799-0912-586e-a741-aa14e59f21f1
+            relation: zeigt_gegenbild
+            relevance: 0.65
+            begruendung: "Die einzige gesunde Währung ist die Summe der brauchbaren Produktionsmittel — Gegenbild zu Finanztiteln ohne Substanz, die Systemrelevanz erzwingen."
         chunk_id: 04f20cf8-c44c-41a0-a608-369dad625dac
       - schlagwort: Sklaventum
         schlagsatz: Der Mensch bleibt Arbeitskraft, kein Rechtsgenosse.
         kurztext: >
-          Die Wirtschaft entscheidet eigenmächtig, wer wo arbeitet, wie lange
-          und zu welchem Preis — obwohl Maß und Art der Arbeit dem Rechtsleben
-          zustehen. Auf gesunde Weise werden die Arbeitsverhältnisse vor der
-          Produktion auf dem Boden des Rechts vereinbart. Hier vereinbart sie der Markt, als
-          wäre Arbeitskraft eine Ware wie jede andere. Wer seine Arbeitskraft
-          verkauft, verkauft sich — denn die Kraft ist nicht vom Menschen zu
-          trennen. Steiner nannte das die Grundkrankheit des sozialen
-          Organismus: rechtlich frei und wirtschaftlich leibeigen.
+          Die Wirtschaft entscheidet eigenmächtig, wer wo arbeitet, wie lange und zu welchem Preis — obwohl Maß und Art der Arbeit dem Rechtsleben zustehen. Gesund werden die Arbeitsverhältnisse vor der Produktion auf dem Boden des Rechts geregelt; hier vereinbart sie der Markt. Wer seine Arbeitskraft verkauft, verkauft sich. Steiner sah darin die Fortsetzung der alten Sklaverei und Leibeigenschaft — rechtlich frei und wirtschaftlich leibeigen.
         text: >
-          Die Wirtschaft entscheidet eigenmächtig, wer wo arbeitet, wie lange
-          und zu welchem Preis — obwohl Maß und Art der Arbeit dem Rechtsleben
-          zustehen. Auf gesunde Weise werden die Arbeitsverhältnisse vor der
-          Produktion vereinbart, auf dem Boden des Rechts: nicht als Gegenstand
-          des Marktes, sondern als Voraussetzung, unter der überhaupt produziert
-          werden darf. Hier vereinbart sie der Markt — nach Angebot und
-          Nachfrage, als wäre menschliche Arbeitskraft eine Ware wie jede
-          andere. Die Grenze, die das Recht ziehen müsste, zieht die Wirtschaft
-          selbst und zieht sie zu ihren Gunsten: Sie bestimmt die Stunden, den
-          Ort, den Lohn und die Bedingungen, unter denen ein Mensch seine Kraft
-          hergeben muss, um zu leben. Wer seine Arbeitskraft verkauft, verkauft
-          sich — denn die Kraft ist nicht vom Menschen zu trennen, der sie
-          ausübt. Steiner nannte das die Grundkrankheit des sozialen Organismus:
-          Solange Arbeit gekauft und verkauft wird wie ein Stück Stoff, ist der
-          Mensch selbst zur Ware geworden — rechtlich frei und wirtschaftlich
-          leibeigen.
+          Die Wirtschaft entscheidet eigenmächtig, wer wo arbeitet, wie lange und zu welchem Preis — obwohl Maß und Art der Arbeit dem Rechtsleben zustehen. Auf gesunde Weise werden die Arbeitsverhältnisse vor der Produktion vereinbart, auf dem Boden des Rechts: nicht als Gegenstand des Marktes, sondern als Voraussetzung, unter der überhaupt produziert werden darf. Hier vereinbart sie der Markt — nach Angebot und Nachfrage, als wäre menschliche Arbeitskraft eine Ware wie jede andere. Die Grenze, die das Recht ziehen soll, zieht die Wirtschaft selbst und zieht sie zu ihren Gunsten: Sie bestimmt die Stunden, den Ort, den Lohn und die Bedingungen, unter denen ein Mensch seine Kraft hergeben muss, um zu leben. Wer seine Arbeitskraft verkauft, verkauft sich — denn die Kraft ist nicht vom Menschen zu trennen, der sie ausübt. Steiner sah darin die Fortsetzung der alten Sklaverei und Leibeigenschaft: Solange Arbeit gekauft und verkauft wird wie ein Stück Stoff, ist der Mensch selbst zur Ware geworden — rechtlich frei und wirtschaftlich leibeigen.
         references:
+          - id: 578c3315-b532-4fc4-b23a-48444c70e873
+            chunk_id: 00cebe4a-f521-5cb6-b911-cfdb3d9cd419
+            chunk_type: secondary_book
+            source_id: 7bfb2f42-4765-5dd8-a7c6-931ca7b9eb88
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Im Unterbewusstsein waltet eine Fortsetzung der alten Sklaverei und Leibeigenschaft: Erst war der ganze Mensch Ware, dann weniger, jetzt ist die Arbeitskraft geblieben — begründet die Fortsetzungs-These."
+          - id: 5b4f1af2-0a8a-47e4-baf2-2e16dd3285cd
+            chunk_id: 95edbe66-0c57-5b8e-9547-30fce49c5d44
+            chunk_type: secondary_book
+            source_id: bf7b8b7f-ea57-5ec3-a966-f6f113c39d57
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Solange über das Arbeitsverhältnis zwischen Unternehmer und Arbeiter ein Vertrag geschlossen werden darf, so lange ist das Sklavenverhältnis in Bezug auf die Arbeitskraft da — begründet, warum der Markt die Arbeit nicht vereinbaren darf."
           - id: 5d0241bf-9441-44e9-98b2-0dfd7451e751
             chunk_id: f506f9e9-3825-5f64-9894-786ba1acec1a
             chunk_type: secondary_book
@@ -3846,32 +3793,24 @@ felder:
       - schlagwort: Lobbykauf
         schlagsatz: Wer zahlt, bestimmt.
         kurztext: >
-          Wirtschaftsgruppen finanzieren Wahlkämpfe und setzen eigene
-          Gesetzentwürfe durch. Die Wirtschaft gibt nicht mehr, ohne mit der
-          Gabe etwas zu erwerben — sie investiert. Die Spende ist eine
-          Anzahlung, der fertige Entwurf eine Bestellung, der Termin im
-          Ministerium eine Abnahme. Wer zahlt, bestimmt — nur leiser, früher und gründlicher,
-          nämlich schon im Entwurf. Fällt die Trennung
-          von Zahlen und Bestimmen, kippen alle anderen Beiträge mit. Ist die
-          Ordnung selbst gekauft, hilft auch kein Charakter mehr.
+          Wirtschaftsgruppen finanzieren Wahlkämpfe und setzen eigene Gesetzentwürfe durch. Die Wirtschaft gibt nicht mehr, ohne mit der Gabe etwas zu erwerben — sie investiert. Die Spende ist eine Anzahlung, der fertige Entwurf eine Bestellung, der Termin im Ministerium eine Abnahme. Wer zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon im Entwurf. Fällt die Trennung von Zahlen und Bestimmen, kippen alle anderen Beiträge mit. Ist die Ordnung selbst gekauft, hilft auch kein Charakter mehr.
         text: >
-          Wirtschaftliche Interessengruppen finanzieren Wahlkämpfe und setzen
-          eigene Gesetzentwürfe durch — das Recht dient nicht mehr dem
-          Gemeinwohl, sondern Einzelinteressen. Die Wirtschaft gibt nicht mehr,
-          ohne mit der Gabe etwas zu erwerben — sie investiert. Die
-          Wahlkampfspende ist keine Schenkung, sondern eine Anzahlung; der
-          fertige Entwurf aus der Kanzlei keine Hilfestellung, sondern eine
-          Bestellung; der Termin im Ministerium kein Gespräch, sondern eine
-          Abnahme. So wird aus „Wer zahlt, bestimmt nicht" das Gegenteil: Wer
-          zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon
-          im Entwurf. Die Trennung von Zahlen und Bestimmen machte alle
-          anderen Beiträge gesund; fällt sie, kippen sie alle mit: Die Versorgung
-          wird zur Ausnutzung, die Infrastruktur zur Privatjustiz, der Unterhalt
-          zum Schutzabbau, die Steuer zur Bestechung, das Geldsystem zum
-          Machtspiel, die Freistellung zum Sklaventum. Die Unbestechlichkeit des
-          Rechts war eine Frage der Ordnung, nicht des Charakters — ist die
-          Ordnung selbst gekauft, hilft auch kein Charakter mehr.
+          Wirtschaftliche Interessengruppen finanzieren Wahlkämpfe und setzen eigene Gesetzentwürfe durch — das Recht dient nicht mehr dem Gemeinwohl, sondern Einzelinteressen. Die Wirtschaft gibt nicht mehr, ohne mit der Gabe etwas zu erwerben — sie investiert. Die Wahlkampfspende ist keine Schenkung, sondern eine Anzahlung; der fertige Entwurf aus der Kanzlei keine Hilfestellung, sondern eine Bestellung; der Termin im Ministerium kein Gespräch, sondern eine Abnahme. So wird aus „Wer zahlt, bestimmt nicht" das Gegenteil: Wer zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon im Entwurf. Die Trennung von Zahlen und Bestimmen machte alle anderen Beiträge gesund; fällt sie, kippen sie alle mit: Die Versorgung wird zur Ausnutzung, die Infrastruktur zur Privatjustiz, der Unterhalt zum Schutzabbau, die Steuer zur Bestechung, das Geldsystem zum Machtspiel, die Freistellung zum Sklaventum. Die Unbestechlichkeit des Rechts war eine Frage der Ordnung, nicht des Charakters — ist die Ordnung selbst gekauft, hilft auch kein Charakter mehr.
         references:
+          - id: fc8007a8-ca0d-4c77-9d8f-6f92ba079c3a
+            chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: deckt_auf
+            relevance: 0.95
+            begruendung: "Können die Wirtschaftsassoziationen ihre Interessen nicht in der Wirtschaftsorganisation vertreten, drängen sie in Gesetzgebung und Verwaltung des Rechtsstaats, als Bund der Landwirte, Partei der Industriellen — deckt den Lobbykauf als Übergriff auf."
+          - id: c318cbd7-dcaa-4fe3-834e-2e8919641a20
+            chunk_id: de4ee892-cac4-5573-8ee0-fe1baa551236
+            chunk_type: secondary_book
+            source_id: 9a9a8330-1539-5479-becd-ace182a5ee49
+            relation: deckt_auf
+            relevance: 0.8
+            begruendung: "Das Recht reguliert falsch, wenn die Rechte nur verwirklichte Interessen des Wirtschaftslebens sind, wenn im Reichstag der Bund der Landwirte sitzt — deckt auf, wie Zahlen zum Bestimmen wird."
           - id: 4b217e4f-dc31-4a41-a229-e25ab6712701
             chunk_id: db5094a4-88b5-5663-8c48-56d8da66f801
             chunk_type: secondary_book
