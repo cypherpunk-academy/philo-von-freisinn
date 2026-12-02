@@ -3859,54 +3859,28 @@ felder:
     pol: gesund
     titel: "Die Wirtschaft ermöglicht das Leben"
     kurz: >
-      Lehrer, Forscher und Künstler stellen kein Brot her und leben doch davon.
-      Die Wirtschaft versorgt sie verlässlich, baut ihnen Werk- und Wirkstätten
-      und gibt Schenkungsgeld, mit dem jeder Anspruch endet. Sie empfängt,
-      was niemand bestellt hat, und schafft Orte, an denen Fähigkeit und
-      Bedarf einander finden. Getragen wird das von Brüderlichkeit als Einsicht
-      in die gegenseitige Abhängigkeit.
+      Lehrer, Forscher und Künstler stellen kein Brot her und leben doch davon. Die Wirtschaft versorgt sie verlässlich, baut ihnen Werk- und Wirkstätten und gibt Schenkungsgeld, mit dem jeder Anspruch endet. Sie empfängt, was niemand bestellt hat, und schafft Orte, an denen Fähigkeit und Bedarf einander finden. Getragen wird das von Brüderlichkeit als Einsicht in die gegenseitige Abhängigkeit.
     text: |
       Im gesunden Feld Wirtschaft -> Geist versorgt die Wirtschaft das Geistesleben mit dem, was es nicht selbst herstellt: Unterhalt, Räume, Werkzeug, Zeit. Was der Geist hervorbringt, lässt sich nicht bestellen und nicht aufwiegen; darum ist die Versorgung kein Lohn für gelieferte Ware.
 
-      Sieben Aspekte zeigen, wie das geschieht. **Unterhalt:** Wer im Geistesleben arbeitet, erhält als Verbraucher einer Wirtschaftskörperschaft unmittelbar, was er braucht. **Werk- und Wirkstätten:** Die Wirtschaft baut Labor, Schulhaus und Bühne und betritt sie nur als Gast. **Verlässlichkeit:** Getragen wird in Jahren, nicht in Stunden. Versteht kein Geistesarbeiter mehr die Richtung eines Kollegen, muss der etwas anderes machen. **Gabe:** Schenkungsgeld kommt auf drei Wegen; mit der Gabe endet der Anspruch. **Empfang:** Die Wirtschaft wartet, wer kommt, und richtet sich nach dem ein, was der Mensch mitbringt. **Begegnung:** Die Wirtschaft hält einen Raum offen, in dem Fähigkeit und Bedarf einander ohne Zuteilung finden. **Brüderlichkeit:** Meine Arbeit lebt von Fähigkeiten, die andere in Freiheit entwickelt haben; wer das versteht, rechnet nicht.
+      Sieben Aspekte zeigen, wie das geschieht. **Unterhalt:** Wer im Geistesleben arbeitet, erhält als Verbraucher einer Wirtschaftskörperschaft unmittelbar, was er braucht. **Werk- und Wirkstätten:** Die Wirtschaft baut Labor, Schulhaus und Bühne und betritt sie nur als Gast. **Verlässlichkeit:** Getragen wird in Jahren, nicht in Stunden. Findet über lange Zeit niemand mehr Zugang zu dem, was einer tut, muss er etwas anderes machen; das erkennt das Geistesleben, nicht die Wirtschaft. **Gabe:** Schenkungsgeld kommt auf drei Wegen; mit der Gabe endet der Anspruch. **Empfang:** Die Wirtschaft wartet, wer kommt, und richtet sich nach dem ein, was der Mensch mitbringt. **Begegnung:** Die Wirtschaft hält einen Raum offen, in dem Fähigkeit und Bedarf einander ohne Zuteilung finden. **Brüderlichkeit:** Meine Arbeit lebt von Fähigkeiten, die andere in Freiheit entwickelt haben; wer das versteht, rechnet nicht.
 
       Der Gegenpol ist „Das Geld kauft unser Denken“: Dort wird der Gast zum Hausherrn, und das Geld bestimmt Fragen und Antworten.
     aspekte:
       - schlagwort: Unterhalt
         schlagsatz: Wer lehrt, lernt, erfindet und spielt, muss essen.
         kurztext: >
-          Lehrer, Forscherinnen, Künstler stellen kein Brot her — und leben doch
-          davon. Die Wirtschaft versorgt sie mit dem Notwendigen, damit sie tun
-          können, was sonst niemand tut. Wer im Geistesleben arbeitet, gehört
-          als Verbraucher einer Wirtschaftskörperschaft an und erhält dort
-          unmittelbar, was er braucht — nicht auf dem Umweg über die Steuer.
-          Das ist kein Lohn für gelieferte Ware, denn was der Geist hervorbringt,
-          lässt sich nicht bestellen und nicht aufwiegen. Eine Gemeinschaft trägt
-          ihre Geistesarbeiter, wie ein Bauer sein Saatgut beiseitelegt: Es fehlt
-          am Tisch, aber ohne dieses Fehlen gäbe es keine nächste Ernte. Die
-          Kraft, die der Kampf ums Auskommen verzehrt, fehlt der eigentlichen
-          Arbeit.
+          Lehrer, Forscherinnen, Künstler stellen kein Brot her — und leben doch davon. Wer im Geistesleben arbeitet, gehört als Verbraucher einer Wirtschaftskörperschaft an und erhält dort unmittelbar, was er braucht — nicht auf dem Umweg über die Steuer. Das ist kein Lohn, denn was der Geist hervorbringt, lässt sich nicht bestellen. Eine Gemeinschaft trägt ihre Geistesarbeiter, wie ein Bauer sein Saatgut beiseitelegt: Es fehlt am Tisch, aber ohne dieses Fehlen gibt es keine nächste Ernte.
         text: >
-          Lehrer, Forscherinnen, Künstler und Therapeuten stellen kein Brot her,
-          keine Kleidung, kein Haus – und doch leben sie von alledem. Was für
-          die Träger des Rechts gilt, gilt für die Arbeiter des Geistes genauso:
-          Die Wirtschaft versorgt sie mit dem Notwendigen, damit sie tun können,
-          was sonst niemand tut. Auch der Weg ist derselbe: Wer im Geistesleben
-          arbeitet, gehört als Verbraucher einer Wirtschaftskörperschaft an und
-          erhält von ihr unmittelbar, was er braucht — nicht auf dem Umweg über
-          die Steuer. Was er selbst nicht am Boden erarbeitet, leisten die
-          anderen für ihn mit. Diese Versorgung ist kein Lohn für gelieferte
-          Ware, denn was der Geist hervorbringt, lässt sich nicht bestellen und
-          nicht aufwiegen – sie ist die Voraussetzung dafür, dass überhaupt
-          etwas hervorgebracht werden kann. Eine Gemeinschaft trägt ihre
-          Geistesarbeiter, wie ein Bauer sein Saatgut beiseitelegt: Es fehlt am
-          Tisch, aber ohne dieses Fehlen gäbe es keine nächste Ernte. Wer
-          geistig arbeitet, soll nicht nebenher um das tägliche Auskommen
-          kämpfen müssen – denn die Kraft, die dieser Kampf verzehrt, fehlt der
-          eigentlichen Arbeit und damit unserer Zukunft. So beginnt die
-          Versorgung des Geistes am Einfachsten und Konkretesten: bei denen,
-          die ihn tragen.
+          Lehrer, Forscherinnen, Künstler und Therapeuten stellen kein Brot her, keine Kleidung, kein Haus – und doch leben sie von alledem. Was für die Träger des Rechts gilt, gilt für die Arbeiter des Geistes genauso: Die Wirtschaft versorgt sie mit dem Notwendigen, damit sie tun können, was sonst niemand tut. Auch der Weg ist derselbe: Wer im Geistesleben arbeitet, gehört als Verbraucher einer Wirtschaftskörperschaft an und erhält von ihr unmittelbar, was er braucht — nicht auf dem Umweg über die Steuer. Was er selbst nicht am Boden erarbeitet, leisten die anderen für ihn mit. Diese Versorgung ist kein Lohn für gelieferte Ware, denn was der Geist hervorbringt, lässt sich nicht bestellen und nicht aufwiegen – sie ist die Voraussetzung dafür, dass überhaupt etwas hervorgebracht werden kann. Eine Gemeinschaft trägt ihre Geistesarbeiter, wie ein Bauer sein Saatgut beiseitelegt: Es fehlt am Tisch, aber ohne dieses Fehlen gibt es keine nächste Ernte. Wer geistig arbeitet, soll nicht nebenher um das tägliche Auskommen kämpfen müssen – denn die Kraft, die dieser Kampf verzehrt, fehlt der eigentlichen Arbeit und damit unserer Zukunft. So beginnt die Versorgung des Geistes am Einfachsten und Konkretesten: bei denen, die ihn tragen.
         references:
+          - id: fcf9078b-30c1-4301-918e-a6ce4bc4116d
+            chunk_id: f429694f-9fb8-506f-9ed6-069774eacef0
+            chunk_type: secondary_book
+            source_id: 570fe13f-c959-5a86-8847-823a0206e0f2
+            relation: begruendet
+            relevance: 0.95
+            begruendung: "Der Lehrer wird einer Wirtschaftskorporation angehören und von diesem selbständigen Wirtschaftskörper seinen Unterhalt bekommen; was heute indirekt über die Steuer kommt, kommt dann direkt aus dem Wirtschaftsleben — Hauptbeleg für den Unterhalt."
           - id: 1f6f107f-cba0-48cf-85f5-7055143743ed
             chunk_id: 2ad0b839-6e9d-5d7b-a8e7-16773790873a
             chunk_type: secondary_book
@@ -3946,32 +3920,9 @@ felder:
       - schlagwort: Werk- und Wirkstätten
         schlagsatz: Der Geist braucht Dach und Werkzeug.
         kurztext: >
-          Denken kann man überall — Forschen braucht ein Labor, Lehren ein
-          Schulhaus, Kunst eine Bühne. Das Geistesleben ist auf Orte und
-          Werkzeuge angewiesen, die es nicht selbst herstellt. Die Wirtschaft
-          baut und erhält sie, nach Ideen und Plänen aus dem Geistesleben. Das
-          Wie des Bauens verantwortet sie aus eigener Sachkenntnis; was in den
-          Räumen geschieht, bestimmt allein das Geistesleben. Kein Hörsaal trägt
-          die Bedingung seines Stifters in
-          sich. Die Wände sind wirtschaftliches Werk, der Raum dazwischen ist
-          frei. Die Wirtschaft gibt dem Geist eine Herberge — und betritt sie
-          nur als Gast.
+          Denken kann man überall — Forschen braucht ein Labor, Lehren ein Schulhaus, Kunst eine Bühne. Die Wirtschaft baut und erhält diese Orte nach Ideen und Plänen aus dem Geistesleben. Das Wie des Bauens verantwortet sie aus eigener Sachkenntnis; was in den Räumen geschieht, bestimmt allein das Geistesleben. Kein Hörsaal trägt die Bedingung seines Stifters in sich. Die Wirtschaft gibt dem Geist eine Herberge — und betritt sie nur als Gast.
         text: >
-          Denken kann man überall – aber Forschen braucht ein Labor, Lehren ein
-          Schulhaus, Heilen eine Praxis, Kunst ein Atelier und eine Bühne. Das
-          Geistesleben ist auf Orte und Werkzeuge angewiesen, die es nicht
-          selbst herstellen kann: Gebäude, Instrumente, Bücher, Rechner, Bühnen.
-          Die Wirtschaft baut und erhält sie, nach Ideen und Plänen aus dem
-          Geistesleben – das ist ihre eigene Kompetenz:
-          bauen, ausstatten, instand halten. Die Verantwortung ist dabei klar
-          geteilt. Das Wie des Bauens verantwortet die Wirtschaft aus eigener
-          Sachkenntnis. Aber was in den Räumen geschieht – wie gelehrt, was
-          erforscht, was gespielt wird – das bestimmt allein das Geistesleben.
-          Kein Hörsaal trägt die Bedingung seines Stifters in sich, kein Labor
-          die Erwartung eines bestimmten Ergebnisses. Die Wände sind
-          wirtschaftliches Werk, der Raum dazwischen ist frei. So gibt die
-          Wirtschaft dem Geist eine Herberge – und betritt sie nur als Gast,
-          nicht als Hausherr.
+          Denken kann man überall – aber Forschen braucht ein Labor, Lehren ein Schulhaus, Heilen eine Praxis, Kunst ein Atelier und eine Bühne. Das Geistesleben ist auf Orte und Werkzeuge angewiesen, die es nicht selbst herstellen kann: Gebäude, Instrumente, Bücher, Rechner, Bühnen. Die Wirtschaft baut und erhält sie, nach Ideen und Plänen aus dem Geistesleben – das ist ihre eigene Kompetenz: bauen, ausstatten, instand halten. Die Verantwortung ist dabei klar geteilt. Das Wie des Bauens verantwortet die Wirtschaft aus eigener Sachkenntnis. Aber was in den Räumen geschieht – wie gelehrt, was erforscht, was gespielt wird – das bestimmt allein das Geistesleben. Kein Hörsaal trägt die Bedingung seines Stifters in sich, kein Labor die Erwartung eines bestimmten Ergebnisses. Die Wände sind wirtschaftliches Werk, der Raum dazwischen ist frei. So gibt die Wirtschaft dem Geist eine Herberge – und betritt sie nur als Gast, nicht als Hausherr.
         references:
           - id: 6d120d05-e2a5-452e-a1d6-7286d8367f06
             chunk_id: 310dfc75-46af-551c-8554-d55f9bf1a402
@@ -4012,38 +3963,17 @@ felder:
       - schlagwort: Verlässlichkeit
         schlagsatz: Getragen wird in Jahren, nicht in Stunden.
         kurztext: >
-          Geistige Arbeit lässt sich nicht in Stundenzettel pressen. Die
-          Wirtschaft bestimmt nicht, wie ein Geistesarbeiter seine Zeit einteilt
-          — das ist Sache des sich selbst verwaltenden Geisteslebens. Was sie
-          leisten muss: die Versorgung dauerhaft sicherstellen, ohne zu
-          bewerten, ob dieses Jahr etwas hervorbringt. Was von außen wie
-          Stillstand aussieht, kann innere Reifung sein. Wer nicht weiß, ob er
-          im nächsten Jahr noch arbeiten kann, hat keine Muße, sondern eine
-          Frist. Wenn kein Geistesarbeiter mehr versteht, in welche Richtung ein
-          Kollege unterwegs ist, dann muss er etwas anderes machen. Die
-          Wirtschaft trägt die Zeit — das Urteil über die Zeit trägt der Geist.
+          Geistige Arbeit lässt sich nicht in Stundenzettel pressen. Wie ein Geistesarbeiter seine Zeit einteilt, ist Sache des Geisteslebens. Die Wirtschaft sichert die Versorgung dauerhaft, ohne zu bewerten, ob dieses Jahr etwas hervorbringt. Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, hat keine Muße, sondern eine Frist. Findet über lange Zeit niemand mehr Zugang zu dem, was einer tut, muss er etwas anderes machen — das erkennt der Geist, nicht die Wirtschaft.
         text: >
-          Geistige Arbeit lässt sich nicht in Zeitkontingente pressen.
-          Erkenntnis reift nicht im Takt der Stundenzettel, und ein Gedanke, der
-          etwas verändert, kommt nicht nach Fahrplan. Deshalb kann die
-          Wirtschaft nicht bestimmen, wie ein Geistesarbeiter seine Zeit
-          einteilt. Das ist allein Sache des sich selbst verwaltenden
-          Geisteslebens. Was die Wirtschaft leisten kann und muss, ist etwas
-          anderes: Sie kann die Versorgung dauerhaft sicherstellen. Sie gibt
-          nicht nur das tägliche Brot, sondern die Gewissheit, dass der
-          Geistesarbeiter auch morgen forschen kann – ohne zu bewerten, ob seine
-          Arbeit in diesem Jahr etwas hervorbringt. Dieses Urteil steht ihr
-          nicht zu, denn ihre Maßstäbe greifen hier nicht. Was von außen wie
-          Stillstand aussieht, kann innere Reifung sein. Genau weil die
-          Wirtschaft nicht beurteilen kann, was fruchtbar ist, muss ihre
-          Unterstützung verlässlich sein. Wer nicht weiß, ob er im nächsten Jahr
-          noch arbeiten kann, hat keine Muße, sondern eine Frist. Diese
-          Verlässlichkeit ist keine Gnade, sondern Pflicht: Die Wirtschaft lebt
-          von den Erkenntnissen, die im Geistesleben heranreifen. Wenn kein
-          Geistesarbeiter mehr versteht, in welche Richtung ein Kollege
-          unterwegs ist, dann muss er etwas anderes machen. Die Wirtschaft
-          trägt die Zeit – das Urteil über die Zeit trägt der Geist.
+          Geistige Arbeit lässt sich nicht in Zeitkontingente pressen. Erkenntnis reift nicht im Takt der Stundenzettel, und ein Gedanke, der etwas verändert, kommt nicht nach Fahrplan. Deshalb kann die Wirtschaft nicht bestimmen, wie ein Geistesarbeiter seine Zeit einteilt. Das ist allein Sache des sich selbst verwaltenden Geisteslebens. Was die Wirtschaft leisten kann und muss, ist etwas anderes: Sie kann die Versorgung dauerhaft sicherstellen. Sie gibt nicht nur das tägliche Brot, sondern die Gewissheit, dass der Geistesarbeiter auch morgen forschen kann – ohne zu bewerten, ob seine Arbeit in diesem Jahr etwas hervorbringt. Dieses Urteil steht ihr nicht zu, denn ihre Maßstäbe greifen hier nicht. Was von außen wie Stillstand aussieht, kann innere Reifung sein. Genau weil die Wirtschaft nicht beurteilen kann, was fruchtbar ist, muss ihre Unterstützung verlässlich sein. Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, hat keine Muße, sondern eine Frist. Diese Verlässlichkeit ist keine Gnade, sondern Pflicht: Die Wirtschaft lebt von den Erkenntnissen, die im Geistesleben heranreifen. Findet über lange Zeit niemand mehr Zugang zu dem, was einer tut — kein Lernender, kein Fachgenosse —, dann muss er etwas anderes machen; das zu erkennen ist Sache des Geisteslebens, nicht der Wirtschaft. Die Wirtschaft trägt die Zeit – das Urteil über die Zeit trägt der Geist.
         references:
+          - id: bcc480e3-edb4-4c45-a300-2d17f3301074
+            chunk_id: 09417ba6-7c40-5210-afa9-8aade3df4a4b
+            chunk_type: secondary_book
+            source_id: e784e17d-d6f2-5f21-85bc-9f496c3271d6
+            relation: begruendet
+            relevance: 0.8
+            begruendung: "Das Geistesleben beruht in seiner Geltung auf dem freien Verständnis derjenigen, die es entgegenzunehmen nötig haben — begründet, dass über Fortgang oder Ende einer geistigen Arbeit die freie Aufnahme entscheidet, nicht die Wirtschaft."
           - id: 8de8ecdc-d83d-493e-9e01-d1f95d67cb82
             chunk_id: 9e1e20c6-a122-5b2f-8476-5ab422b764bf
             chunk_type: secondary_book
@@ -4083,50 +4013,9 @@ felder:
       - schlagwort: Gabe
         schlagsatz: Mit der Gabe endet der Anspruch.
         kurztext: >
-          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren;
-          seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen: als
-          Unterhalt, den die Wirtschaft denen unmittelbar gibt, die im
-          Geistesleben arbeiten; als freie Schenkung, mit der Menschen zeigen,
-          was sie schätzen; und aus dem alternden Geld, das am Ende seiner
-          Laufzeit nur noch geschenkt werden kann. Geld, das abläuft, stellt
-          keine Bedingungen. Das Geistesleben prüft sich selbst: durch die
-          Aufnahme derer, die lernen, und durch das Urteil der Fachgenossen.
-          Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht.
-          Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen,
-          verkümmert die Arbeit. Aus Zahlungsmittel wird Möglichkeit.
+          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen: als Unterhalt, als freie Schenkung, mit der Menschen zeigen, was sie schätzen, und aus dem alternden Geld, das am Ende seiner Laufzeit nur noch geschenkt werden kann. Geld, das abläuft, stellt keine Bedingungen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit.
         text: >
-          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren;
-          seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen. Der
-          erste sichert den Grund, wie beim Rechtsleben: Wer im Geistesleben
-          arbeitet, gehört als Verbraucher einer Wirtschaftskörperschaft an und
-          erhält von ihr unmittelbar, was er zum Leben braucht. Was er selbst
-          nicht am Boden erarbeitet, leisten die anderen für ihn mit. Das ist
-          kein Lohn, denn was ein Lehrer gibt, lässt sich nicht bezahlen. Der
-          zweite Weg ist die freie Schenkung aus dem, was einer zum Leben hat:
-          Wer einen Lehrer, eine Ärztin, ein Werk schätzt, gibt von seinem
-          Kaufgeld — Geld mit genügend Laufzeit, damit der Beschenkte frei
-          darüber verfügen kann. Hier spricht die freie Wertschätzung: Niemand
-          verkauft, niemand kauft, und doch erfährt der Geistesarbeiter
-          unmittelbar, wem seine Arbeit Bedürfnis ist. Der dritte Weg liegt im
-          Geld selbst. In einer gesunden Wirtschaft altert es: Junges Geld
-          taugt zum Leihen und Unternehmen, altes verliert diese Kraft und kann
-          am Ende nur noch geschenkt werden — gerade so, dass der Beschenkte
-          noch damit kaufen kann. Was sich sonst in Grund und Boden staut,
-          fließt so dem Geistesleben zu; die Assoziationen leiten es über und
-          geben junges Geld neu aus. Geld, das abläuft, stellt keine
-          Bedingungen: Mit der Gabe endet der Anspruch, weil nichts
-          zurückbleibt, was fordern kann. Es braucht keinen Kapitalstock, der
-          bewahrt wird, und keinen Stifter, dessen Wille fortgilt. Auf allen
-          drei Wegen ist das Geben wirtschaftliche Tat; wen und was es trägt,
-          entscheidet das Geistesleben. Es prüft sich selbst: durch die freie
-          Aufnahme derer, die lernen und sich anvertrauen, und durch das Urteil
-          der Fachgenossen. Wem niemand zuhört, den trägt auch das freieste
-          Geistesleben nicht. Geistesleben und Schenkungsstrom nähren einander
-          im Kreislauf: Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben
-          versiegen, verkümmert die Arbeit — und mit ihr der Anlass zu geben.
-          An diesem Puls lesen die Assoziationen die Gesundheit des Ganzen ab:
-          Aus Zahlungsmittel wird Möglichkeit, und der Strom selbst wird zum
-          Lebenszeichen.
+          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen. Der erste ist der Unterhalt (siehe dort): Er sichert den Grund, wie beim Rechtsleben, und ist kein Lohn, denn was ein Lehrer gibt, lässt sich nicht bezahlen. Der zweite Weg ist die freie Schenkung aus dem, was einer zum Leben hat: Wer einen Lehrer, eine Ärztin, ein Werk schätzt, gibt von seinem Kaufgeld — Geld mit genügend Laufzeit, damit der Beschenkte frei darüber verfügen kann. Hier spricht die freie Wertschätzung: Niemand verkauft, niemand kauft, und doch erfährt der Geistesarbeiter unmittelbar, wem seine Arbeit Bedürfnis ist. Der dritte Weg liegt im Geld selbst. In einer gesunden Wirtschaft altert es: Junges Geld taugt zum Leihen und Unternehmen, altes verliert diese Kraft und kann am Ende nur noch geschenkt werden — gerade so, dass der Beschenkte noch damit kaufen kann. Was sich sonst in Grund und Boden staut, fließt so dem Geistesleben zu; die Assoziationen leiten es über und geben junges Geld neu aus. Geld, das abläuft, stellt keine Bedingungen: Mit der Gabe endet der Anspruch, weil nichts zurückbleibt, was fordern kann. Es braucht keinen Kapitalstock, der bewahrt wird, und keinen Stifter, dessen Wille auf ewig fortgilt. Auf allen drei Wegen ist das Geben wirtschaftliche Tat; wen und was es trägt, entscheidet das Geistesleben. Es prüft sich selbst: durch die freie Aufnahme derer, die lernen und sich anvertrauen, und durch das Urteil der Fachgenossen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Geistesleben und Schenkungsstrom nähren einander im Kreislauf: Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit — und mit ihr der Anlass zu geben. An diesem Puls lesen die Assoziationen die Gesundheit des Ganzen ab: Aus Zahlungsmittel wird Möglichkeit, und der Strom selbst wird zum Lebenszeichen.
         references:
           - id: a2d108f4-72e0-42ca-8f4c-f7bc81a21001
             chunk_id: 151042c4-34b6-5247-94c5-a274fa1c3372
@@ -4167,67 +4056,54 @@ felder:
       - schlagwort: Empfang
         schlagsatz: Empfangen wird der Mensch — mit dem, was er mitbringt.
         kurztext: >
-          Die Wirtschaft schreibt der Schule nicht vor, wen sie braucht — sie
-          wartet, wer kommt. Was ein Mensch aus einem freien Geistesleben
-          mitbringt, hat niemand bestellt; die Wirtschaft empfängt es und
-          richtet sich danach ein. Menschen wollen im Strom der Zeit
-          vorankommen und nicht ausführen, was andere für sie vorbereitet
-          haben. Die Sorge, ihre Fähigkeiten passen nicht, ist unbegründet:
-          Was nicht passt, ist das Neue, und wer etwas wirklich kann, findet
-          Menschen, die genau das suchen. Linux hat niemand in Auftrag
-          gegeben — heute läuft ein Großteil der Server darauf. Eine
-          Wirtschaft, die empfängt, was sie nicht bestellt hat, bekommt ihre
-          Zukunft geschenkt.
+          Die Wirtschaft schreibt der Schule nicht vor, wen sie braucht — sie wartet, wer kommt. Was ein Mensch aus einem freien Geistesleben mitbringt, hat niemand bestellt; die Wirtschaft empfängt es und richtet sich danach ein. Wer etwas wirklich kann, findet Menschen, die genau das suchen. Linux hat niemand in Auftrag gegeben — heute läuft ein Großteil der Server darauf. Eine Wirtschaft, die empfängt, was sie nicht bestellt hat, bekommt ihre Zukunft geschenkt.
         text: >
-          Die Wirtschaft schreibt der Schule nicht vor, wen sie braucht — sie
-          wartet, wer kommt. Was ein Mensch kann, wenn er aus einem freien
-          Geistesleben in die Arbeit tritt, hat niemand bestellt: Es ist das,
-          was in ihm veranlagt war und sich entfalten durfte. Die Wirtschaft
-          legt nicht in den Menschen an, sie nimmt auf, was in ihm angelegt
-          ist. Mit jedem Menschen, sagt Steiner, „werden neue Kräfte aus
-          unbekannten Tiefen heraus geboren; die haben wir zu erziehen, und
-          wir haben zu warten, was sie hineintragen in das Leben“. Die
-          Wirtschaft empfängt diese Kräfte und richtet sich nach ihnen ein,
-          statt sie auf das Bestehende zuzuschneiden. Das ist kein Opfer.
-          Menschen wollen im Strom der Zeit vorankommen und nicht ausführen,
-          was andere für sie vorbereitet haben; wer das darf, bringt Eifer und
-          Lust mit, und die lassen sich nicht bestellen. Die Sorge, die
-          mitgebrachten Fähigkeiten passen nicht zum Bedarf, ist unbegründet.
-          Was nicht passt, ist das Neue — und wer etwas wirklich kann, findet
-          Menschen, die genau das suchen. Sie zu finden ist das Spannende,
-          nicht das Risiko. Open Source zeigt es: Linux hat niemand in Auftrag
-          gegeben. Ein Student hat es begonnen, weil er es brauchte und
-          konnte; heute läuft ein Großteil der Server der Welt darauf, und die
-          Unternehmen haben sich danach eingerichtet — sie geben den Menschen
-          einen Platz, damit sie weitertun, was sie ohnehin tun. Was
-          die Wirtschaft braucht, darf sie zeigen: Sie öffnet ihre Werkstätten,
-          schickt ihre Erfahrenen als Lehrer zur Jugend und macht sichtbar, was
-          fehlt. Vorschreiben darf sie nichts. Der Verzicht auf den nahen
-          Nutzen ist die Bedingung des fernen: Eine Wirtschaft, die empfängt,
-          was sie nicht bestellt hat, bekommt ihre Zukunft geschenkt.
+          Die Wirtschaft schreibt der Schule nicht vor, wen sie braucht — sie wartet, wer kommt. Was ein Mensch kann, wenn er aus einem freien Geistesleben in die Arbeit tritt, hat niemand bestellt: Es ist das, was in ihm veranlagt war und sich entfalten durfte. Die Wirtschaft legt nicht in den Menschen an, sie nimmt auf, was in ihm angelegt ist. Mit jedem Menschen, sagt Steiner, „werden neue Kräfte aus unbekannten Tiefen heraus geboren; die haben wir zu erziehen, und wir haben zu warten, was sie hineintragen in das Leben“. Die Wirtschaft empfängt diese Kräfte und richtet sich nach ihnen ein, statt sie auf das Bestehende zuzuschneiden. Das ist kein Opfer. Menschen wollen im Strom der Zeit vorankommen und nicht ausführen, was andere für sie vorbereitet haben; wer das darf, bringt Eifer und Lust mit, und die lassen sich nicht bestellen. Die Sorge, die mitgebrachten Fähigkeiten passen nicht zum Bedarf, ist unbegründet. Was nicht passt, ist das Neue — und wer etwas wirklich kann, findet Menschen, die genau das suchen. Sie zu finden ist das Spannende, nicht das Risiko. Open Source zeigt es: Linux hat niemand in Auftrag gegeben. Ein Student hat es begonnen, weil er es brauchte und konnte; heute läuft ein Großteil der Server der Welt darauf, und die Unternehmen haben sich danach eingerichtet — sie geben den Menschen einen Platz, damit sie weitertun, was sie ohnehin tun. Was die Wirtschaft braucht, darf sie zeigen: Sie öffnet ihre Werkstätten, schickt ihre Erfahrenen als Lehrer zur Jugend und macht sichtbar, was fehlt. Vorschreiben darf sie nichts. Der Verzicht auf den nahen Nutzen ist die Bedingung des fernen: Eine Wirtschaft, die empfängt, was sie nicht bestellt hat, bekommt ihre Zukunft geschenkt.
+        references:
+          - id: e402af1b-a6a5-4282-be85-e5179b67858a
+            chunk_id: 4d66aa46-620a-57a9-90d6-05e52059d13e
+            chunk_type: secondary_book
+            source_id: ad8f3976-697e-56a9-a611-b6f38ac7572c
+            relation: begruendet
+            relevance: 0.95
+            begruendung: "Mit jedem Menschen werden neue Kräfte aus unbekannten Tiefen geboren; wir haben zu warten, was sie ins Leben hineintragen, und dürfen es nicht durch bestehende Gesetze oder Organisationen tyrannisieren — Quelle des Steiner-Zitats und Kern des Aspekts."
         chunk_id: e1f9832a-037c-4d44-947a-11b0b2dddd18
       - schlagwort: Begegnung
         schlagsatz: Wer etwas kann und wer etwas braucht, finden einander.
         kurztext: >
-          Wenn niemand von oben zuteilt, braucht es einen Ort, an dem Fähigkeit
-          und Bedarf einander finden. Die Wirtschaft stellt ihn bereit — nicht
-          als Markt, sondern als Raum, als Buffet, als Kongress und als
-          Wettbewerb, in denen sichtbar wird, was
-          da ist und was fehlt: Der Forscher findet den Betrieb, die Ärztin die
-          Gemeinschaft, der Meister den Lernenden. Kein Gremium filtert, kein
-          Antrag steht dazwischen, kein Indikator ersetzt das Urteil derer, die
-          in der Sache stehen. Die Wirtschaft baut den Raum und hält ihn offen; was darin
-          geschieht, bestimmen die Begegnenden selbst. Zuordnung ohne Zuteilung:
-          aus der lebendigen Kenntnis derer, die geben und die empfangen.
+          Wenn niemand von oben zuteilt, braucht es Orte, an denen Fähigkeit und Bedarf einander finden. Die Wirtschaft stellt sie bereit — nicht als Markt, sondern als Raum, Buffet, Kongress und Wettbewerb: Der Forscher findet den Betrieb, die Ärztin die Gemeinschaft, der Meister den Lernenden. Kein Gremium filtert, kein Antrag steht dazwischen. Die Wirtschaft hält den Raum offen; was darin geschieht, bestimmen die Begegnenden selbst. Zuordnung ohne Zuteilung.
         text: >
           Wenn niemand von oben zuteilt, braucht es einen Ort, an dem sich Fähigkeit und Bedarf begegnen. Die Wirtschaft stellt diesen Ort bereit — nicht als Markt, auf dem getauscht wird, sondern als Raum, als Buffet, als Kongress und als Wettbewerb, in denen sichtbar wird, was da ist und was fehlt: Der Forscher, der eine Frage hat, findet den Betrieb, der sie braucht; die Ärztin, die eine Methode entwickelt, findet die Gemeinschaft, die sie erproben will; der Handwerksmeister, der ausbilden kann, findet den jungen Menschen, der lernen will. Was in einer gesunden Ordnung die Assoziation leistet — Erzeuger, Händler und Verbraucher bringen ihr Wissen zusammen, damit das Richtige zum Richtigen kommt —, gilt hier für die Schnittstelle zwischen Wirtschaft und Geist: Die Menschen, die etwas können, und die Menschen, die etwas brauchen, treten einander gegenüber und entscheiden aus eigener Kenntnis, was zusammengehört. Kein Gremium filtert, kein Antrag steht dazwischen, kein Indikator ersetzt das Urteil derer, die in der Sache stehen. Die Wirtschaft baut den Raum und hält ihn offen — aber was darin geschieht, bestimmen die Begegnenden selbst. So entsteht Zuordnung ohne Zuteilung: nicht geplant, nicht zufällig, sondern aus der lebendigen Kenntnis derer, die geben und die empfangen.
+        references:
+          - id: 6426faf0-6770-40cd-99f6-9b8098ff7495
+            chunk_id: b048aa30-7ce2-51f7-8700-9579f5debff4
+            chunk_type: book
+            source_id: f8e6c475-a0e5-4081-b265-61a7536a183e
+            relation: erlaeutert
+            relevance: 0.85
+            begruendung: "Menschen mit Erfahrung aus dem Wirtschaftsleben finden den Übergang in die Organisation des Geisteslebens und wirken dort befruchtend, und umgekehrt — erläutert die Begegnung an der Schnittstelle von Wirtschaft und Geist."
+          - id: 55432be7-3554-4afa-a1a3-f8551cf0df85
+            chunk_id: 09417ba6-7c40-5210-afa9-8aade3df4a4b
+            chunk_type: secondary_book
+            source_id: e784e17d-d6f2-5f21-85bc-9f496c3271d6
+            relation: begruendet
+            relevance: 0.8
+            begruendung: "Das Geistesleben beruht in seiner Geltung auf dem freien Verständnis derjenigen, die es entgegenzunehmen nötig haben — begründet die Zuordnung ohne Zuteilung aus der Kenntnis derer, die geben und empfangen."
         chunk_id: b6d78c19-71f6-446c-9ed4-775828354d71
       - schlagwort: Brüderlichkeit
         schlagsatz: Füreinander arbeiten, statt gegeneinander rechnen.
         kurztext: >
-          Brüderlichkeit ist keine Gefühlsangelegenheit. Sie ist eine Erkenntnis: Meine Arbeit lebt von Fähigkeiten, die andere in Freiheit entwickelt haben. Was ich empfange, gebe ich zurück — an Menschen, deren Früchte ich vielleicht nie sehen werde. Wir alle leben fast ausschließlich von der Arbeit anderer Menschen. Alleine würden wir sterben. Wer das versteht, rechnet nicht. So wie der Rechtssinn aus Einsicht in das Gesetz handelt, handelt der wirtschaftende Mensch aus Einsicht in die gegenseitige Abhängigkeit. Am reinsten zeigt sie sich dort, wo die Wirtschaft dem Geist gibt: dem, der nichts tauschen kann und alles schenkt.
+          Brüderlichkeit ist keine Gefühlsangelegenheit, sondern eine Erkenntnis: Meine Arbeit lebt von Fähigkeiten, die andere in Freiheit entwickelt haben. Wir alle leben fast ausschließlich von der Arbeit anderer Menschen. Alleine würden wir sterben. Wer das versteht, rechnet nicht. Der wirtschaftende Mensch handelt aus Einsicht in die gegenseitige Abhängigkeit. Am reinsten zeigt sie sich dort, wo die Wirtschaft dem Geist gibt: dem, der nichts tauschen kann und alles schenkt.
         text: >
           Brüderlichkeit ist keine Gefühlsangelegenheit. Sie ist eine Erkenntnis: Meine Arbeit lebt von Fähigkeiten, die andere in Freiheit entwickelt haben. Was ich empfange, gebe ich zurück – an Menschen, deren Früchte ich vielleicht nie sehen werde. Wir alle leben fast ausschließlich von der Arbeit anderer Menschen. Alleine würden wir sterben. Wer das versteht, rechnet nicht. Er gibt nicht aus Pflicht und erwartet keinen Dank, sondern handelt aus Einsicht in den Zusammenhang. So wie der Rechtssinn aus Einsicht in das Gesetz handelt, so handelt der wirtschaftende Mensch aus Einsicht in die gegenseitige Abhängigkeit. Brüderlichkeit ist das Leitprinzip des Wirtschaftslebens. Sie ist die Grundlage, ohne die keine Struktur trägt. Am reinsten zeigt sie sich dort, wo die Wirtschaft dem Geist gibt: dem Bruder, der nichts tauschen kann und alles schenkt.
+        references:
+          - id: 40fcdc98-7f8a-4bc0-90ca-89f3bb9d7e58
+            chunk_id: ab38b8ef-b672-5ee6-b43c-b32abf064d09
+            chunk_type: secondary_book
+            source_id: ac3bf276-e37f-56b0-8d05-4788cfc2018e
+            relation: begruendet
+            relevance: 0.9
+            begruendung: "Je weiter die Arbeitsteilung vorrückt, desto mehr arbeitet einer für die anderen und nie für sich; wirtschaftlich ist der Egoismus unmöglich, und das ist nicht ethisch, sondern rein wirtschaftlich gemeint — begründet Brüderlichkeit als Erkenntnis statt Gefühl."
         chunk_id: 4280857f-62c5-4ac2-9d14-7ca8313ba76a
     chunk_id: b03fe225-3502-46d9-9bf8-c3c4248e1fb7
 
