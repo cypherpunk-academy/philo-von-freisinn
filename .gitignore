@@ -2,8 +2,18 @@
 .DS_Store
 __pycache__/
 
-# Band 2 posters: only the named print JPGs
+# Band 2 posters: the self-contained SVGs, not the raster JPG
 projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/*
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/gesundheit-und-krankheit-des-sozialen-organismus-a0.jpg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/gesundheit-und-krankheit-des-sozialen-organismus-a2.jpg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*-a2.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*-a2.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*-a2.svg
 
