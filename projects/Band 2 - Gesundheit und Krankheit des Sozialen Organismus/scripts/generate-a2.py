@@ -30,6 +30,8 @@ Dreiecksflaechen gelegt; fehlen sie, bleibt die graue Flaeche.
 Hintergrund (optional): hintergrund.jpg fuellt die Seite
 statt der Beige-Flaeche (DIN-A, z. B. A0-Zuschnitt).
 """
+import argparse
+import base64
 import math
 import os
 import pathlib
@@ -37,6 +39,8 @@ import re
 import shutil
 import subprocess
 import xml.sax.saxutils as xml
+
+from poster_i18n import t, t_lines, translate_fields
 
 # ---------------------------------------------------------------- Seite (DIN A2 Hochformat)
 # 1 SVG-Einheit = 0.1 mm  →  A2 = 420×594 mm = 4200×5940 Einheiten
@@ -404,7 +408,7 @@ def load_yaml_fields(path=None):
 
 def yaml_arc_content():
     """Halbkreis-Labels, Strahlen und 7-Zeiler aus der YAML."""
-    fields = load_yaml_fields()
+    fields = translate_fields(load_yaml_fields())
     missing = [fid for pair in ARC_FIELD.values() for fid in pair
                if fid not in fields]
     if missing:
@@ -414,12 +418,17 @@ def yaml_arc_content():
     blocks_g, blocks_k = [], []
     for idx in range(9):
         gid, kid = ARC_FIELD[idx]
-        prefix = DIRECTION_PREFIX[idx]
+        prefix = t_lines("\n".join(DIRECTION_PREFIX[idx]),
+                         context=f"direction.{idx}")
         g, k = fields[gid], fields[kid]
-        g_title = TITLE_WRAP.get(gid) or wrap_line(
-            g["titel"], FONT_SIZE, LABEL_TITLE_MAX_W, bold=True)
-        k_title = TITLE_WRAP.get(kid) or wrap_line(
-            k["titel"], FONT_SIZE, LABEL_TITLE_MAX_W, bold=True)
+        tw_g = TITLE_WRAP.get(gid)
+        g_title = (t_lines("\n".join(tw_g), context=f"title_wrap.{gid}")
+                   if tw_g else wrap_line(
+                       g["titel"], FONT_SIZE, LABEL_TITLE_MAX_W, bold=True))
+        tw_k = TITLE_WRAP.get(kid)
+        k_title = (t_lines("\n".join(tw_k), context=f"title_wrap.{kid}")
+                   if tw_k else wrap_line(
+                       k["titel"], FONT_SIZE, LABEL_TITLE_MAX_W, bold=True))
         labels_g.append(prefix + g_title)
         labels_k[idx] = prefix + k_title
         if idx in BLOCK_SIDE:
@@ -451,6 +460,78 @@ def font_face_svg():
         '    ]]></style>\n'
         '  </defs>'
     )
+
+
+def standalone_svg(svg):
+    """Bilder und Special Elite inline. Text bleibt Text, Georgia bleibt der Name."""
+    cache = {}
+
+    def data_uri(path):
+        uri = cache.get(path)
+        if uri is None:
+            ext = os.path.splitext(path)[1].lower()
+            mime = {
+                ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+                ".png": "image/png", ".svg": "image/svg+xml",
+                ".ttf": "font/ttf",
+            }.get(ext)
+            if mime is None:
+                raise SystemExit(f"Unbekannter Dateityp für Data-URI: {path}")
+            with open(path, "rb") as f:
+                raw = f.read()
+            uri = "data:" + mime + ";base64," + base64.b64encode(raw).decode("ascii")
+            cache[path] = uri
+        return uri
+
+    def resolve(url):
+        if url.startswith(("data:", "http://", "https://", "#")):
+            return None
+        path = url
+        if url.startswith("file://"):
+            from urllib.parse import unquote, urlparse
+            path = unquote(urlparse(url).path)
+        if os.path.isfile(path):
+            return path
+        name = os.path.basename(path)
+        for folder in (os.path.join(_DIR, "assets"),
+                       os.path.normpath(os.path.join(_DIR, "..", "..", "assets"))):
+            candidate = os.path.join(folder, name)
+            if os.path.isfile(candidate):
+                return candidate
+        raise SystemExit(f"Lokale Datei nicht gefunden: {url}")
+
+    n_images = 0
+
+    def repl_tag(match):
+        nonlocal n_images
+        replaced = 0
+
+        def repl_href(hm):
+            nonlocal replaced
+            path = resolve(hm.group(3))
+            if path is None:
+                return hm.group(0)
+            replaced += 1
+            return f"{hm.group(1)}={hm.group(2)}{data_uri(path)}{hm.group(2)}"
+
+        tag = re.sub(
+            r"""((?:xlink:)?href)\s*=\s*(['"])(.*?)\2""",
+            repl_href, match.group(0))
+        if replaced:
+            n_images += 1
+        return tag
+
+    svg = re.sub(r"<image\b[^>]*>", repl_tag, svg)
+    if n_images == 0:
+        raise SystemExit("Keine Bilder zum Einbetten gefunden")
+    special = resolve(FONT_DERIVED_FILE)
+    svg, n = re.subn(
+        r"(font-family:\s*'Special Elite';\s*src:\s*url\(')[^']+('\))",
+        lambda m: m.group(1) + data_uri(special) + m.group(2),
+        svg, count=1)
+    if n != 1:
+        raise SystemExit("Special-Elite-@font-face nicht gefunden")
+    return svg, n_images
 
 
 def copy_derived_font(out_dir):
@@ -786,9 +867,17 @@ def vertex_lines(txt):
     return [txt]
 
 
+def _translated_vertex_labels():
+    result = []
+    for i, label in enumerate(VERTEX_LABELS):
+        joined = "\n".join(label) if isinstance(label, list) else label
+        result.append(t_lines(joined, context=f"vertex.{i}"))
+    return result
+
+
 def vertex_items(a, b, c, centroid):
     items = []
-    for V, txt in zip((a, b, c), VERTEX_LABELS):
+    for V, txt in zip((a, b, c), _translated_vertex_labels()):
         d = norm(sub(V, centroid))
         items.append((add(V, mul(d, V_GAP)), txt))
     return items
@@ -1250,10 +1339,10 @@ def qr_svg(cx, cy):
         "  </g>",
         f'  <text x="{cx - q * 0.7071 - pad - FOOTER_GAP:.2f}" y="{cy:.2f}" '
         f'font-family="{FONT_DERIVED}" font-size="{QR_A2_FONT:.2f}" fill="{TXT_COLOR}" '
-        f'text-anchor="end" dominant-baseline="central">{xml.escape(QR_A2_LEFT)}</text>',
+        f'text-anchor="end" dominant-baseline="central">{xml.escape(t(QR_A2_LEFT, context="qr.left"))}</text>',
         f'  <text x="{cx + q * 0.7071 + pad + FOOTER_GAP:.2f}" y="{cy:.2f}" '
         f'font-family="{FONT_DERIVED}" font-size="{QR_A2_FONT:.2f}" fill="{TXT_COLOR}" '
-        f'dominant-baseline="central">{xml.escape(QR_A2_RIGHT)}</text>',
+        f'dominant-baseline="central">{xml.escape(t(QR_A2_RIGHT, context="qr.right"))}</text>',
     ]
 
 
@@ -1280,13 +1369,13 @@ def footer_svg(cx=None):
         'clip-path="url(#footer-avatar-clip)" preserveAspectRatio="xMidYMid slice"/>',
         f'  <text x="{x_left:.2f}" y="{bottom:.2f}" font-family="{FONT_DERIVED}" '
         f'font-size="{FOOTER_FONT_BIG:.2f}" fill="{TXT_COLOR}" text-anchor="end">'
-        f'{esc(FOOTER_NAME)}</text>',
+        f'{esc(t(FOOTER_NAME, context="footer.name"))}</text>',
         f'  <text x="{x_right:.2f}" y="{bottom - 2 * FOOTER_LH:.2f}" '
         f'font-family="{FONT_DERIVED}" font-size="{FOOTER_FONT_SMALL:.2f}" '
-        f'fill="{TXT_COLOR}">{esc(FOOTER_CURATED)}</text>',
+        f'fill="{TXT_COLOR}">{esc(t(FOOTER_CURATED, context="footer.curated"))}</text>',
         f'  <text x="{x_right:.2f}" y="{bottom - FOOTER_LH:.2f}" '
         f'font-family="{FONT_DERIVED}" font-size="{FOOTER_FONT_BIG:.2f}" '
-        f'fill="{TXT_COLOR}">{esc(FOOTER_CURATOR)}</text>',
+        f'fill="{TXT_COLOR}">{esc(t(FOOTER_CURATOR, context="footer.curator"))}</text>',
         f'  <text x="{x_right:.2f}" y="{bottom:.2f}" font-family="{FONT_DERIVED}" '
         f'font-size="{FOOTER_FONT_SMALL:.2f}" fill="{TXT_COLOR}">'
         f'{esc(FOOTER_URL)}</text>',
@@ -1326,7 +1415,10 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
             LABEL_NUDGE_KRANK, BLOCK_NUDGE_KRANK)
 
         # Leitprinzipien im Inneren (lokale Koordinaten, vor Font-Skalierung)
-        kra_inner = inner_labels(la, lb, lc, INNER_KRANK, recht_style={
+        _inner_krank = tuple(
+            t(w, context=f"inner.krank.{i}")
+            for i, w in enumerate(INNER_KRANK))
+        kra_inner = inner_labels(la, lb, lc, _inner_krank, recht_style={
             "scale": VORRECHTE_SCALE,
             "leg_t": VORRECHTE_LEG_T,
             "inset_frac": VORRECHTE_INSET_FRAC,
@@ -1349,7 +1441,10 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
             "outward": True,
             "baseline": "alphabetic",
         })
-        ges_inner = inner_labels(la, lb, lc, INNER_GESUND, recht_style={
+        _inner_gesund = tuple(
+            t(w, context=f"inner.gesund.{i}")
+            for i, w in enumerate(INNER_GESUND))
+        ges_inner = inner_labels(la, lb, lc, _inner_gesund, recht_style={
             "scale": VORRECHTE_SCALE,
             "leg_t": VORRECHTE_LEG_T,
             "inset_frac": VORRECHTE_INSET_FRAC,
@@ -1388,12 +1483,14 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
         # Beides in die jeweilige A2-Haelfte einpassen (Breite + Hoehe)
         # Hauptueberschrift oben: Schriftgroesse so, dass die laengste Zeile
         # ≈ 90% der Seitenbreite einnimmt.
-        _title_len = max(len(s) for s in MAIN_TITLE_LINES)
+        _main_title = t_lines(
+            "\n".join(MAIN_TITLE_LINES), context="main_title")
+        _title_len = max(len(s) for s in _main_title)
         title_frac = A2_TITLE_WIDTH_FRAC if a2_page else MAIN_TITLE_WIDTH_FRAC
         MAIN_TITLE_FONT = ((title_frac * PAGE_W) / (0.52 * _title_len)) * 0.85
         MAIN_TITLE_LINE_H = MAIN_TITLE_FONT * 1.12
         MAIN_TITLE_BAND = (PAGE_MARGIN + MAIN_TITLE_FONT * 0.55
-                           + (len(MAIN_TITLE_LINES) - 1) * MAIN_TITLE_LINE_H
+                           + (len(_main_title) - 1) * MAIN_TITLE_LINE_H
                            + MAIN_TITLE_FONT * 0.70)
 
         half_h = (PAGE_H - PAGE_MARGIN - MAIN_TITLE_BAND - HALF_GAP - PAGE_MARGIN) / 2
@@ -1472,9 +1569,10 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
         V_GAP_S = V_GAP * scale
 
         # Vertices mit skaliertem V_GAP neu setzen
+        _vlabels = _translated_vertex_labels()
         def scaled_verts(a, b, c, centroid, dx, dy):
             items = []
-            for V, txt in zip((a, b, c), VERTEX_LABELS):
+            for V, txt in zip((a, b, c), _vlabels):
                 d = norm(sub(V, centroid))
                 local = add(V, mul(d, V_GAP))  # V_GAP schon unskaliert in local space
                 items.append((xform_pt(local, dx, dy), txt))
@@ -1580,26 +1678,29 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
 
 
         # Welche Innen-Beschriftung den Aussenabstand setzt (Krankheit / Gesundheit)
+        # Namen muessen uebersetzt sein, damit der Lookup in inner_items klappt.
+        _ik = _inner_krank    # (Gegeneinander, Leere Worte, Vorrechte) — evtl. uebersetzt
+        _ig = _inner_gesund   # (Brüderlichkeit, Freiheit, Gleichheit) — evtl. uebersetzt
         ARC_CLEAR_KRANK = {
-            0: ["Vorrechte"],
-            1: ["Vorrechte", "Gegeneinander"],
+            0: [_ik[2]],
+            1: [_ik[2], _ik[0]],
             2: [],
-            3: ["Gegeneinander"],
-            4: ["Gegeneinander", "Leere Worte"],
+            3: [_ik[0]],
+            4: [_ik[0], _ik[1]],
             5: [],
-            6: ["Leere Worte"],
-            7: ["Leere Worte"],
+            6: [_ik[1]],
+            7: [_ik[1]],
             8: [],
         }
         ARC_CLEAR_GESUND = {
-            0: ["Gleichheit"],
-            1: ["Gleichheit", "Br\u00fcderlichkeit"],
+            0: [_ig[2]],
+            1: [_ig[2], _ig[0]],
             2: [],
-            3: ["Br\u00fcderlichkeit"],
-            4: ["Br\u00fcderlichkeit", "Freiheit"],
+            3: [_ig[0]],
+            4: [_ig[0], _ig[1]],
             5: [],
-            6: ["Freiheit"],
-            7: ["Freiheit"],
+            6: [_ig[1]],
+            7: [_ig[1]],
             8: [],
         }
         # Bevorzugte Seite der 7-Zeilen; fit_blocks faellt auf freie Seite zurueck
@@ -2060,7 +2161,7 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
         title_draw_y = main_title_y + MAIN_TITLE_DRAW_DY
         _title_spans = "".join(
             f'<tspan x="{PAGE_W / 2:.2f}" dy="{0 if i == 0 else title_draw_lh:.2f}">{line}</tspan>'
-            for i, line in enumerate(MAIN_TITLE_LINES))
+            for i, line in enumerate(_main_title))
 
         # Sektionsworte als Hintergrund (2× Titelgroesse; Farbe = BG − 5 %)
         wm_font = MAIN_TITLE_FONT * WATERMARK_SCALE
@@ -2086,8 +2187,10 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
                        f'letter-spacing="2">{txt}</text>')
 
 
-        watermark("Krankheit", krank_wm_y, krank_wm_fill)
-        watermark("Gesundheit", ges_wm_y, ges_wm_fill)
+        watermark(t("Krankheit", context="watermark.krank"),
+                  krank_wm_y, krank_wm_fill)
+        watermark(t("Gesundheit", context="watermark.gesund"),
+                  ges_wm_y, ges_wm_fill)
 
         out.append(f'  <text x="{PAGE_W / 2:.2f}" y="{title_draw_y:.2f}" '
                    f'font-family="{FONT_DERIVED}" font-size="{title_draw_font:.2f}" '
@@ -2183,13 +2286,19 @@ def build_a2(write_files=False, a2_page=False, draw_seven_liners=True):
         BLOCK_WRAP_MAX_LINES = _saved_wrap
 
 
-def write_a2_jpg(svg, dpi=300):
-    """A2-SVG nach output/gesundheit-und-krankheit-des-sozialen-organismus-a2.jpg rendern."""
-    out_dir = os.path.join(_DIR, "output")
+def write_a2_jpg(svg, dpi=300, lang="de"):
+    """A2 als eigenständige SVG und als PDF nach output/{lang}/."""
+    out_dir = os.path.join(_DIR, "output", lang)
     os.makedirs(out_dir, exist_ok=True)
     out_svg = os.path.join(out_dir, ".a2-render.svg")
-    out_jpg = os.path.join(
-        out_dir, "gesundheit-und-krankheit-des-sozialen-organismus-a2.jpg")
+    FILE_BASENAME = {
+        "de": "gesundheit-und-krankheit-des-sozialen-organismus",
+        "en": "health-and-sickness-of-social-life",
+    }
+    base = FILE_BASENAME.get(lang, FILE_BASENAME["de"])
+    out_jpg = os.path.join(out_dir, f"{base}-a2.jpg")
+    if os.path.isfile(out_jpg):
+        os.remove(out_jpg)
     jpg_w = round(420.0 / 25.4 * dpi)
     jpg_h = round(594.0 / 25.4 * dpi)
     with open(out_svg, "w", encoding="utf-8") as f:
@@ -2215,8 +2324,7 @@ def write_a2_jpg(svg, dpi=300):
             shutil.copy2(AVATAR_SRC, av_dst)
             tmp_copies.append(av_dst)
 
-    out_pdf = os.path.join(
-        out_dir, "gesundheit-und-krankheit-des-sozialen-organismus-a2.pdf")
+    out_pdf = os.path.join(out_dir, f"{base}-a2.pdf")
     png_tmp = os.path.join(out_dir, ".a2-render.png")
     try:
         subprocess.run(
@@ -2227,18 +2335,16 @@ def write_a2_jpg(svg, dpi=300):
         subprocess.run(
             ["magick", png_tmp,
              "-density", str(dpi), "-units", "PixelsPerInch",
-             "-quality", "92", out_jpg],
-            check=True,
-        )
-        subprocess.run(
-            ["magick", png_tmp,
-             "-density", str(dpi), "-units", "PixelsPerInch",
              "-compress", "JPEG", "-quality", "92",
              out_pdf],
             check=True,
         )
-        print(f"wrote {out_jpg}  {jpg_w}×{jpg_h} @ {dpi} dpi")
+        standalone, n_images = standalone_svg(svg)
+        out_standalone = os.path.join(out_dir, f"{base}-a2.svg")
+        with open(out_standalone, "w", encoding="utf-8") as f:
+            f.write(standalone)
         print(f"wrote {out_pdf}  DIN A2  420×594 mm @ {dpi} dpi")
+        print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
     finally:
         for tmp in [png_tmp, out_svg]:
             if os.path.isfile(tmp):
@@ -2249,5 +2355,11 @@ def write_a2_jpg(svg, dpi=300):
 
 
 if __name__ == "__main__":
+    _parser = argparse.ArgumentParser(description="Soziale Gesundheit A2")
+    _parser.add_argument("--lang", default="de",
+                         help="Sprache (de, en, …)")
+    _args = _parser.parse_args()
+    from poster_i18n import set_language
+    set_language(_args.lang)
     result = build_a2(a2_page=True)
-    write_a2_jpg(result["svg"])
+    write_a2_jpg(result["svg"], lang=_args.lang)

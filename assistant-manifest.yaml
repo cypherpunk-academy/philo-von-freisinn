@@ -45,7 +45,7 @@ secondary-books:
   - Richard_M_Stallman#Free_Software_Free_Society#1
   - Sigismund_von_Gleich#Die_Wahrheit_als_Gesamtumfang_aller_Weltansichten
 secondary-lectures:
-  - Zyklus 33, Der menschliche und der kosmische Gedanke, 4 Vorträge
+  - GA 151, Der menschliche und der kosmische Gedanke (Zyklus 33, 4 Vorträge)
   - GA 73a, Fachwissenschaften und Anthroposophie
   - GA 76, Die befruchtende Wirkung der Anthroposophie auf die Fachwissenschaften
   - GA 79, Die Wirklichkeit der höheren Welten
@@ -54,9 +54,6 @@ secondary-lectures:
   - GA 201, Entsprechungen zwischen Mikrokosmos und Makrokosmos. Der Mensch —
     eine Hieroglyphe des Weltenalls. Der Mensch in seinem Zusammenhang mit dem
     Kosmos Band I
-  - GA 205, Menschenwerden, Weltenseele und Weltengeist. Erster Teil. Der Mensch
-    als leiblich-seelische Wesenheit in seinem Verhältnis zur Welt. Der Mensch
-    in seinem Zusammenhang mit dem Kosmos Band V
   - GA 199, Geisteswissenschaft als Erkenntnis der Grundimpulse sozialer
     Gestaltung
   - GA 328, Die soziale Frage
@@ -80,16 +77,8 @@ secondary-lectures:
     Wirtschaftswissenschaft Band I
   - GA 341, Nationalökonomisches Seminar. Aufgaben einer neuen
     Wirtschaftswissenschaft Band II
-  - GA 293, Allgemeine Menschenkunde als Grundlage der Pädagogik
-  - GA 294, Erziehungskunst. Methodisch-Didaktisches
-  - GA 295, Erziehungskunst. Seminarbesprechungen und Lehrplanvorträge
-  - GA 305, Die geistig-seelischen Grundkräfte der Erziehungskunst. Spirituelle
-    Werte in Erziehung und sozialem Leben
-  - GA 153, Inneres Wesen des Menschen und Leben zwischen Tod und neuer Geburt
   - GA 173, Zeitgeschichtliche Betrachtungen. Das Karma der Unwahrhaftigkeit.
     Erster Teil
-  - GA 180, Mysterienwahrheiten und Weihnachtsimpulse. Alte Mythen und ihre
-    Bedeutung
   - GA 185, Geschichtliche Symptomatologie
   - GA 188, Der Goetheanismus, ein Umwandlungsimpuls und Auferstehungsgedanke.
     Menschenwissenschaft und Sozialwissenschaft
@@ -99,27 +88,44 @@ secondary-lectures:
   - GA 333, Gedankenfreiheit und soziale Kräfte
   - GA 338, Wie wirkt man für den Impuls der Dreigliederung des sozialen
     Organismus?
-thought-themes:
-  - freiheit
-  - gleichheit
-  - bruederlichkeit
-  - dreigliederung
-  - sozialer-organismus
-  - erkenntnistheorie
-  - freie-paedagogik
-  - freie-juristerei
-  - freie-wirtschaft
-  - freie-politik
-  - individuelle-entwicklung
-  - gemeinschaft
-  - bewusstsein
-  - willensfreiheit
-  - ethischer-individualismus
-  - geist-materie
-  - kunst-aesthetik
-  - soziale-verantwortung
-  - menschenbild
-  - selbsterkenntnis
+  - GA 336, Die großen Fragen der Zeit und der anthroposophische Geistesweg
+  - GA 192, Geisteswissenschaftliche Behandlung sozialer und pädagogischer Fragen
+  - GA 186, Die soziale Grundforderung unserer Zeit. In geänderter Zeitlage
+  - GA 190, Vergangenheits- und Zukunftsimpulse im sozialen Geschehen
+  - GA 191, Soziales Verständnis aus geisteswissenschaftlicher Erkenntnis
+  - GA 196, Geistige und soziale Wandlungen in der Menschheitsentwickelung
+  - GA 83, Westliche und östliche Weltgegensätzlichkeit
+  - GA 194, Die Sendung Michaels. Die Offenbarung der eigentlichen Geheimnisse
+    des Menschenwesens
+  - GA 195, Weltsilvester und Neujahrsgedanken
+  - GA 197, Gegensätze in der Menschheitsentwickelung
+  - GA 293, Allgemeine Menschenkunde als Grundlage der Pädagogik
+  - GA 294, Erziehungskunst. Methodisch-Didaktisches
+  - GA 295, Erziehungskunst. Seminarbesprechungen und Lehrplanvorträge
+  - GA 305, Die geistig-seelischen Grundkräfte der Erziehungskunst. Spirituelle
+    Werte in Erziehung und sozialem Leben
+  - GA 296, Die Erziehungsfrage als soziale Frage. Die spirituellen,
+    kulturgeschichtlichen und sozialen Hintergründe der Waldorfschul-Pädagogik
+  - GA 301, Die Erneuerung der pädagogisch-didaktischen Kunst durch
+    Geisteswissenschaft
+  - GA 302, Menschenerkenntnis und Unterrichtsgestaltung
+  - GA 302a, Erziehung und Unterricht aus Menschenerkenntnis
+  - GA 303, Die gesunde Entwickelung des Menschenwesens. Eine Einführung in die
+    anthroposophische Pädagogik und Didaktik
+  - GA 306, Die pädagogische Praxis vom Gesichtspunkte geisteswissenschaftlicher
+    Menschenerkenntnis. Die Erziehung des Kindes und jüngerer Menschen
+  - GA 307, Gegenwärtiges Geistesleben und Erziehung
+  - GA 311, Die Kunst des Erziehens aus dem Erfassen der Menschenwesenheit
+  - GA 297, Idee und Praxis der Waldorfschule
+  - GA 297a, Erziehung zum Leben. Selbsterziehung und pädagogische Praxis
+  - GA 298, Rudolf Steiner in der Waldorfschule. Ansprachen für Kinder, Eltern
+    und Lehrer
+  - GA 304, Erziehungs- und Unterrichtsmethoden auf anthroposophischer Grundlage
+  - GA 304a, Anthroposophische Menschenkunde und Pädagogik
+  - GA 308, Die Methodik des Lehrens und die Lebensbedingungen des Erziehens
+  - GA 309, Anthroposophische Pädagogik und ihre Voraussetzungen
+  - GA 310, Der pädagogische Wert der Menschenerkenntnis und der Kulturwert der
+    Pädagogik
 augmentation-types:
   - summaries
   - quotes
@@ -160,4 +166,4 @@ lexical-strip-hybrid:
   - Steiner
 harvest-text: sources/typologies/soziale-gesundheit.yaml
 harvest-attribute: felder/aspekte/text
-last-updated: 2026-11-13T13:03:34.255Z
+last-updated: 2026-12-03T13:06:03.508Z
