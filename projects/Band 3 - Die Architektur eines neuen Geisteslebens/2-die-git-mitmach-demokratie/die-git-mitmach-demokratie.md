@@ -1,11 +1,11 @@
 ---
-title: Die Git-Mitmach-Demokratie
+
+## title: Die Git-Mitmach-Demokratie
 author: Michael Schmidt
 date: 2026-12-07
 language: de
 status: Arbeitsstand
 series: "Band 3 — Die Architektur eines neuen Geisteslebens"
----
 
 # Die Git-Mitmach-Demokratie
 
@@ -139,5 +139,9 @@ Wenn die Abstimmung durchgeht, ist die Straße im nächsten Herbst fertig.
 
 ## 4. So funktioniert die Mitmach-Demokratie
 
- ()![Die Git-Mitmach-Demokratie — Übersicht](die-git-mitmach-demokratie.svg)
+![Die Git-Mitmach-Demokratie — Übersicht](die-git-mitmach-demokratie.svg)
+
+## 5. Sieben Schritte zu einer neuen Demokratie
+
+
 

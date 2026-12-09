@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1310" width="1100" height="1310">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1354" width="1100" height="1354">
 <style>
   text { font-family: 'Segoe UI', -apple-system, system-ui, Helvetica, Arial, sans-serif; }
   .serif { font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif; }
@@ -10,20 +10,20 @@
 </defs>
 
 <!-- Background -->
-<rect width="1100" height="1310" fill="#F4ECE2" rx="6"/>
+<rect width="1100" height="1354" fill="#F4ECE2" rx="6"/>
 
 <!-- ============================================================ -->
 <!-- HEADER                                                        -->
 <!-- ============================================================ -->
 <rect x="16" y="14" width="1068" height="80" rx="10" fill="#8E82B0"/>
 <text x="40" y="35" font-size="9" font-weight="500" fill="#fff" opacity=".82" letter-spacing="1.1">BAND 3 &#183; KAPITEL 4 &#183; ÜBERSICHTSBILD &#183; ENTWURF 9.12.2026</text>
-<text x="40" y="62" font-size="24" font-weight="700" fill="#fff" class="serif">Die Git-Mitmach-Demokratie</text>
+<text x="40" y="62" font-size="24" font-weight="700" fill="#fff" class="serif">Die Git-Mitmach-Demokratie, Teil 1: Gesetzgebung</text>
 <text x="40" y="82" font-size="11" fill="#fff" opacity=".88">Jeder kann mitmachen, jeder Schritt ist öffentlich, jeder ist gutmütiger Diktator seines eigenen Projekts.</text>
 
 <!-- ============================================================ -->
 <!-- PROJEKT-BUFFET (dashed box, continues from header)            -->
 <!-- ============================================================ -->
-<rect x="16" y="94" width="1068" height="216" rx="10" fill="#FDFAF6" stroke="#B8B0D0" stroke-width="2.5" stroke-dasharray="8 5"/>
+<rect x="16" y="94" width="1068" height="250" rx="10" fill="#FDFAF6" stroke="#B8B0D0" stroke-width="2.5" stroke-dasharray="8 5"/>
 <!-- cover the top dashed stroke so it looks continuous with header -->
 <rect x="14" y="92" width="1072" height="4" fill="#F4ECE2"/>
 <rect x="17" y="92" width="1066" height="4" fill="#FDFAF6"/>
@@ -48,7 +48,7 @@
 <!-- Card 2: Projekt-Suche (blue) -->
 <g transform="translate(290,150)">
   <rect width="246" height="148" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.5"/>
-  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#7E98B8">Projekt-Suche</text>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#7E98B8">Projekte</text>
   <use href="#git" x="200" y="6"/>
   <circle cx="17" cy="36" r="2.3" fill="#7E98B8"/><text x="24" y="39" font-size="9.5" fill="#605458">KI-gestützte Suche</text>
   <circle cx="17" cy="50" r="2.3" fill="#7E98B8"/><text x="24" y="53" font-size="9.5" fill="#605458">Alle öffentlichen Projekte,</text>
@@ -58,13 +58,13 @@
   <circle cx="17" cy="96" r="2.3" fill="#7E98B8"/><text x="24" y="99" font-size="9.5" fill="#605458">Findet Überschneidungen,</text>
   <text x="24" y="109" font-size="9.5" fill="#605458">Alternativen, Gegenentwürfe</text>
   <line x1="12" y1="120" x2="234" y2="120" stroke="#A8BDD4" stroke-width="0.5" opacity=".5"/>
-  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">KI &#183; Volltextsuche &#183; Empfehlungen</text>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">Sachverstand entwirft, Bürger bestimmen das Maß</text>
 </g>
 
 <!-- Card 3: Themen (hellblau/cyan) -->
 <g transform="translate(550,150)">
   <rect width="246" height="148" rx="8" fill="#D8EEF0" stroke="#9DCDD2" stroke-width="1.5"/>
-  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#5A9EA6">Themen</text>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#5A9EA6">Projektgruppen</text>
   <use href="#git" x="200" y="6"/>
   <circle cx="17" cy="38" r="2.3" fill="#5A9EA6"/><text x="24" y="41" font-size="9.5" fill="#605458">Zusammenfassungen von Projekten</text>
   <circle cx="17" cy="54" r="2.3" fill="#5A9EA6"/><text x="24" y="57" font-size="9.5" fill="#605458">Finden, erstellen, kopieren</text>
@@ -74,18 +74,29 @@
   <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">Strukturglied der Demokratie</text>
 </g>
 
-<!-- Card 4: Werkstatt (peach) -->
+<!-- Card 4: Aufgaben (peach) -->
 <g transform="translate(810,150)">
   <rect width="246" height="148" rx="8" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="1.5"/>
-  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#C89878">Werkstatt</text>
-  <circle cx="17" cy="38" r="2.3" fill="#C89878"/><text x="24" y="41" font-size="9.5" fill="#605458">Projekte anlegen</text>
-  <circle cx="17" cy="54" r="2.3" fill="#C89878"/><text x="24" y="57" font-size="9.5" fill="#605458">Pull-Requests stellen</text>
-  <circle cx="17" cy="70" r="2.3" fill="#C89878"/><text x="24" y="73" font-size="9.5" fill="#605458">Abstimmungen einrichten</text>
-  <circle cx="17" cy="86" r="2.3" fill="#C89878"/><text x="24" y="89" font-size="9.5" fill="#605458">Rechte vergeben</text>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#C89878">Aufgaben</text>
+  <use href="#git" x="200" y="6"/>
+  <circle cx="17" cy="36" r="2" fill="#C89878"/><text x="24" y="39" font-size="8.5" fill="#605458">Sicherheit</text>
+  <circle cx="17" cy="49" r="2" fill="#C89878"/><text x="24" y="52" font-size="8.5" fill="#605458">Arbeitsrahmen</text>
+  <circle cx="17" cy="62" r="2" fill="#C89878"/><text x="24" y="65" font-size="8.5" fill="#605458">Absicherung</text>
+  <circle cx="17" cy="75" r="2" fill="#C89878"/><text x="24" y="78" font-size="8.5" fill="#605458">Vereinheitlichung</text>
+  <circle cx="130" cy="36" r="2" fill="#C89878"/><text x="137" y="39" font-size="8.5" fill="#605458">Rechtsprechung</text>
+  <circle cx="130" cy="49" r="2" fill="#C89878"/><text x="137" y="52" font-size="8.5" fill="#605458">Bodenordnung</text>
+  <circle cx="130" cy="62" r="2" fill="#C89878"/><text x="137" y="65" font-size="8.5" fill="#605458">Steuerordnung</text>
+  <circle cx="130" cy="75" r="2" fill="#C89878"/><text x="137" y="78" font-size="8.5" fill="#605458">Chancengleichheit</text>
   <line x1="12" y1="120" x2="234" y2="120" stroke="#DEBCAA" stroke-width="0.5" opacity=".5"/>
-  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">anlegen &#183; beitragen &#183; abstimmen</text>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">Projekte und Projektgruppen zu dauerhaften Aufgaben</text>
 </g>
 
+<!-- Grundsätze -->
+<line x1="30" y1="306" x2="1070" y2="306" stroke="#D4CCC4" stroke-width="0.8" opacity=".4"/>
+<text x="550" y="320" text-anchor="middle" font-size="8" font-weight="600" fill="#8E82B0" letter-spacing="0.8">GRUNDSÄTZE</text>
+<text x="550" y="336" text-anchor="middle" font-size="9" fill="#605458">Jedes Gesetz muss jeder mündige Bürger verstehen können  &#183;  Wer einsieht, braucht keinen Zwang</text>
+
+<g transform="translate(0,34)">
 <!-- Connector -->
 <line x1="550" y1="312" x2="550" y2="328" stroke="#D4CCC4" stroke-width="1.5"/>
 <circle cx="550" cy="332" r="3.5" fill="#D4CCC4"/>
@@ -101,9 +112,9 @@
   <circle cx="102" cy="22" r="8" fill="none" stroke="#6E9480" stroke-width="1.5"/>
   <path d="M89,42 Q89,34 102,34 Q115,34 115,42" fill="none" stroke="#6E9480" stroke-width="1.5"/>
   <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#6E9480">Politik-Aktive</text>
-  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Betreut Projekte als Maintainer.</text>
-  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">Gutmütiger Diktator des eigenen</text>
-  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">Projekts. Jeder kann mitmachen.</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Gutmütiger Diktator. Jeder kann</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">mitmachen. Von der Wirtschaft</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">wenn nötig freigestellt.</text>
   <rect x="67" y="102" width="70" height="13" rx="6.5" fill="#6E9480"/>
   <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Maintainer</text>
 </g>
@@ -313,43 +324,49 @@
   <rect width="1068" height="62" rx="8" fill="#FDFAF6" stroke="#D4CCC4" stroke-width="1.3"/>
   <text x="534" y="17" text-anchor="middle" font-size="9" font-weight="600" fill="#605458" letter-spacing="0.8">PROJEKTTYPEN</text>
 
-  <!-- Row 1 -->
-  <rect x="22" y="27" width="60" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
-  <text x="52" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Gesetze</text>
+  <!-- Row 1: 8 pills, edge-to-edge -->
+  <rect x="22" y="27" width="76" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
+  <text x="60" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Gesetze</text>
 
-  <rect x="90" y="27" width="195" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
-  <text x="187" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Verordnungen (Lebensmittel &#183; Produktion &#183; Sicherheit)</text>
+  <rect x="106" y="27" width="112" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
+  <text x="162" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Verordnungen</text>
 
-  <rect x="293" y="27" width="84" height="16" rx="8" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.8"/>
-  <text x="335" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#BFA060">Infrastruktur</text>
+  <rect x="226" y="27" width="106" height="16" rx="8" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.8"/>
+  <text x="279" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#BFA060">Infrastruktur</text>
 
-  <rect x="385" y="27" width="110" height="16" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.8"/>
-  <text x="440" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#7E98B8">Transport &amp; Verkehr</text>
+  <rect x="340" y="27" width="140" height="16" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.8"/>
+  <text x="410" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#7E98B8">Transport &amp; Verkehr</text>
 
-  <rect x="503" y="27" width="110" height="16" rx="8" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.8"/>
+  <rect x="488" y="27" width="140" height="16" rx="8" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.8"/>
   <text x="558" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#B87A7D">Bildung &amp; Forschung</text>
 
-  <rect x="621" y="27" width="75" height="16" rx="8" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.8"/>
-  <text x="658" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#C89878">Gesundheit</text>
+  <rect x="636" y="27" width="96" height="16" rx="8" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.8"/>
+  <text x="684" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#C89878">Gesundheit</text>
 
-  <rect x="704" y="27" width="105" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
-  <text x="756" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Umwelt &amp; Energie</text>
+  <rect x="740" y="27" width="134" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
+  <text x="807" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Umwelt &amp; Energie</text>
 
-  <rect x="817" y="27" width="130" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
-  <text x="882" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Digitales &amp; Datenschutz</text>
+  <rect x="882" y="27" width="164" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
+  <text x="964" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Digitales &amp; Datenschutz</text>
 
-  <!-- Row 2 -->
-  <rect x="250" y="47" width="104" height="12" rx="6" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.6"/>
-  <text x="302" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#B87A7D">Kultur &amp; Soziales</text>
+  <!-- Row 2: 6 pills, centered -->
+  <rect x="152" y="47" width="104" height="12" rx="6" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.6"/>
+  <text x="204" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#B87A7D">Kultur &amp; Soziales</text>
 
-  <rect x="362" y="47" width="118" height="12" rx="6" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.6"/>
-  <text x="421" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#7E98B8">Sicherheit &amp; Ordnung</text>
+  <rect x="266" y="47" width="118" height="12" rx="6" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.6"/>
+  <text x="325" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#7E98B8">Sicherheit &amp; Ordnung</text>
 
-  <rect x="488" y="47" width="104" height="12" rx="6" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.6"/>
-  <text x="540" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#BFA060">Wirtschaft &amp; Arbeit</text>
+  <rect x="394" y="47" width="104" height="12" rx="6" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.6"/>
+  <text x="446" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#BFA060">Wirtschaft &amp; Arbeit</text>
 
-  <rect x="600" y="47" width="148" height="12" rx="6" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.6"/>
-  <text x="674" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#C89878">Wohnen &amp; Stadtentwicklung</text>
+  <rect x="508" y="47" width="148" height="12" rx="6" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.6"/>
+  <text x="582" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#C89878">Wohnen &amp; Stadtentwicklung</text>
+
+  <rect x="666" y="47" width="130" height="12" rx="6" fill="#D8EEF0" stroke="#9DCDD2" stroke-width="0.6"/>
+  <text x="731" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#5A9EA6">Geld- &amp; Finanzordnung</text>
+
+  <rect x="806" y="47" width="110" height="12" rx="6" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.6"/>
+  <text x="861" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#8E82B0">Eigentumsordnung</text>
 </g>
 
 <!-- ============================================================ -->
@@ -393,12 +410,12 @@
   <!-- Step 2 -->
   <circle cx="32" cy="98" r="8.5" fill="#7E98B8"/><text x="32" y="101.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">2</text>
   <text x="46" y="102" font-size="9.5" fill="#352E32">Suche offene Projekte für Straßen-Nutzung im Bezirk und andere Straßen als Vorbild</text>
-  <text x="1044" y="102" text-anchor="end" font-size="8.5" font-weight="500" fill="#7E98B8">Projekt-Suche</text>
+  <text x="1044" y="102" text-anchor="end" font-size="8.5" font-weight="500" fill="#7E98B8">Projekte</text>
 
   <!-- Step 3 -->
   <circle cx="32" cy="118" r="8.5" fill="#BFA060"/><text x="32" y="121.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">3</text>
   <text x="46" y="122" font-size="9.5" fill="#352E32">Lege ein neues Mitmach-Projekt an: „Turiner Straße schöner machen"</text>
-  <text x="1044" y="122" text-anchor="end" font-size="8.5" font-weight="500" fill="#BFA060">Werkstatt</text>
+  <text x="1044" y="122" text-anchor="end" font-size="8.5" font-weight="500" fill="#BFA060">Aufgaben</text>
 
   <!-- Step 4 -->
   <circle cx="32" cy="138" r="8.5" fill="#B87A7D"/><text x="32" y="141.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">4</text>
@@ -465,8 +482,10 @@
   <circle cx="808" cy="8" r="6" fill="#B87A7D"/><text x="808" y="11" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">4</text>
   <text x="820" y="12" font-size="8" fill="#8E8286">Weg der Beispielfrage</text>
 
-  <!-- Right -->
-  <text x="1060" y="12" text-anchor="end" font-size="8" fill="#8E8286">Band 3 &#183; Die Architektur eines neuen Geisteslebens</text>
+  <!-- Line 2: Author and series -->
+  <text x="0" y="28" font-size="8" fill="#8E8286">Michael Schmidt &#183; github.com/cypherpunk-academy/philo-von-freisinn</text>
+  <text x="1060" y="28" text-anchor="end" font-size="8" fill="#8E8286">Band 3 &#183; Die Architektur eines neuen Geisteslebens</text>
 </g>
 
+</g>
 </svg>
