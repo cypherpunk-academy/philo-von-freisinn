@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1310" width="1100" height="1310">
+<style>
+  text { font-family: 'Segoe UI', -apple-system, system-ui, Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif; }
+</style>
+<defs>
+  <g id="git"><rect width="28" height="13" rx="6.5" fill="#8E82B0"/><text x="14" y="9.5" text-anchor="middle" font-size="7" font-weight="700" fill="#fff">git</text></g>
+  <linearGradient id="olympia-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EDE4CE"/><stop offset="100%" stop-color="#F0E0D4"/></linearGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1100" height="1310" fill="#F4ECE2" rx="6"/>
+
+<!-- ============================================================ -->
+<!-- HEADER                                                        -->
+<!-- ============================================================ -->
+<rect x="16" y="14" width="1068" height="80" rx="10" fill="#8E82B0"/>
+<text x="40" y="35" font-size="9" font-weight="500" fill="#fff" opacity=".82" letter-spacing="1.1">BAND 3 &#183; KAPITEL 4 &#183; ÜBERSICHTSBILD &#183; ENTWURF 9.12.2026</text>
+<text x="40" y="62" font-size="24" font-weight="700" fill="#fff" class="serif">Die Git-Mitmach-Demokratie</text>
+<text x="40" y="82" font-size="11" fill="#fff" opacity=".88">Jeder kann mitmachen, jeder Schritt ist öffentlich, jeder ist gutmütiger Diktator seines eigenen Projekts.</text>
+
+<!-- ============================================================ -->
+<!-- PROJEKT-BUFFET (dashed box, continues from header)            -->
+<!-- ============================================================ -->
+<rect x="16" y="94" width="1068" height="216" rx="10" fill="#FDFAF6" stroke="#B8B0D0" stroke-width="2.5" stroke-dasharray="8 5"/>
+<!-- cover the top dashed stroke so it looks continuous with header -->
+<rect x="14" y="92" width="1072" height="4" fill="#F4ECE2"/>
+<rect x="17" y="92" width="1066" height="4" fill="#FDFAF6"/>
+
+<text x="550" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#8E82B0" class="serif">Projekt-Buffet</text>
+<text x="550" y="138" text-anchor="middle" font-size="9.5" fill="#605458">Ein «GitHub» für politische Projekte &#183; offen für alle Bürger &#183; alles öffentlich &#183; auf KI-Zugriff ausgelegt</text>
+
+<!-- Card 1: Info-Archiv (sage) -->
+<g transform="translate(30,150)">
+  <rect width="246" height="148" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="1.5"/>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#6E9480">Info-Archiv</text>
+  <use href="#git" x="200" y="6"/>
+  <circle cx="17" cy="38" r="2.3" fill="#6E9480"/><text x="24" y="41" font-size="9.5" fill="#605458">Gesetze &amp; Verordnungen</text>
+  <circle cx="17" cy="54" r="2.3" fill="#6E9480"/><text x="24" y="57" font-size="9.5" fill="#605458">Infrastruktur-Kataster</text>
+  <circle cx="17" cy="70" r="2.3" fill="#6E9480"/><text x="24" y="73" font-size="9.5" fill="#605458">Budgets &amp; Haushaltsdaten</text>
+  <circle cx="17" cy="86" r="2.3" fill="#6E9480"/><text x="24" y="89" font-size="9.5" fill="#605458">Umwelt- &amp; Klimadaten</text>
+  <circle cx="17" cy="102" r="2.3" fill="#6E9480"/><text x="24" y="105" font-size="9.5" fill="#605458">Bildungsdaten, Statistiken</text>
+  <line x1="12" y1="120" x2="234" y2="120" stroke="#9DBDAA" stroke-width="0.5" opacity=".5"/>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">CC-lizenziert &#183; API &#183; YAML &#183; Markdown &#183; KI-optimiert</text>
+</g>
+
+<!-- Card 2: Projekt-Suche (blue) -->
+<g transform="translate(290,150)">
+  <rect width="246" height="148" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.5"/>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#7E98B8">Projekt-Suche</text>
+  <use href="#git" x="200" y="6"/>
+  <circle cx="17" cy="36" r="2.3" fill="#7E98B8"/><text x="24" y="39" font-size="9.5" fill="#605458">KI-gestützte Suche</text>
+  <circle cx="17" cy="50" r="2.3" fill="#7E98B8"/><text x="24" y="53" font-size="9.5" fill="#605458">Alle öffentlichen Projekte,</text>
+  <text x="24" y="63" font-size="9.5" fill="#605458">nach Themen und Regionen</text>
+  <circle cx="17" cy="73" r="2.3" fill="#7E98B8"/><text x="24" y="76" font-size="9.5" fill="#605458">Findet Verwandtes, Passendes,</text>
+  <text x="24" y="86" font-size="9.5" fill="#605458">Ergänzendes</text>
+  <circle cx="17" cy="96" r="2.3" fill="#7E98B8"/><text x="24" y="99" font-size="9.5" fill="#605458">Findet Überschneidungen,</text>
+  <text x="24" y="109" font-size="9.5" fill="#605458">Alternativen, Gegenentwürfe</text>
+  <line x1="12" y1="120" x2="234" y2="120" stroke="#A8BDD4" stroke-width="0.5" opacity=".5"/>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">KI &#183; Volltextsuche &#183; Empfehlungen</text>
+</g>
+
+<!-- Card 3: Themen (hellblau/cyan) -->
+<g transform="translate(550,150)">
+  <rect width="246" height="148" rx="8" fill="#D8EEF0" stroke="#9DCDD2" stroke-width="1.5"/>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#5A9EA6">Themen</text>
+  <use href="#git" x="200" y="6"/>
+  <circle cx="17" cy="38" r="2.3" fill="#5A9EA6"/><text x="24" y="41" font-size="9.5" fill="#605458">Zusammenfassungen von Projekten</text>
+  <circle cx="17" cy="54" r="2.3" fill="#5A9EA6"/><text x="24" y="57" font-size="9.5" fill="#605458">Finden, erstellen, kopieren</text>
+  <circle cx="17" cy="70" r="2.3" fill="#5A9EA6"/><text x="24" y="73" font-size="9.5" fill="#605458">Filter: Thema, Richtung, Autoren,</text>
+  <text x="24" y="85" font-size="9.5" fill="#605458">Aktivität, Wirksamkeit</text>
+  <line x1="12" y1="120" x2="234" y2="120" stroke="#9DCDD2" stroke-width="0.5" opacity=".5"/>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">Strukturglied der Demokratie</text>
+</g>
+
+<!-- Card 4: Werkstatt (peach) -->
+<g transform="translate(810,150)">
+  <rect width="246" height="148" rx="8" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="1.5"/>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#C89878">Werkstatt</text>
+  <circle cx="17" cy="38" r="2.3" fill="#C89878"/><text x="24" y="41" font-size="9.5" fill="#605458">Projekte anlegen</text>
+  <circle cx="17" cy="54" r="2.3" fill="#C89878"/><text x="24" y="57" font-size="9.5" fill="#605458">Pull-Requests stellen</text>
+  <circle cx="17" cy="70" r="2.3" fill="#C89878"/><text x="24" y="73" font-size="9.5" fill="#605458">Abstimmungen einrichten</text>
+  <circle cx="17" cy="86" r="2.3" fill="#C89878"/><text x="24" y="89" font-size="9.5" fill="#605458">Rechte vergeben</text>
+  <line x1="12" y1="120" x2="234" y2="120" stroke="#DEBCAA" stroke-width="0.5" opacity=".5"/>
+  <text x="12" y="136" font-size="8" font-weight="500" fill="#8E8286">anlegen &#183; beitragen &#183; abstimmen</text>
+</g>
+
+<!-- Connector -->
+<line x1="550" y1="312" x2="550" y2="328" stroke="#D4CCC4" stroke-width="1.5"/>
+<circle cx="550" cy="332" r="3.5" fill="#D4CCC4"/>
+
+<!-- ============================================================ -->
+<!-- ROLLEN                                                        -->
+<!-- ============================================================ -->
+<text x="550" y="354" text-anchor="middle" font-size="9" font-weight="600" fill="#8E8286" letter-spacing="1">ROLLEN IN DER MITMACH-DEMOKRATIE</text>
+
+<!-- Rolle 1: Politik-Aktive (sage) -->
+<g transform="translate(20,366)">
+  <rect width="204" height="118" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="1.5"/>
+  <circle cx="102" cy="22" r="8" fill="none" stroke="#6E9480" stroke-width="1.5"/>
+  <path d="M89,42 Q89,34 102,34 Q115,34 115,42" fill="none" stroke="#6E9480" stroke-width="1.5"/>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#6E9480">Politik-Aktive</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Betreut Projekte als Maintainer.</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">Gutmütiger Diktator des eigenen</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">Projekts. Jeder kann mitmachen.</text>
+  <rect x="67" y="102" width="70" height="13" rx="6.5" fill="#6E9480"/>
+  <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Maintainer</text>
+</g>
+
+<!-- Rolle 2: Politiker (lavender) -->
+<g transform="translate(234,366)">
+  <rect width="204" height="118" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="1.5"/>
+  <circle cx="102" cy="22" r="8" fill="none" stroke="#8E82B0" stroke-width="1.5"/>
+  <path d="M89,42 Q89,34 102,34 Q115,34 115,42" fill="none" stroke="#8E82B0" stroke-width="1.5"/>
+  <line x1="119" y1="28" x2="119" y2="38" stroke="#8E82B0" stroke-width="1.5"/>
+  <line x1="114" y1="33" x2="124" y2="33" stroke="#8E82B0" stroke-width="1.5"/>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#8E82B0">Politiker</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Stellt aus Projekten ein Portfolio</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">zusammen. Spezialisiert auf</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">Bereiche. Vertritt Wahlbezirk.</text>
+  <rect x="52" y="102" width="100" height="13" rx="6.5" fill="#8E82B0"/>
+  <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Distro-Maintainer</text>
+</g>
+
+<!-- Rolle 3: Git-Parteien (rose) -->
+<g transform="translate(448,366)">
+  <rect width="204" height="118" rx="8" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="1.5"/>
+  <circle cx="95" cy="22" r="8" fill="none" stroke="#B87A7D" stroke-width="1.5"/>
+  <circle cx="109" cy="22" r="8" fill="none" stroke="#B87A7D" stroke-width="1.5"/>
+  <path d="M82,42 Q82,34 95,34 Q108,34 108,42" fill="none" stroke="#B87A7D" stroke-width="1.5"/>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#B87A7D">Git-Parteien</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Gruppe kompatibler Politiker.</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">Zusammen wählbar. Wenig</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">Überschneidungen. Flexibel.</text>
+  <rect x="62" y="102" width="80" height="13" rx="6.5" fill="#B87A7D"/>
+  <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Distribution</text>
+</g>
+
+<!-- Rolle 4: Wähler (blue) -->
+<g transform="translate(662,366)">
+  <rect width="204" height="118" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.5"/>
+  <path d="M102,12 L114,17 L114,28 Q114,36 102,40 Q90,36 90,28 L90,17 Z" fill="none" stroke="#7E98B8" stroke-width="1.5"/>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#7E98B8">Wähler</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Wählt Politiker (Portfolios)</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">für eine Periode. Stimmt ab, ob</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">Projekte/Gruppen gültig werden.</text>
+  <rect x="67" y="102" width="70" height="13" rx="6.5" fill="#7E98B8"/>
+  <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Souverän</text>
+</g>
+
+<!-- Rolle 5: Wahlen / Abstimmungen (gold) -->
+<g transform="translate(876,366)">
+  <rect width="204" height="118" rx="8" fill="#F5EDDA" stroke="#D6C498" stroke-width="1.5"/>
+  <rect x="88" y="10" width="28" height="20" rx="3" fill="none" stroke="#BFA060" stroke-width="1.5"/>
+  <line x1="92" y1="10" x2="112" y2="10" stroke="#BFA060" stroke-width="2"/>
+  <rect x="99" y="14" width="6" height="4" rx="1" fill="#BFA060"/>
+  <text x="102" y="48" text-anchor="middle" font-size="9" font-weight="600" fill="#BFA060">Wahlen /</text>
+  <text x="102" y="58" text-anchor="middle" font-size="9" font-weight="600" fill="#BFA060">Abstimmungen</text>
+  <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Periodenwahl für Politiker</text>
+  <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">und Parteien. Abstimmung</text>
+  <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">über Projekte jederzeit.</text>
+  <rect x="57" y="102" width="90" height="13" rx="6.5" fill="#BFA060"/>
+  <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Demokratie</text>
+</g>
+
+<!-- Connector -->
+<line x1="550" y1="488" x2="550" y2="504" stroke="#D4CCC4" stroke-width="1.5"/>
+<circle cx="550" cy="508" r="3.5" fill="#D4CCC4"/>
+
+<!-- ============================================================ -->
+<!-- THREE COLUMNS: Parteien / Projekte / Veranstaltungen          -->
+<!-- ============================================================ -->
+
+<!-- Column headers -->
+<!-- Parteien -->
+<circle cx="36" cy="524" r="12" fill="#B87A7D"/>
+<path d="M32,520 L36,516 L40,520 L40,530 L32,530 Z" fill="#fff" opacity=".9"/>
+<text x="54" y="528" font-size="12" font-weight="600" fill="#B87A7D">Parteien</text>
+<text x="340" y="528" text-anchor="end" font-size="8.5" fill="#8E8286">Auswahl</text>
+
+<!-- Projekte -->
+<circle cx="396" cy="524" r="12" fill="#BFA060"/>
+<rect x="389" y="518" width="14" height="10" rx="2" fill="#fff" opacity=".9"/>
+<text x="414" y="528" font-size="12" font-weight="600" fill="#BFA060">Projekte / Distributionen</text>
+<text x="700" y="528" text-anchor="end" font-size="8.5" fill="#8E8286">Auswahl</text>
+
+<!-- Veranstaltungen -->
+<circle cx="756" cy="524" r="12" fill="#7E98B8"/>
+<rect x="749" y="517" width="14" height="12" rx="2" fill="#fff" opacity=".9"/>
+<text x="774" y="528" font-size="12" font-weight="600" fill="#7E98B8">Veranstaltungen</text>
+<text x="1060" y="528" text-anchor="end" font-size="8.5" fill="#8E8286">Auswahl</text>
+
+<!-- Parteien cards -->
+<g transform="translate(20,542)">
+  <!-- Zukunft-Berlin -->
+  <rect width="340" height="46" rx="7" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="1.3"/>
+  <text x="11" y="18" font-size="10.5" font-weight="600" fill="#B87A7D">Zukunft-Berlin</text>
+  <use href="#git" x="300" y="5"/>
+  <text x="11" y="34" font-size="9" fill="#605458">3 Politiker: Verkehr &#183; Bildung &#183; Umwelt</text>
+
+  <!-- Bürger-Allianz Mitte -->
+  <g transform="translate(0,53)">
+    <rect width="340" height="46" rx="7" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#B87A7D">Bürger-Allianz Mitte</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">5 Politiker: Infrastruktur &#183; Gesundheit &#183; Soziales &#183; Wohnen &#183; Digitales</text>
+  </g>
+
+  <!-- Grüner Faden -->
+  <g transform="translate(0,106)">
+    <rect width="340" height="46" rx="7" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#B87A7D">Grüner Faden</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">4 Politiker: Umwelt &#183; Energie &#183; Landwirtschaft &#183; Klima</text>
+  </g>
+
+  <!-- Kiez-Kraft Neukölln -->
+  <g transform="translate(0,159)">
+    <rect width="340" height="46" rx="7" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#B87A7D">Kiez-Kraft Neukölln</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">2 Politiker: Bezirk &#183; Kultur</text>
+  </g>
+
+  <text x="170" y="224" text-anchor="middle" font-size="9.5" font-weight="500" fill="#8E8286">... und viele weitere</text>
+</g>
+
+<!-- Projekte / Distributionen cards -->
+<g transform="translate(380,542)">
+  <!-- Straße schöner machen -->
+  <rect width="340" height="46" rx="7" fill="#EDE4CE" stroke="#D6C498" stroke-width="1.3"/>
+  <text x="11" y="18" font-size="10.5" font-weight="600" fill="#BFA060">Straße schöner machen</text>
+  <circle cx="260" cy="13" r="8" fill="#6E9480"/><text x="260" y="16.5" text-anchor="middle" font-size="7.5" font-weight="700" fill="#fff">3</text>
+  <use href="#git" x="300" y="5"/>
+  <text x="11" y="34" font-size="9" fill="#605458">Turiner Str. &#183; Bezirk &#183; 42 Beiträge</text>
+
+  <!-- Neues Datenschutzgesetz -->
+  <g transform="translate(0,53)">
+    <rect width="340" height="46" rx="7" fill="#EDE4CE" stroke="#D6C498" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#BFA060">Neues Datenschutzgesetz</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">Bundesweit &#183; 1.200 Beiträge</text>
+  </g>
+
+  <!-- Lebensmittel-Transparenz -->
+  <g transform="translate(0,106)">
+    <rect width="340" height="46" rx="7" fill="#EDE4CE" stroke="#D6C498" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#BFA060">Lebensmittel-Transparenz</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">EU-weit &#183; 380 Beiträge</text>
+  </g>
+
+  <!-- Verkehrswende Berlin (Distribution, dashed border) -->
+  <g transform="translate(0,159)">
+    <rect width="340" height="46" rx="7" fill="#EDE4CE" stroke="#D6C498" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#BFA060">Verkehrswende Berlin</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">Distribution &#183; 12 Projekte gebündelt</text>
+  </g>
+
+  <!-- Olympiade München 2040 (special highlight) -->
+  <g transform="translate(0,212)">
+    <rect width="340" height="58" rx="7" fill="url(#olympia-bg)" stroke="#DEBCAA" stroke-width="1.5"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#BFA060">Olympiade München 2040</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">240 Teilprojekte: Sportstätten &#183; Transport &#183;</text>
+    <text x="11" y="47" font-size="9" fill="#605458">Sicherheit &#183; Kulturprogramm. Überall mitmachen.</text>
+  </g>
+
+  <text x="170" y="290" text-anchor="middle" font-size="9.5" font-weight="500" fill="#8E8286">... und viele weitere</text>
+</g>
+
+<!-- Veranstaltungen cards -->
+<g transform="translate(740,542)">
+  <!-- Bürger-Forum Mitte -->
+  <rect width="340" height="46" rx="7" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.3"/>
+  <text x="11" y="18" font-size="10.5" font-weight="600" fill="#7E98B8">Bürger-Forum Mitte</text>
+  <use href="#git" x="300" y="5"/>
+  <text x="11" y="34" font-size="9" fill="#605458">Monatlich &#183; öffentlich &#183; Bezirk</text>
+
+  <!-- Hackathon Demokratie -->
+  <g transform="translate(0,53)">
+    <rect width="340" height="46" rx="7" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#7E98B8">Hackathon Demokratie</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">Jährlich &#183; März &#183; bundesweit</text>
+  </g>
+
+  <!-- Stadtgespräch Verkehr -->
+  <g transform="translate(0,106)">
+    <rect width="340" height="46" rx="7" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#7E98B8">Stadtgespräch Verkehr</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">Quartal &#183; Berlin &#183; öffentlich</text>
+  </g>
+
+  <!-- Klimawerkstatt -->
+  <g transform="translate(0,159)">
+    <rect width="340" height="46" rx="7" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="1.3"/>
+    <text x="11" y="18" font-size="10.5" font-weight="600" fill="#7E98B8">Klimawerkstatt</text>
+    <use href="#git" x="300" y="5"/>
+    <text x="11" y="34" font-size="9" fill="#605458">Workshop &#183; Oktober &#183; 3 Tage</text>
+  </g>
+
+  <text x="170" y="224" text-anchor="middle" font-size="9.5" font-weight="500" fill="#8E8286">... und viele weitere</text>
+</g>
+
+<!-- ============================================================ -->
+<!-- PROJEKTTYPEN                                                  -->
+<!-- ============================================================ -->
+<g transform="translate(16,850)">
+  <rect width="1068" height="62" rx="8" fill="#FDFAF6" stroke="#D4CCC4" stroke-width="1.3"/>
+  <text x="534" y="17" text-anchor="middle" font-size="9" font-weight="600" fill="#605458" letter-spacing="0.8">PROJEKTTYPEN</text>
+
+  <!-- Row 1 -->
+  <rect x="22" y="27" width="60" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
+  <text x="52" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Gesetze</text>
+
+  <rect x="90" y="27" width="195" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
+  <text x="187" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Verordnungen (Lebensmittel &#183; Produktion &#183; Sicherheit)</text>
+
+  <rect x="293" y="27" width="84" height="16" rx="8" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.8"/>
+  <text x="335" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#BFA060">Infrastruktur</text>
+
+  <rect x="385" y="27" width="110" height="16" rx="8" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.8"/>
+  <text x="440" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#7E98B8">Transport &amp; Verkehr</text>
+
+  <rect x="503" y="27" width="110" height="16" rx="8" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.8"/>
+  <text x="558" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#B87A7D">Bildung &amp; Forschung</text>
+
+  <rect x="621" y="27" width="75" height="16" rx="8" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.8"/>
+  <text x="658" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#C89878">Gesundheit</text>
+
+  <rect x="704" y="27" width="105" height="16" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="0.8"/>
+  <text x="756" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#6E9480">Umwelt &amp; Energie</text>
+
+  <rect x="817" y="27" width="130" height="16" rx="8" fill="#E8E4F0" stroke="#B8B0D0" stroke-width="0.8"/>
+  <text x="882" y="38" text-anchor="middle" font-size="8" font-weight="500" fill="#8E82B0">Digitales &amp; Datenschutz</text>
+
+  <!-- Row 2 -->
+  <rect x="250" y="47" width="104" height="12" rx="6" fill="#F0DCDD" stroke="#D4AAAC" stroke-width="0.6"/>
+  <text x="302" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#B87A7D">Kultur &amp; Soziales</text>
+
+  <rect x="362" y="47" width="118" height="12" rx="6" fill="#DCE5EF" stroke="#A8BDD4" stroke-width="0.6"/>
+  <text x="421" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#7E98B8">Sicherheit &amp; Ordnung</text>
+
+  <rect x="488" y="47" width="104" height="12" rx="6" fill="#EDE4CE" stroke="#D6C498" stroke-width="0.6"/>
+  <text x="540" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#BFA060">Wirtschaft &amp; Arbeit</text>
+
+  <rect x="600" y="47" width="148" height="12" rx="6" fill="#F0E0D4" stroke="#DEBCAA" stroke-width="0.6"/>
+  <text x="674" y="56" text-anchor="middle" font-size="7" font-weight="500" fill="#C89878">Wohnen &amp; Stadtentwicklung</text>
+</g>
+
+<!-- ============================================================ -->
+<!-- KI-CHAT                                                       -->
+<!-- ============================================================ -->
+
+<!-- Chat browser bar -->
+<g transform="translate(16,928)">
+  <rect width="1068" height="30" rx="10" fill="#E8E4F0"/>
+  <!-- Dots -->
+  <circle cx="16" cy="15" r="5" fill="#E87070"/>
+  <circle cx="30" cy="15" r="5" fill="#E8C060"/>
+  <circle cx="44" cy="15" r="5" fill="#70B870"/>
+  <!-- Tabs -->
+  <rect x="60" y="4" width="62" height="22" rx="4 4 0 0" fill="#FDFAF6"/>
+  <text x="91" y="18" text-anchor="middle" font-size="9" font-weight="600" fill="#8E82B0">Claude</text>
+  <text x="145" y="18" font-size="9" font-weight="500" fill="#605458">ChatGPT</text>
+  <text x="200" y="18" font-size="9" font-weight="500" fill="#605458">Grok</text>
+  <text x="240" y="18" font-size="9" font-weight="500" fill="#605458">Kimi</text>
+  <!-- Highlighted tab -->
+  <rect x="275" y="6" width="140" height="18" rx="4" fill="#8E82B0"/>
+  <text x="345" y="18.5" text-anchor="middle" font-size="8.5" font-weight="600" fill="#fff">Demokratie-KI &#183; Mistral</text>
+  <!-- Free choice label -->
+  <text x="1052" y="18" text-anchor="end" font-size="8" fill="#8E8286">freie Wahl des Assistenten</text>
+</g>
+
+<!-- Chat body -->
+<g transform="translate(16,958)">
+  <rect width="1068" height="310" rx="10" fill="#FDFAF6" stroke="#D4CCC4" stroke-width="1.3"/>
+  <!-- Cover top corners where bar meets body -->
+  <rect x="1" y="0" width="1066" height="5" fill="#FDFAF6"/>
+
+  <text x="24" y="22" font-size="8.5" font-weight="500" fill="#8E8286">Frage</text>
+  <text x="24" y="52" font-size="20" fill="#352E32" class="serif">Wie verschönere ich die Straße, in der ich wohne?</text>
+
+  <!-- Step 1 -->
+  <circle cx="32" cy="78" r="8.5" fill="#6E9480"/><text x="32" y="81.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">1</text>
+  <text x="46" y="82" font-size="9.5" fill="#352E32">Frage im Info-Archiv: verfügbare Fläche, Leitungen, Baumbestand, Bewohnerzahl</text>
+  <text x="1044" y="82" text-anchor="end" font-size="8.5" font-weight="500" fill="#6E9480">Info-Archiv</text>
+
+  <!-- Step 2 -->
+  <circle cx="32" cy="98" r="8.5" fill="#7E98B8"/><text x="32" y="101.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">2</text>
+  <text x="46" y="102" font-size="9.5" fill="#352E32">Suche offene Projekte für Straßen-Nutzung im Bezirk und andere Straßen als Vorbild</text>
+  <text x="1044" y="102" text-anchor="end" font-size="8.5" font-weight="500" fill="#7E98B8">Projekt-Suche</text>
+
+  <!-- Step 3 -->
+  <circle cx="32" cy="118" r="8.5" fill="#BFA060"/><text x="32" y="121.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">3</text>
+  <text x="46" y="122" font-size="9.5" fill="#352E32">Lege ein neues Mitmach-Projekt an: „Turiner Straße schöner machen"</text>
+  <text x="1044" y="122" text-anchor="end" font-size="8.5" font-weight="500" fill="#BFA060">Werkstatt</text>
+
+  <!-- Step 4 -->
+  <circle cx="32" cy="138" r="8.5" fill="#B87A7D"/><text x="32" y="141.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">4</text>
+  <text x="46" y="142" font-size="9.5" fill="#352E32">Starte eine Nachbarschafts-Umfrage und sammle Interessierte</text>
+  <text x="1044" y="142" text-anchor="end" font-size="8.5" font-weight="500" fill="#B87A7D">Projekt</text>
+
+  <!-- Separator -->
+  <line x1="24" y1="158" x2="1044" y2="158" stroke="#D4CCC4" stroke-width="0.8"/>
+
+  <!-- Response -->
+  <text x="24" y="178" font-size="9.5" font-weight="600" fill="#605458">Claude</text>
+  <text x="24" y="198" font-size="10.5" fill="#352E32">Turiner Straße: knapp 1 km lang, 2.300 Bewohner, 74 ehemalige Parkplätze. Für deine Straße gibt es noch kein</text>
+  <text x="24" y="213" font-size="10.5" fill="#352E32">Mitmach-Projekt. Willst du eins anlegen? Du wirst Maintainer und entscheidest, was hineinkommt.</text>
+
+  <!-- Action button -->
+  <rect x="24" y="226" width="340" height="26" rx="6" fill="#6E9480"/>
+  <text x="36" y="243" font-size="12" fill="#fff">+</text>
+  <text x="52" y="243" font-size="10" font-weight="600" fill="#fff">Projekt „Turiner Straße schöner machen" anlegen</text>
+  <text x="380" y="243" font-size="8.5" fill="#8E8286" font-style="italic">Antwort hier nur angedeutet</text>
+
+  <!-- Input field -->
+  <rect x="24" y="264" width="1020" height="28" rx="7" fill="none" stroke="#D4CCC4" stroke-width="1.3"/>
+  <text x="45" y="282" font-size="10" fill="#8E8286">Frag weiter ...</text>
+  <!-- Arrow icon -->
+  <line x1="30" y1="278" x2="38" y2="278" stroke="#8E8286" stroke-width="1.2"/>
+  <polyline points="35,274 39,278 35,282" fill="none" stroke="#8E8286" stroke-width="1.2"/>
+</g>
+
+<!-- ============================================================ -->
+<!-- FOOTER                                                        -->
+<!-- ============================================================ -->
+<g transform="translate(20,1278)">
+  <!-- Eye icon -->
+  <ellipse cx="8" cy="8" rx="8" ry="5" fill="none" stroke="#8E8286" stroke-width="1.2"/>
+  <circle cx="8" cy="8" r="2.2" fill="none" stroke="#8E8286" stroke-width="1.2"/>
+  <text x="20" y="12" font-size="8" fill="#8E8286">nur lesen</text>
+
+  <!-- Pencil icon -->
+  <g transform="translate(84,0)">
+    <rect x="1" y="2" width="10" height="12" rx="1" fill="none" stroke="#8E8286" stroke-width="1.2"/>
+    <line x1="13" y1="1" x2="13" y2="8" stroke="#8E8286" stroke-width="1.2"/>
+    <text x="20" y="12" font-size="8" fill="#8E8286">lesen und schreiben</text>
+  </g>
+
+  <!-- Gear icon -->
+  <g transform="translate(220,0)">
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#8E8286" stroke-width="1.2"/>
+    <circle cx="8" cy="8" r="6" fill="none" stroke="#8E8286" stroke-width="1.2" stroke-dasharray="2 2.5"/>
+    <text x="20" y="12" font-size="8" fill="#8E8286">verwalten</text>
+  </g>
+
+  <!-- Separator -->
+  <line x1="300" y1="2" x2="300" y2="14" stroke="#D4CCC4" stroke-width="1"/>
+
+  <!-- Folder note -->
+  <text x="312" y="12" font-size="8" fill="#8E8286">Hinter jedem Projekt liegt ein Git-Repository, bearbeitbar im Chat oder in Cursor und VS Code.</text>
+
+  <!-- Separator -->
+  <line x1="772" y1="2" x2="772" y2="14" stroke="#D4CCC4" stroke-width="1"/>
+
+  <!-- Trail -->
+  <circle cx="785" cy="8" r="6" fill="#6E9480"/><text x="785" y="11" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">1</text>
+  <text x="796" y="11" font-size="8" fill="#8E8286">–</text>
+  <circle cx="808" cy="8" r="6" fill="#B87A7D"/><text x="808" y="11" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">4</text>
+  <text x="820" y="12" font-size="8" fill="#8E8286">Weg der Beispielfrage</text>
+
+  <!-- Right -->
+  <text x="1060" y="12" text-anchor="end" font-size="8" fill="#8E8286">Band 3 &#183; Die Architektur eines neuen Geisteslebens</text>
+</g>
+
+</svg>

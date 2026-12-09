@@ -61,19 +61,19 @@ Zwei Nachbarformen der Mitmach-Demokratie, die nahe scheinen, sind etwas ganz an
 
 ## 3. Eine Straße verschönern, Fehler in Gesetzen finden und ein neues Grundgesetz
 
-Wir schreiben das Jahr 2064. Berlin hat immer noch knapp vier Millionen Einwohner. Die Menschen hier nutzen immer noch ihre Mobiltelefone, aber nur noch die KI-Oberfläche, mit der jedes Telefon automatisch startet. Es werden keine Apps mehr installiert, kein Browser gestartet, alles passiert, in dem man der KI etwas sagt und dann liest oder hört. Und, Berlin hat eine lokale Mitmach-Demokratie eingerichtet, die neue Fragen ermöglicht. Zum Beispiel:
+Wir schreiben das Jahr 2064. Berlin hat immer noch knapp vier Millionen Einwohner. Die Menschen hier nutzen immer noch ihre Mobiltelefone, aber nur noch die KI-Oberfläche, mit der jedes Telefon automatisch startet. Es werden keine Apps mehr installiert, kein Browser gestartet, alles passiert, in dem man der KI etwas sagt und dann liest oder hört. Und, Berlin hat gerade eine lokale Mitmach-Demokratie eingerichtet, die es erlaubt, der KI ganz neue Fragen zu stellen, zum Beispiel:
 
-_Wie verschönert man die Straße, in der man wohnt?_
+_Wie verschönere ich die Straße, in der ich wohne?_
 
 Darf ich deine Wohnadresse abfragen?
 
 _Ja._
 
-Für deine Straße gibt es noch kein Mitmach-Projekt. Willst du eins anlegen?
+Turiner Straße. Für deine Straße gibt es noch kein Mitmach-Projekt. Willst du eins anlegen?
 
 _Ja._
 
-Turiner Straße: knapp 1 km, rund 50 Hausnummern, 2.300 Bewohner. Frei verfügbar sind 74 ehemalige Parkplätze, die seit dem Ende des privaten Autoverkehrs 2051 leer stehen. 61 Bäume, davon 9 mit Trockenschäden. Der Friedhof ist seit 2041 zur Hälfte Park, aber nur von der Turiner Straße aus zugänglich; das Tor zur Müllerstraße ist seit 1957 geschlossen.
+Turiner Straße: knapp 1 km lang, rund 50 Hausnummern, 2.300 Bewohner. Frei verfügbar sind 74 ehemalige Parkplätze, die seit dem Ende des privaten Autoverkehrs 2051 leer stehen. 61 Bäume, davon 9 mit Trockenschäden. Der Friedhof ist seit 2041 zur Hälfte Park, aber nur von der Turiner Straße aus zugänglich; das Tor zur Müllerstraße ist seit 1957 geschlossen.
 
 Projekt „Turiner Straße schöner machen“ ist angelegt. Du bist Maintainer und entscheidest, was hineinkommt. Öffentlich ist dein Name, nicht deine Adresse; alles andere im Projekt sieht jeder.
 
@@ -82,6 +82,7 @@ Willst du:
 1. Ein neues Nutzungskonzept für die gesamte Straße entwerfen?
 2. Einen neuen direkten Durchgang vom hinteren Teil des Friedhofs zur Müllerstraße vorschlagen?
 3. Einen neuen Begrünungsplan einrichten?
+4. Etwas anders
 
 _Ich will 1._
 
@@ -93,17 +94,29 @@ Was für das Nutzungskonzept zählt:
 **Bedarf:** In der Straße leben 380 Kinder unter 12, der nächste Spielplatz liegt 600 m entfernt. 290 Bewohner sind über 75, schattige Sitzplätze gibt es sechs. Im Sommer 2063 lag die Straße an 38 Tagen über 30 °C.
 **Rahmen:** Das Bezirksprojekt „Parkplätze zurückgeben“ erlaubt Grün, Spiel, Sitzen, Fahrradparken und Lieferzonen. Die elf Läden im Erdgeschoss brauchen zusammen mindestens vier Lieferzonen. Zwischen Seestraße und Amsterdamer Straße liegen Fernwärmeleitungen unter dem Parkstreifen: Beete gehen dort, neue Bäume nicht.
 
-Bevor ich einen Entwurf mache, brauche ich das Maß von den Bewohnern. Ich schicke eine kurze Umfrage an alle 2.300:
+Sobald wir den Rahmen von dem haben, was du machenb willst, werde ich eine Infoseite und eine kurze Umfrage entwerfen. Die können wir dann an die 2.300 Leute schicken.
+
+_Ich will auf jeden Fall Parkplätze und die eine Fahrspur verwenden. Ich will mehr Begegnung und mehr Spielen ermöglichen: Also vielleicht einen Grillplatz, ein Klettergerüst, mehr Ruhebänke und einen Kräutergarten._
+
+Gut, das passt zum Bedarf: Die 380 Kinder bekommen Spiel vor der Haustür, und die Bänke helfen auch den 290 Älteren, die heute sechs schattige Plätze haben. Mit Parkplätzen und Fahrspur hast du rund 2.400 m². Davon gehen die vier Lieferzonen ab, der Rest reicht für alle vier Ideen. Beim Verteilen auf die Straße gilt:
+
+**Kräutergarten:** Beete gehen auch über den Fernwärmeleitungen, der Abschnitt zwischen Seestraße und Amsterdamer Straße eignet sich also dafür.
+**Klettergerüst:** Es braucht ein Fundament und Fallschutz, das geht nicht über den Leitungen. Es gehört hinter die Amsterdamer Straße.
+**Ruhebänke:** Neue Bäume wachsen nur außerhalb des Leitungsabschnitts. Bänke im vorderen Teil brauchen deshalb Schatten von einer Pergola mit Kletterpflanzen.
+**Grillplatz:** Er steht nicht im Rahmen von „Parkplätze zurückgeben“. Du kannst ihn trotzdem vorschlagen, dann muss der Entwurf begründen, warum er hierher gehört, und mit Auflagen zu Rauch, Lärm und Nutzungszeiten rechnen.
+
+Die Infoseite stellt deine vier Ideen mit einer ersten Skizze vor. Ein begehbares Modell dieses Entwurfs liegt unter [https://www.ragxxx.com/mmd](https://www.ragxxx.com/mmd). Die Umfrage dazu:
 
 1. Was fehlt dir in der Straße, und willst du beim Projekt mitmachen?
-2. Für wen soll die Straße vor allem da sein? a) Kinder, b) Ältere, c) Kühlung im Sommer, d) Läden und Begegnung. Wähle höchstens zwei.
-3. Wer soll die neuen Flächen pflegen? a) Der Bezirk: Das Konzept wird schlichter, hält aber sicher. b) Patenschaften der Hausgemeinschaften: Es ist mehr möglich, braucht aber Zusagen, bevor abgestimmt wird.
+2. Welche Ideen sind dir am wichtigsten? a) Grillplatz, b) Klettergerüst, c) Ruhebänke, d) Kräutergarten, e) etwas anderes: ___. Wähle höchstens zwei.
+3. Willst du einen Grillplatz in der Straße? a) Ja, b) Ja, aber nur zu festen Zeiten, c) Nein.
+4. Wer soll die neuen Flächen pflegen? a) Der Bezirk: Das Konzept wird schlichter, hält aber sicher. b) Patenschaften der Hausgemeinschaften: Es ist mehr möglich, braucht aber Zusagen, bevor abgestimmt wird.
 
-Damit finden wir auch die 23 Interessierten. Sobald die Antworten da sind, setzen sie das Maß für den Entwurf: die Richtung und den Spielraum. Dann bist du als Maintainer dran und entscheidest, wie du das Maß technisch umsetzt — welche Pflanzen, welche Anordnung, welches Material.
+Damit finden wir auch die 23 Interessierten. Sobald die Antworten da sind, setzen sie das Maß für den Entwurf: welche Ideen Vorrang haben, wie viel Fläche jede bekommt und wie viel Pflege die Hausgemeinschaften übernehmen. Dann bist du als Maintainer dran und entscheidest, wie du das Maß technisch umsetzt — welche Pflanzen, welche Anordnung, welches Material.
 
 Und so weiter ...
 
-Das Projekt gewinnt im weiteren Verlauf genügend Interessierte, die jeden Schritt auf ihrem Telefon verfolgen und selbst Vorschläge machen. Nach einigen Wochen steht ein schöner Entwurf: ein Kräutergarten, ein Grillplatz mit neuartigem Geruchsabzug, ein neuer Spielplatz, eine Fahrbahn, die auf die Mindestbreite für Rettungsfahrzeuge schrumpft, ein Fahrradparkplatz, schattige Bänke unter neuen Bäumen und Regenbeete, die das Wasser in der Straße halten. Der Pull-Request ist gestellt. Der Verantwortliche des Sammelprojekts, ein Mensch aus Kreuzberg, der es aus eigener Initiative betreut, antwortet mit Anmerkungen wie:
+Das Projekt gewinnt im weiteren Verlauf genügend Interessierte, die jeden Schritt auf ihrem Telefon verfolgen und selbst Vorschläge machen. Nach einigen Wochen steht ein schöner Entwurf: ein Kräutergarten, ein Grillplatz mit neuartigem Geruchsabzug, ein Spielplatz mit Klettergerüst, eine Fahrbahn, die auf die Mindestbreite für Rettungsfahrzeuge schrumpft, ein Fahrradparkplatz, schattige Bänke unter neuen Bäumen und berankten Pergolen und Regenbeete, die das Wasser in der Straße halten. Der Pull-Request ist gestellt. Der Verantwortliche des Sammelprojekts, ein Mensch aus Kreuzberg, der es aus eigener Initiative betreut, antwortet mit Anmerkungen wie:
 
 1. **Rettungswege:** 3,5 m reichen für den Rettungswagen. Viele Altbauten in eurer Straße haben aber nur ein Treppenhaus, dort ist die Drehleiter der Feuerwehr der zweite Rettungsweg, und sie braucht vor dem Haus eine freie Aufstellfläche. Nach eurem Plan liegt der Spielplatz vor drei solchen Häusern. Bitte prüft das Haus für Haus.
 2. **Kosten:** Die Schätzung enthält nur den Umbau. Das Sammelprojekt verlangt auch die Folgekosten für zehn Jahre, also Prüfung des Spielplatzes, Pflege der Beete und Wartung des Geruchsabzugs, und dazu die Angabe, wer sie trägt: der Bezirk oder Patenschaften aus den Häusern.
@@ -124,4 +137,7 @@ Nach zwei weiteren Monaten meldet sich der Verantwortliche des Sammelprojekts wi
 
 Wenn die Abstimmung durchgeht, ist die Straße im nächsten Herbst fertig.
 
-## 4.
+## 4. So funktioniert die Mitmach-Demokratie
+
+ ()![Die Git-Mitmach-Demokratie — Übersicht](die-git-mitmach-demokratie.svg)
+
