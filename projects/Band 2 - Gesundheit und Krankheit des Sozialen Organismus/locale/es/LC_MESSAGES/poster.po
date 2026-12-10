@@ -41,13 +41,43 @@ msgstr "Confrontación"
 
 #. Krankheits-Dreieck innen
 msgctxt "inner.krank.1"
-msgid "Leere Worte"
-msgstr "Palabras vacías"
+msgid "Lügen"
+msgstr "Mentiras"
 
 #. Krankheits-Dreieck innen
 msgctxt "inner.krank.2"
 msgid "Vorrechte"
 msgstr "Privilegios"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.routine"
+msgid "Routine"
+msgstr "Rutina"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.krieg"
+msgid "Krieg"
+msgstr "Guerra"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.konvention"
+msgid "Konvention"
+msgstr "Convención"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.willkuer"
+msgid "Willkür"
+msgstr "Arbitrariedad"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.phrase"
+msgid "Phrase"
+msgstr "Frase"
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.misstrauen"
+msgid "Misstrauen"
+msgstr "Desconfianza"
 
 #. Gesundheits-Dreieck innen
 msgctxt "inner.gesund.0"

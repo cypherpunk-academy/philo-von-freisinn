@@ -57,6 +57,24 @@ def t_lines(msgid: str, context: str | None = None) -> list[str]:
     return t(msgid, context).split("\n")
 
 
+def current_language() -> str:
+    return _current_lang
+
+
+def peek_lines(lang: str, msgid: str, context: str | None = None) -> list[str]:
+    """Übersetzung einer anderen Sprache lesen, ohne die aktive Sprache zu wechseln."""
+    trans = gettext.translation(
+        DOMAIN, LOCALE_DIR, languages=[lang], fallback=True)
+    if context:
+        ctxt_msgid = f"{context}\x04{msgid}"
+        result = trans.gettext(ctxt_msgid)
+        if result == ctxt_msgid:
+            result = msgid
+    else:
+        result = trans.gettext(msgid)
+    return result.split("\n")
+
+
 def translate_fields(fields: dict) -> dict:
     """YAML-Felder-Dict mit PO-Uebersetzungen ueberlagern.
 

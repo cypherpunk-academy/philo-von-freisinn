@@ -106,6 +106,9 @@ def extract_script_entries(a2):
     # 3. Innentexte
     for i, word in enumerate(a2.INNER_KRANK):
         entries.append((f"inner.krank.{i}", word, "Krankheits-Dreieck innen"))
+    for _idx, _side, _anch, _color, before, after in a2.KRANK_CHAINS:
+        entries.append((before[1], before[0], "Krankheits-Dreieck, Kette"))
+        entries.append((after[1], after[0], "Krankheits-Dreieck, Kette"))
     for i, word in enumerate(a2.INNER_GESUND):
         entries.append((f"inner.gesund.{i}", word, "Gesundheits-Dreieck innen"))
 

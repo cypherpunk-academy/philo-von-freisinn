@@ -27,17 +27,18 @@ _DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _ASSISTANT = os.path.dirname(os.path.dirname(_DIR))
 YAML_PATH = os.path.join(
     _ASSISTANT, "sources", "typologies", "soziale-gesundheit.yaml")
-HINTERGRUND = "hintergrund-web.jpg"
+HINTERGRUND = "hintergrund.jpg"
+SG_ASSETS = os.path.join(_DIR, "assets", "soziale-gesundheit")
 
 A0_W, A0_H = 8410.0, 11890.0
 SHIFT_Y = 0.0
 PAGE_MARGIN = 64.0
 # Krankheit mit Halbkreisen etwas nach unten
 KRA_NUDGE_Y = 320.0
-# Druck: A0 = 841×1189 mm → 9933×14043 px bei 300 dpi
-DPI = 300
-JPG_W = round(841.0 / 25.4 * DPI)  # 9933
-JPG_H = round(1189.0 / 25.4 * DPI)  # 14043
+# Web/Screen: A0 = 841×1189 mm → 4967×7022 px bei 150 dpi (kein Druck)
+DPI = 150
+JPG_W = round(841.0 / 25.4 * DPI)  # 4967
+JPG_H = round(1189.0 / 25.4 * DPI)  # 7022
 
 CARD_FILL = "#f4f1ea"
 CARD_FILL_K = "#f0ebe3"
@@ -77,11 +78,12 @@ AVATAR_HREF = "avatar.png"
 AVATAR_CAPTION = "Philo von Freisinn"
 AVATAR_TRI_FRAC = 2.0 / 3.0
 AVATAR_X_FRAC = 0.625  # Mitte auf der Gelb–Blau-Grenze
-QR_SRC = os.path.join(_DIR, "assets", "qr-github.svg")
+QR_SRC = os.path.join(SG_ASSETS, "qr-github.svg")
 QR_HREF = "qr-github.svg"
 QR_URL = (
     "https://github.com/cypherpunk-academy/philo-von-freisinn/tree/main/"
-    "projects/Band%202%20-%20Gesundheit%20und%20Krankheit%20des%20Sozialen%20Organismus/output"
+    "projects/Band%202%20-%20Gesundheit%20und%20Krankheit%20des%20Sozialen%20Organismus/"
+    "assets/soziale-gesundheit"
 )
 QR_SIZE = 300.0  # 3 cm; 1 SVG-Einheit = 0.1 mm
 _DE_MONTHS = {
@@ -136,7 +138,9 @@ _GELASIO_FACES = (
 )
 _IMAGE_TAG_RE = re.compile(r"<image\b[^>]*>", re.IGNORECASE)
 _HREF_ATTR_RE = re.compile(
-    r"""(?P<attr>(?:xlink:)?href)\s*=\s*(?P<q>["'])(?P<url>.*?)(?P=q)""")
+    r"""(?P<attr>href)\s*=\s*(?P<q>["'])(?P<url>.*?)(?P=q)""")
+_XLINK_HREF_RE = re.compile(
+    r"""\s*xlink:href\s*=\s*(?P<q>["'])(?P<url>.*?)(?P=q)""")
 _DATA_MIME = {
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
@@ -150,7 +154,9 @@ _DATA_MIME = {
 
 def _asset_dirs():
     return (
-        os.path.join(_DIR, "assets"),
+        os.path.join(SG_ASSETS, "web"),
+        SG_ASSETS,
+        os.path.join(_DIR, "assets", "fonts"),
         os.path.normpath(os.path.join(_DIR, "..", "..", "assets")),
     )
 
@@ -208,12 +214,16 @@ def _data_uri(path):
 
 
 def embed_local_images(svg):
-    """Jedes <image>-href auf eine lokale Datei durch eine Data-URI ersetzen."""
+    """Jedes <image>-href auf eine lokale Datei durch eine Data-URI ersetzen.
+
+    Nur href; xlink:href wird entfernt (keine Doppel-Einbettung).
+    """
     embedded = 0
     cache = {}
 
     def repl_tag(match):
         nonlocal embedded
+        tag = _XLINK_HREF_RE.sub("", match.group(0))
         replaced = 0
 
         def repl_href(hm):
@@ -228,7 +238,7 @@ def embed_local_images(svg):
                 cache[path] = uri
             return f'{hm.group("attr")}={hm.group("q")}{uri}{hm.group("q")}'
 
-        tag = _HREF_ATTR_RE.sub(repl_href, match.group(0))
+        tag = _HREF_ATTR_RE.sub(repl_href, tag)
         if replaced:
             embedded += 1
         return tag
@@ -768,7 +778,7 @@ def draw_philo_avatar(cx, cy, diameter, caption, font_size, intro_lines=None,
         f'      <circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}"/>',
         "    </clipPath>",
         "  </defs>",
-        f'  <image href="{AVATAR_HREF}" xlink:href="{AVATAR_HREF}" '
+        f'  <image href="{AVATAR_HREF}" '
         f'x="{cx - r:.2f}" y="{cy - r:.2f}" '
         f'width="{diameter:.2f}" height="{diameter:.2f}" '
         f'clip-path="url(#{clip_id})" preserveAspectRatio="xMidYMid slice"/>',
@@ -790,7 +800,7 @@ def draw_philo_avatar(cx, cy, diameter, caption, font_size, intro_lines=None,
         f'width="{qsize + 2 * pad:.2f}" height="{qsize + 2 * pad:.2f}" '
         f'rx="{pad:.2f}" fill="{BG}"/>')
     parts.append(
-        f'  <image href="{QR_HREF}" xlink:href="{QR_HREF}" '
+        f'  <image href="{QR_HREF}" '
         f'x="{qr_x:.2f}" y="{qr_y:.2f}" '
         f'width="{qsize:.2f}" height="{qsize:.2f}" '
         f'preserveAspectRatio="xMidYMid meet"/>')
@@ -1397,7 +1407,7 @@ def main(lang="de"):
         if dm_id in FAN_GROUPS:
             FAN_GROUPS[dm_id].update(patches)
 
-    a2 = A2.build_a2(write_files=False, draw_seven_liners=False)
+    a2 = A2.build_a2(write_files=False, draw_seven_liners=False, image_res="web")
     inner = a2["inner"]
     seven = a2["seven_blocks"]
     a2_w, a2_h = a2["page_w"], a2["page_h"]
@@ -1421,7 +1431,7 @@ def main(lang="de"):
     inner = _shift_panel(inner, "gesundheit", ges_dy, watermark=wm_gesund)
 
     # Hintergrundschriften: Farbe am finalen A0-Ort (BG − 10 %)
-    hg = os.path.join(_DIR, "assets", HINTERGRUND)
+    hg = os.path.join(SG_ASSETS, "web", HINTERGRUND)
     krank_y_a0 = SHIFT_Y + a2.get("krank_wm_y", 0.0) + kra_dy
     ges_y_a0 = SHIFT_Y + a2.get("ges_wm_y", 0.0) + ges_dy
     wm_x_a0 = shift_x + a2_w / 2.0
@@ -2034,6 +2044,19 @@ def main(lang="de"):
     _nudge_fans("y_nudge_last_blocks")
 
     for yaml_id, cfg in FAN_GROUPS.items():
+        n = cfg.get("x_nudge_last_frac")
+        if not n:
+            continue
+        group = by_fan.get(yaml_id) or []
+        if not group:
+            continue
+        dx = n * group[0]["w"]
+        _shift_fan_x(yaml_id, dx)
+        direction = "rechts" if dx > 0 else "links"
+        print(f"  {yaml_id}: {abs(dx):.0f} nach {direction} "
+              f"({n:g} Textbreiten)")
+
+    for yaml_id, cfg in FAN_GROUPS.items():
         n = cfg.get("x_nudge_blocks")
         if not n:
             continue
@@ -2116,10 +2139,10 @@ def main(lang="de"):
     out.append(A2.font_face_svg())
     out.append(
         f'  <rect x="0" y="0" width="{A0_W:.2f}" height="{A0_H:.2f}" fill="{BG}"/>')
-    hg = os.path.join(_DIR, "assets", HINTERGRUND)
+    hg = os.path.join(SG_ASSETS, "web", HINTERGRUND)
     if os.path.isfile(hg):
         out.append(
-            f'  <image href="{HINTERGRUND}" xlink:href="{HINTERGRUND}" '
+            f'  <image href="{HINTERGRUND}" '
             f'x="0" y="0" width="{A0_W:.2f}" height="{A0_H:.2f}" '
             f'preserveAspectRatio="none"/>')
 
@@ -2187,11 +2210,8 @@ def main(lang="de"):
     out.append("</svg>")
 
     svg = "\n".join(out) + "\n"
-    out_dir = os.path.join(_DIR, "output", lang)
+    out_dir = os.path.join(SG_ASSETS, lang)
     os.makedirs(out_dir, exist_ok=True)
-    out_svg = os.path.join(out_dir, ".a0-render.svg")
-    with open(out_svg, "w", encoding="utf-8") as f:
-        f.write(svg)
     print(f"DIN A0  {A0_W:.0f}×{A0_H:.0f}")
     print(f"kra_dy={kra_dy:.0f}  ges_dy={ges_dy:.0f}  "
           f"ges {ges_top_a2 + ges_dy:.0f}…{ges_bot_a2 + ges_dy:.0f}  "
@@ -2210,39 +2230,34 @@ def main(lang="de"):
     )
     # PDF in Druckauflösung (A0 @ 300 dpi). Das Plakat selbst ist die SVG.
     # rsvg-convert resolves image hrefs relative to the SVG's directory only,
-    # so temporarily copy referenced assets into output/ for rendering.
+    # so temporarily copy print assets into a temp dir for rendering.
     import shutil
-    asset_dir = os.path.join(_DIR, "assets")
-    tmp_copies = []
-    font_copy = A2.copy_derived_font(out_dir)
-    if font_copy:
-        tmp_copies.append(font_copy)
-    for name in os.listdir(asset_dir):
-        src = os.path.join(asset_dir, name)
-        if not os.path.isfile(src):
-            continue
-        dst = os.path.join(out_dir, name)
-        if not os.path.exists(dst):
-            shutil.copy2(src, dst)
-            tmp_copies.append(dst)
-
-    if os.path.isfile(AVATAR_SRC):
-        dst = os.path.join(out_dir, AVATAR_HREF)
-        if not os.path.exists(dst):
-            shutil.copy2(AVATAR_SRC, dst)
-            tmp_copies.append(dst)
-
+    import tempfile
     FILE_BASENAME = {
         "de": "gesundheit-und-krankheit-des-sozialen-organismus",
         "en": "health-and-sickness-of-social-life",
+        "es": "salud-y-enfermedad-de-la-convivencia-social",
     }
     base = FILE_BASENAME.get(lang, FILE_BASENAME["de"])
     out_jpg = os.path.join(out_dir, f"{base}-a0.jpg")
     if os.path.isfile(out_jpg):
         os.remove(out_jpg)
     out_pdf = os.path.join(out_dir, f"{base}-a0.pdf")
-    png_tmp = os.path.join(out_dir, ".a0-render.png")
-    try:
+
+    with tempfile.TemporaryDirectory(prefix="a0-render-") as tmp:
+        out_svg = os.path.join(tmp, ".a0-render.svg")
+        with open(out_svg, "w", encoding="utf-8") as f:
+            f.write(svg)
+        A2.copy_derived_font(tmp)
+        for name in (HINTERGRUND, A2.TRI_KRANK_NAME, A2.TRI_GESUND_NAME):
+            src = os.path.join(SG_ASSETS, "web", name)
+            if os.path.isfile(src):
+                shutil.copy2(src, os.path.join(tmp, name))
+        if os.path.isfile(QR_SRC):
+            shutil.copy2(QR_SRC, os.path.join(tmp, QR_HREF))
+        if os.path.isfile(AVATAR_SRC):
+            shutil.copy2(AVATAR_SRC, os.path.join(tmp, AVATAR_HREF))
+        png_tmp = os.path.join(tmp, ".a0-render.png")
         subprocess.run(
             ["rsvg-convert", "-w", str(JPG_W), "-h", str(JPG_H),
              out_svg, "-o", png_tmp],
@@ -2255,19 +2270,13 @@ def main(lang="de"):
              out_pdf],
             check=True,
         )
-        standalone, n_images = standalone_svg(svg)
-        out_standalone = os.path.join(out_dir, f"{base}-a0.svg")
-        with open(out_standalone, "w", encoding="utf-8") as f:
-            f.write(standalone)
-        print(f"wrote {out_pdf}  DIN A0  841×1189 mm @ {DPI} dpi")
-        print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
-    finally:
-        for tmp in [png_tmp, out_svg]:
-            if os.path.isfile(tmp):
-                os.remove(tmp)
-        for f in tmp_copies:
-            if os.path.isfile(f):
-                os.remove(f)
+
+    standalone, n_images = standalone_svg(svg)
+    out_standalone = os.path.join(out_dir, f"{base}-a0.svg")
+    with open(out_standalone, "w", encoding="utf-8") as f:
+        f.write(standalone)
+    print(f"wrote {out_pdf}  DIN A0  841×1189 mm @ {DPI} dpi")
+    print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
 
 
 if __name__ == "__main__":

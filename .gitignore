@@ -2,18 +2,13 @@
 .DS_Store
 __pycache__/
 
-# Band 2 posters: the self-contained SVGs, not the raster JPG
-projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/*
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/
-projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*
-projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*
-projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*-a0.svg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*-a0.svg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*-a0.svg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/de/*-a2.svg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/en/*-a2.svg
-!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/output/es/*-a2.svg
-
+# Band 2 posters: self-contained SVGs under assets/soziale-gesundheit, not PDFs/rasters
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/de/*
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/en/*
+projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/es/*
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/de/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/en/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/es/*-a0.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/de/*-a2.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/en/*-a2.svg
+!projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus/assets/soziale-gesundheit/es/*-a2.svg

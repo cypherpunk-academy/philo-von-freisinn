@@ -8,8 +8,15 @@ The matrix YAML lives in the assistant sources, not in this project: `sources/ty
 
 ```
 scripts/       Python generators (A2 poster, A0 large-format)
-output/        Generated PDF and a self-contained SVG per poster (hook regenerates output/)
-assets/        Reference images, backgrounds, triangle graphics
+assets/
+  fonts/       Embedded typefaces (Special Elite, Gelasio)
+  soziale-gesundheit/
+    a0/        Full-res hintergrund + Dreiecke (print archive)
+    a2/        A2 @ 300 dpi rasters (print archive)
+    web/       Screen rasters (~900 px Dreiecke JPEG, ~1400 px Hintergrund)
+    de|en|es/  One A0 and one A2 poster each (SVG + PDF)
+    qr-github.svg
+    halbkreise-dreiecke.png   # Leonardo init image
 prompts/       AI prompts for field content and image generation
 docs/          Specification and design documents
 ```
@@ -18,7 +25,7 @@ docs/          Specification and design documents
 
 ### Level 1: YAML-only (auto-regenerated)
 
-Edit `sources/typologies/soziale-gesundheit.yaml` (from the assistant root) and commit. The pre-commit hook runs both generators and stages the updated output automatically.
+Edit `sources/typologies/soziale-gesundheit.yaml` (from the assistant root) and commit. The pre-commit hook runs the A0 generator and stages the updated SVG under `assets/soziale-gesundheit/de/`.
 
 Good for: text corrections, label changes, rewording aspects.
 
@@ -41,6 +48,6 @@ python3 scripts/generate-a2.py    # A2 poster (SVG + PDF)
 python3 scripts/generate-a0.py    # A0 poster (SVG + PDF)
 ```
 
-`generate-a0.py` writes `output/<lang>/<name>-a0.svg` and a matching PDF. The SVG is the poster: text stays text, images are data URIs, Special Elite is a base64 `@font-face`, and the Georgia stack in that file is `Georgia, 'Gelasio', serif` with Gelasio (Regular, Bold, Italic; OFL, metric-compatible with Georgia) embedded the same way. Georgia itself is not redistributed. The PDF is rasterized from a temporary render SVG, which keeps the Georgia family name and is deleted afterwards. `generate-a2.py` writes the same pair for A2: a self-contained SVG and a raster PDF.
+Both write to `assets/soziale-gesundheit/<lang>/`. The SVG is the poster: text stays text, images are data URIs from `web/` (only `href`, no duplicate `xlink:href`), Special Elite is a base64 `@font-face`, and the Georgia stack is `Georgia, 'Gelasio', serif` with Gelasio embedded. The PDF is rasterized at 150 dpi from the same `web/` rasters; temp copies are deleted afterwards.
 
-Requires Python 3, `rsvg-convert` (librsvg), and ImageMagick (`magick`). `rsvg-convert` rasterizes the PDF and `magick` writes it; `magick` also samples the background for the watermark colours. The scripts parse the YAML themselves, so PyYAML is not used. `cairosvg` and Pillow are not used.
+Requires Python 3, `rsvg-convert` (librsvg), and ImageMagick (`magick`). The scripts parse the YAML themselves, so PyYAML is not used. `cairosvg` and Pillow are not used.

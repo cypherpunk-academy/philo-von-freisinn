@@ -48,12 +48,42 @@ msgstr ""
 
 #. Krankheits-Dreieck innen
 msgctxt "inner.krank.1"
-msgid "Leere Worte"
+msgid "Lügen"
 msgstr ""
 
 #. Krankheits-Dreieck innen
 msgctxt "inner.krank.2"
 msgid "Vorrechte"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.routine"
+msgid "Routine"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.krieg"
+msgid "Krieg"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.konvention"
+msgid "Konvention"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.willkuer"
+msgid "Willkür"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.phrase"
+msgid "Phrase"
+msgstr ""
+
+#. Krankheits-Dreieck, Kette
+msgctxt "inner.krank.chain.misstrauen"
+msgid "Misstrauen"
 msgstr ""
 
 #. Gesundheits-Dreieck innen

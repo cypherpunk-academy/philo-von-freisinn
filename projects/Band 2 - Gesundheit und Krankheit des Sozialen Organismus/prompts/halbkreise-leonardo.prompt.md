@@ -1,6 +1,6 @@
 # Leonardo.ai — Soziale Gesundheit, Dreiecke (Hilma af Klint)
 
-Init-Bild: `halbkreise-dreiecke.png` (nur die beiden Dreiecke, transparent).
+Init-Bild: `assets/soziale-gesundheit/halbkreise-dreiecke.png` (nur die beiden Dreiecke, transparent).
 Stilreferenz: Hilma af Klints *Altarpiece, No. 1* (Group X) — aufsteigendes Dreieck, warme linke Hälfte, kühle rechte Hälfte, goldene Mittelachse, horizontale Bänder, strahlende Kalotte an der Spitze.
 
 Geometrie **nicht verändern**: zwei gleichseitige, nach oben zeigende Dreiecke untereinander, DIN-A2-Hochformat. Keine Schrift, keine Buchstaben, keine Zahlen, keine Diagramm-Pfeile.
@@ -12,7 +12,7 @@ Geometrie **nicht verändern**: zwei gleichseitige, nach oben zeigende Dreiecke 
 | | |
 |---|---|
 | Modell | Phoenix 1.0 oder Flux Dev |
-| Init / Image Guidance | `halbkreise-dreiecke.png` |
+| Init / Image Guidance | `assets/soziale-gesundheit/halbkreise-dreiecke.png` |
 | Guidance Strength | Schritt 1: **0.55–0.65** (Form halten). Schritt 2: **0.70–0.80** (Dreiecke nicht verwischen) |
 | Style Reference | Altarpiece-Bild, Strength **0.45–0.60** |
 | Format | Portrait, möglichst nah an **2:3** bzw. Custom **4200×5940**, danach Upscale |
