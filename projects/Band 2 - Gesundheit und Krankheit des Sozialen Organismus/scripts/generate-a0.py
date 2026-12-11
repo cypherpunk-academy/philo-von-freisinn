@@ -2276,8 +2276,6 @@ def main(lang="de"):
     }
     base = FILE_BASENAME.get(lang, FILE_BASENAME["de"])
     out_jpg = os.path.join(out_dir, f"{base}-a0.jpg")
-    if os.path.isfile(out_jpg):
-        os.remove(out_jpg)
     out_pdf = os.path.join(out_dir, f"{base}-a0.pdf")
 
     with tempfile.TemporaryDirectory(prefix="a0-render-") as tmp:
@@ -2302,6 +2300,13 @@ def main(lang="de"):
         subprocess.run(
             ["magick", png_tmp,
              "-density", str(DPI), "-units", "PixelsPerInch",
+             "-quality", "92",
+             out_jpg],
+            check=True,
+        )
+        subprocess.run(
+            ["magick", png_tmp,
+             "-density", str(DPI), "-units", "PixelsPerInch",
              "-compress", "JPEG", "-quality", "92",
              out_pdf],
             check=True,
@@ -2312,6 +2317,7 @@ def main(lang="de"):
     with open(out_standalone, "w", encoding="utf-8") as f:
         f.write(standalone)
     print(f"wrote {out_pdf}  DIN A0  841×1189 mm @ {DPI} dpi")
+    print(f"wrote {out_jpg}  {JPG_W}×{JPG_H}")
     print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
 
 

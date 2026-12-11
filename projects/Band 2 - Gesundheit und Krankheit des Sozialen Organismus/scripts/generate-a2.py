@@ -2410,8 +2410,6 @@ def write_a2_jpg(svg, dpi=150, lang="de"):
     }
     base = FILE_BASENAME.get(lang, FILE_BASENAME["de"])
     out_jpg = os.path.join(out_dir, f"{base}-a2.jpg")
-    if os.path.isfile(out_jpg):
-        os.remove(out_jpg)
     jpg_w = round(420.0 / 25.4 * dpi)
     jpg_h = round(594.0 / 25.4 * dpi)
     out_pdf = os.path.join(out_dir, f"{base}-a2.pdf")
@@ -2438,6 +2436,13 @@ def write_a2_jpg(svg, dpi=150, lang="de"):
         subprocess.run(
             ["magick", png_tmp,
              "-density", str(dpi), "-units", "PixelsPerInch",
+             "-quality", "92",
+             out_jpg],
+            check=True,
+        )
+        subprocess.run(
+            ["magick", png_tmp,
+             "-density", str(dpi), "-units", "PixelsPerInch",
              "-compress", "JPEG", "-quality", "92",
              out_pdf],
             check=True,
@@ -2448,6 +2453,7 @@ def write_a2_jpg(svg, dpi=150, lang="de"):
     with open(out_standalone, "w", encoding="utf-8") as f:
         f.write(standalone)
     print(f"wrote {out_pdf}  DIN A2  420×594 mm @ {dpi} dpi")
+    print(f"wrote {out_jpg}  {jpg_w}×{jpg_h}")
     print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
 
 
