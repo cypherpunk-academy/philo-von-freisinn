@@ -31,10 +31,10 @@
 <text x="550" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#8E82B0" class="serif">Projekt-Buffet</text>
 <text x="550" y="138" text-anchor="middle" font-size="9.5" fill="#605458">Ein «GitHub» für politische Projekte &#183; offen für alle Bürger &#183; alles öffentlich &#183; auf KI-Zugriff ausgelegt</text>
 
-<!-- Card 1: Info-Archiv (sage) -->
+<!-- Card 1: Wissensbasis (sage) -->
 <g transform="translate(30,150)">
   <rect width="246" height="148" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="1.5"/>
-  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#6E9480">Info-Archiv</text>
+  <text x="12" y="18" font-size="11.5" font-weight="600" fill="#6E9480">Wissensbasis</text>
   <use href="#git" x="200" y="6"/>
   <circle cx="17" cy="38" r="2.3" fill="#6E9480"/><text x="24" y="41" font-size="9.5" fill="#605458">Gesetze &amp; Verordnungen</text>
   <circle cx="17" cy="54" r="2.3" fill="#6E9480"/><text x="24" y="57" font-size="9.5" fill="#605458">Infrastruktur-Kataster</text>
@@ -106,12 +106,12 @@
 <!-- ============================================================ -->
 <text x="550" y="354" text-anchor="middle" font-size="9" font-weight="600" fill="#8E8286" letter-spacing="1">ROLLEN IN DER MITMACH-DEMOKRATIE</text>
 
-<!-- Rolle 1: Politik-Aktive (sage) -->
+<!-- Rolle 1: Macher (sage) -->
 <g transform="translate(20,366)">
   <rect width="204" height="118" rx="8" fill="#DCE9E0" stroke="#9DBDAA" stroke-width="1.5"/>
   <circle cx="102" cy="22" r="8" fill="none" stroke="#6E9480" stroke-width="1.5"/>
   <path d="M89,42 Q89,34 102,34 Q115,34 115,42" fill="none" stroke="#6E9480" stroke-width="1.5"/>
-  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#6E9480">Politik-Aktive</text>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#6E9480">Macher</text>
   <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Gutmütiger Diktator. Jeder kann</text>
   <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">mitmachen. Von der Wirtschaft</text>
   <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">wenn nötig freigestellt.</text>
@@ -160,14 +160,13 @@
   <text x="102" y="112" text-anchor="middle" font-size="7.5" font-weight="600" fill="#fff">Souverän</text>
 </g>
 
-<!-- Rolle 5: Wahlen / Abstimmungen (gold) -->
+<!-- Rolle 5: Wahlen (gold) -->
 <g transform="translate(876,366)">
   <rect width="204" height="118" rx="8" fill="#F5EDDA" stroke="#D6C498" stroke-width="1.5"/>
-  <rect x="88" y="10" width="28" height="20" rx="3" fill="none" stroke="#BFA060" stroke-width="1.5"/>
-  <line x1="92" y1="10" x2="112" y2="10" stroke="#BFA060" stroke-width="2"/>
-  <rect x="99" y="14" width="6" height="4" rx="1" fill="#BFA060"/>
-  <text x="102" y="48" text-anchor="middle" font-size="9" font-weight="600" fill="#BFA060">Wahlen /</text>
-  <text x="102" y="58" text-anchor="middle" font-size="9" font-weight="600" fill="#BFA060">Abstimmungen</text>
+  <rect x="88" y="20" width="28" height="20" rx="3" fill="none" stroke="#BFA060" stroke-width="1.5"/>
+  <line x1="92" y1="20" x2="112" y2="20" stroke="#BFA060" stroke-width="2"/>
+  <rect x="99" y="24" width="6" height="4" rx="1" fill="#BFA060"/>
+  <text x="102" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#BFA060">Wahlen</text>
   <text x="102" y="72" text-anchor="middle" font-size="8.5" fill="#605458">Periodenwahl für Politiker</text>
   <text x="102" y="84" text-anchor="middle" font-size="8.5" fill="#605458">und Parteien. Abstimmung</text>
   <text x="102" y="96" text-anchor="middle" font-size="8.5" fill="#605458">über Projekte jederzeit.</text>
@@ -404,8 +403,8 @@
 
   <!-- Step 1 -->
   <circle cx="32" cy="78" r="8.5" fill="#6E9480"/><text x="32" y="81.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">1</text>
-  <text x="46" y="82" font-size="9.5" fill="#352E32">Frage im Info-Archiv: verfügbare Fläche, Leitungen, Baumbestand, Bewohnerzahl</text>
-  <text x="1044" y="82" text-anchor="end" font-size="8.5" font-weight="500" fill="#6E9480">Info-Archiv</text>
+  <text x="46" y="82" font-size="9.5" fill="#352E32">Frage in der Wissensbasis: verfügbare Fläche, Leitungen, Baumbestand, Bewohnerzahl</text>
+  <text x="1044" y="82" text-anchor="end" font-size="8.5" font-weight="500" fill="#6E9480">Wissensbasis</text>
 
   <!-- Step 2 -->
   <circle cx="32" cy="98" r="8.5" fill="#7E98B8"/><text x="32" y="101.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">2</text>

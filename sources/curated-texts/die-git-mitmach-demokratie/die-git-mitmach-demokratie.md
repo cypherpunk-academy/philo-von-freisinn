@@ -1,12 +1,3 @@
----
-
-## title: Die Git-Mitmach-Demokratie
-author: Michael Schmidt
-date: 2026-12-07
-language: de
-status: Arbeitsstand
-series: "Band 3 — Die Architektur eines neuen Geisteslebens"
-
 # Die Git-Mitmach-Demokratie
 
 ## 1. Leben wir in einer demokratischen Gesellschaft?
@@ -141,7 +132,71 @@ Wenn die Abstimmung durchgeht, ist die Straße im nächsten Herbst fertig.
 
 ![Die Git-Mitmach-Demokratie — Übersicht](die-git-mitmach-demokratie.svg)
 
-## 5. Sieben Schritte zu einer neuen Demokratie
+## 5. Sieben Schritte zu einer lebendigen Demokratie
 
+### SCHRITT EINS: Der Kernel – Vorbereitung in einer Startregion
 
+- Auswahl einer Startregion (Stadt / Bundesland)
+- Analyse des vorhandenen Systems (Aufbau einer Wissensbasis, KI-Datenbank/RAG)
+  - Kononisierung: Welche Daten sind verlässlich.
+  - Wichtige Gesetze & Verordnungen zugänglich machen, Überblick schaffen, Schlagwortsystem, [...]
+  - Infrastruktur-Überblick, wichtige Produktionsmittel, wichtige vorhandene Datenbanken
+  - Budget & Haushaltsdaten: Alles öffentliche in der Wissensbasis sammeln und Überblick herstellen, vereinheitlichen
+  - Wichtige Umwelt- und Klimadaten
+  - Andere wichtige Daten
+- Aufbau der KI-Unterstützung: Plugins für KI-Chats
+  - für die Wissensbasis
+  - für Git-Projekte, -Projektgruppen
+  - für wichtige Aufgaben in der Startregion
+  - für Durchführung von Wahlen und Abstimmungen
+- Auswahl von Pilotprojekten (vorhandene und neue)
+  - Eines der Projekte ist dieses hier: der Kernel
+  - Projektbegleitung jedes einzelnen Projekts
+- Suche nach Pilotpolitikern
+- Kleine Wählergruppe
+- Ideen, Ziele, Träume formulieren
+- Abschluss: Aktive Projekte, Politiker, Macher und Wähler vorhanden.
 
+### SCHRITT ZWEI: Alphaphase – die ersten Macher und Politiker
+
+- Startschuss für die Alphaphase.
+- Einrichten eines Devlog / Projekt-Vlog
+- Ankunft von Machern, die rund um den Kernel eigene Projekte starten
+- Macher, die erste eigene politische Projekte starten (Eigeninitiative, ohne Begleitung)
+- Politiker, die sich auf erste Projekte festlegen (commiten)
+- Komplettierung und Stabilisierung des Kernel (Wissensbasis, KI-Zentrum, Plugins)
+- Veranstaltungen, Treffen, Gespräche
+- Erste Abstimmungen innerhalb der Projekte
+- Abschluss: Der Kernel hat alle Bereiche am Laufen
+
+### SCHRITT DREI: Betaphase – 
+
+- Startschuss für die Betaphase
+- Projektgruppen: Politiker beschreiben Bedarf, Macher fassen danach Projekte in Projektgruppen zusammen, Politiker wählen aus
+- Teilnahme an Regionalwahlen
+  - Reine Mitmach-Politiker
+  - Politiker von konventionellen Parteien, die sich auf Mitmach-Projekte festlegen
+- Abstimmungen innerhalb von Projektgruppen und Projekten
+- Abschluss: Die erste Wahl, wo Politiker mit Festlegung auf Projektgruppen gewählt wurden
+
+### SCHRITT VIER: Die erste Wahl mit Projekt-Portfolios
+
+- Begleitung der aktiven (gewählten) Projekte
+- Im Verlauf der Mitte: Starten eines neuen Durchlaufs durch die 7 Stufen (nächste Generation)
+
+Die Schritte vier bis sieben werden bewusst nicht im Detail beschrieben. Sie erscheinen im Verlauf bei den beteiligten Menschen.
+
+### SCHRITT FÜNF: 
+
+- Thema: inneres und äußeres Wachstum
+
+### SCHRITT SECHS: 
+
+- Thema: Reife und Schönheit
+
+### SCHRITT SIEBEN: 
+
+- Samen für den nächsten Schritt vier
+  - Generelle Reflexion, Nacherleben der Schritte eins bis sechs, Zu-Ende-Denken der offenen Fragen
+  - Extraktion des Wesentlichen
+  - Vermächtnis dieser Runde

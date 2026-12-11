@@ -2146,6 +2146,22 @@ def main(lang="de"):
             f'x="0" y="0" width="{A0_W:.2f}" height="{A0_H:.2f}" '
             f'preserveAspectRatio="none"/>')
 
+    # Sieben Texte um Titelzeilen mitziehen, bevor sie gezeichnet werden.
+    # Die Überschrift verschiebt heading_nudge_lh danach um denselben Schritt.
+    for yaml_id, cfg in FAN_GROUPS.items():
+        n = cfg.get("blocks_nudge_lh")
+        if not n:
+            continue
+        fh = next((h for h in fan_headings if h["id"] == yaml_id), None)
+        group = by_fan.get(yaml_id) or []
+        if fh is None or not group:
+            continue
+        dy = n * fh["font"] * 1.12
+        for p in group:
+            p["y"] += dy
+        print(f"  {yaml_id}: sieben Texte {abs(dy):.0f} nach "
+              f"{'unten' if dy > 0 else 'oben'} ({n:g} Titelzeilen)")
+
     # Fächer-Blöcke (ohne Karten-Rechteck; 7-Zeiler am Dreieck sind aus)
     for fi in fan_items:
         db = fi.get("draw_block", fi["block"])
@@ -2153,6 +2169,26 @@ def main(lang="de"):
             fi["x"], fi["y"], fi["w"], font_draw, lh_draw, db,
             title_body_gap=FAN_TITLE_BODY_GAP,
             keyword=db.get("keyword")))
+
+    # Nur die Feld-Überschrift, der Kurztext darunter bleibt.
+    for fh in fan_headings:
+        cfg = FAN_GROUPS.get(fh["id"], {})
+        n_lh = cfg.get("heading_nudge_lh", 0.0)
+        n_frac = cfg.get("heading_nudge_text_frac", 0.0)
+        if not n_lh and not n_frac:
+            continue
+        group = by_fan.get(fh["id"]) or []
+        if n_lh:
+            dy = n_lh * fh["font"] * 1.12
+            fh["y"] += dy
+            print(f"  {fh['id']}: Überschrift {abs(dy):.0f} nach "
+                  f"{'unten' if dy > 0 else 'oben'} ({n_lh:g} Titelzeilen)")
+        if n_frac and group:
+            dx = n_frac * group[0]["w"]
+            fh["x"] += dx
+            print(f"  {fh['id']}: Überschrift {abs(dx):.0f} nach "
+                  f"{'rechts' if dx > 0 else 'links'} "
+                  f"({n_frac:g} Textbreiten des Textes darunter)")
 
     for fh in fan_headings:
         out.append(draw_fan_heading(

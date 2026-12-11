@@ -5,8 +5,12 @@ HEADING_ALIGN = "right"
 
 FAN_GROUPS_OVERRIDES = {
     # Rechter Rand der gesetzten Fließtextzeile.
-    "dm-04k": {"heading_ink": True},
-    "dm-05k": {"heading_ink": True},
+    # „Die Politik führt Krieg für die Wirtschaft“: eine Titelzeile nach unten,
+    # zusammen mit den sieben Texten.
+    "dm-04k": {"heading_ink": True, "heading_nudge_lh": 1.0, "blocks_nudge_lh": 1.0},
+    # „Die Wirtschaft kauft die Politik“: eine Titelzeile nach unten,
+    # zusammen mit den sieben Texten.
+    "dm-05k": {"heading_ink": True, "heading_nudge_lh": 1.0, "blocks_nudge_lh": 1.0},
     # „Das Gesetz sichert den fairen Rahmen“: eine halbe Texthöhe mehr oberhalb.
     # Basis ist 1.5, plus 0.5. Rechter Rand am Fließtext.
     "dm-04g": {
@@ -15,27 +19,46 @@ FAN_GROUPS_OVERRIDES = {
         "y_nudge_last_blocks": 1.0,    # eine Texthöhe nach unten
         "x_nudge_last_frac": -0.2,     # 0,2 Textbreiten nach links
     },
-    # „Die Wirtschaft ermöglicht das Leben“: 0,7 Texthöhen nach oben
+    # „Die Wirtschaft ermöglicht das Leben“: 0,7 Texthöhen nach oben.
+    # Nur die Überschrift, zentriert über dem Textrahmen.
     "dm-06g": {
         "heading_ink": True,
+        "heading_align": "center",
         "y_nudge_last_blocks": -0.7,
     },
-    # „Das Geld kauft unser Denken“
-    "dm-06k": {"heading_align": "center"},
-    # „Die Wirtschaft trägt den Staat“, linker Rand des Kurztexts
-    "dm-05g": {"heading_align": "left"},
-    # zentriert
-    "dm-03k": {"heading_align": "center"},
-    "dm-02k": {"heading_align": "center"},
-    # „Der Staat bewahrt die Freiheit des Einzelnen“: eine, dann eine halbe Texthöhe nach oben
-    "dm-03g": {"y_nudge_last_blocks": -1.5},
-    # „Sachkenntnis prägt das Recht“: eine, eine halbe, dann noch eine Texthöhe nach oben
-    "dm-01g": {
+    # „Das Geld kauft unser Denken“: eine Titelzeile nach unten,
+    # zusammen mit den sieben Texten. Dazu Überschrift und Texte
+    # 20 % der Textbreite nach rechts und 1,5 Texthöhen nach oben.
+    "dm-06k": {
         "heading_align": "center",
+        "heading_nudge_lh": 1.0,
+        "blocks_nudge_lh": 1.0,
+        "x_nudge_last_frac": 0.2,
+        "y_nudge_last_blocks": -1.5,
+    },
+    # „Die Wirtschaft trägt den Staat“: Überschrift wieder linksbündig
+    # über dem Text, ohne seitlichen Versatz.
+    "dm-05g": {
+        "heading_align": "left",
+    },
+    # „Die Politik bestimmt, was wir wissen sollen“: zwei Titelzeilen nach unten,
+    # zusammen mit den sieben Texten.
+    "dm-03k": {"heading_align": "center", "heading_nudge_lh": 2.0, "blocks_nudge_lh": 2.0},
+    # „Der Geist erfindet Bedürfnisse“: zwei Titelzeilen nach unten,
+    # zusammen mit den sieben Texten.
+    "dm-02k": {"heading_align": "center", "heading_nudge_lh": 2.0, "blocks_nudge_lh": 2.0},
+    # „Der Staat bewahrt die Freiheit des Einzelnen“: eine, dann eine halbe Texthöhe nach oben.
+    # Überschrift linksbündig am Kurztext.
+    "dm-03g": {"heading_align": "left", "y_nudge_last_blocks": -1.5},
+    # „Sachkenntnis prägt das Recht“: eine, eine halbe, dann noch eine Texthöhe nach oben.
+    # Überschrift linksbündig am Kurztext.
+    "dm-01g": {
+        "heading_align": "left",
         "y_nudge_last_blocks": -2.5,
     },
-    # linksbündig am Kurztext
-    "dm-01k": {"heading_align": "left"},
+    # „Die Ideologie wird zum Gesetz“: zwei Titelzeilen nach unten,
+    # zusammen mit den sieben Texten. Linksbündig am Kurztext.
+    "dm-01k": {"heading_align": "left", "heading_nudge_lh": 2.0, "blocks_nudge_lh": 2.0},
     # „Fähigkeiten befruchten die Wirtschaft“: 1,2, dann eine halbe Texthöhe nach oben
     "dm-02g": {
         "heading_align": "left",
