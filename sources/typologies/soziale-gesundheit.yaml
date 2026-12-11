@@ -74,8 +74,8 @@ felder:
 
       Der Gegenpol ist „Die Ideologie wird zum Gesetz“: Dort liefert das Geistesleben die fertige Überzeugung, und das Recht beschließt nur noch, was die Lehre verlangt.
     aspekte:
-      - schlagwort: Entfaltung
-        schlagsatz: Jeder kann das werden, was in ihm steckt.
+      - schlagwort: Fähigkeiten statt Programm
+        schlagsatz: Das Geistesleben gibt dem Recht fähige Menschen, kein fertiges Programm.
         kurztext: >
           Das freie Geistesleben lässt jeden seine Fähigkeiten entfalten und macht zugleich sichtbar, welche Aufgaben die Gesellschaft braucht. Schulen unterrichten aus dem, was die Kinder mitbringen; Lehrer erneuern die Inhalte aus eigener Arbeit — kein Erlass legt fest, was jeder zu wissen hat. Das Geistesleben liefert dem Recht keine Weltanschauung und kein fertiges Programm, sondern Fähigkeiten und Einsicht. Der politische Bereich behält seine Aufgabe: zu bestimmen, was unter Gleichen gilt.
         text: >
@@ -117,10 +117,10 @@ felder:
             relevance: 0.72
             begruendung: Bestätigt, dass das freie Geistesleben mit Selbstverwaltung des Pädagogischen den Menschen zur Entfaltung bringt.
         chunk_id: be0be771-bab1-4a47-8911-ad0c236f93f2
-      - schlagwort: Erfahrung
-        schlagsatz: Die Sache baut die Regler, die Mündigen stellen sie ein.
+      - schlagwort: Gesetz mit Spielraum
+        schlagsatz: Fachleute zeigen die Wahlmöglichkeiten und ihre Folgen – die Bürger wählen.
         kurztext: >
-          Mehrheiten erzeugen keinen Sachverstand. Gesetze entwickeln Menschen, die selbst in der Sache stehen — wie ein Arzt, der Befund und Heilwege findet. Sie fassen das Gesetz mit Spielraum und zeigen, was jede Einstellung bewirkt: wie Lautstärke- und Bassregler an einer Musikanlage. Wo die Regler stehen, entscheiden die Mündigen aus ihrem Rechtsempfinden. Fehlt ein Regler oder ist der Spielraum zu eng, geht das Gesetz mit Einwand zurück. Der Politiker erfindet den Inhalt nicht.
+          Mehrheiten erzeugen keinen Sachverstand. Gesetze entwickeln Menschen, die selbst in der Sache stehen — wie ein Arzt, der Befund und Heilwege findet. Sie fassen das Gesetz mit Spielraum und zeigen, was jede Einstellung bewirkt: wie Lautstärke- und Bassregler an einer Musikanlage. Wo die Regler stehen, entscheiden die Mündigen aus ihrem Rechtsempfinden. Fehlt ein Regler oder ist der Spielraum zu eng, geht das Gesetz mit Einwand zurück. Der Politiker erfindet den Inhalt nicht. Beispiel Arbeitszeit: Die Fachleute zeigen, was 35 oder 40 Stunden für Versorgung und Preise bedeuten; die Mündigen wählen die Stunden.
         text: >
           Mehrheiten erzeugen keinen Sachverstand. Durch Auszählung und Machtwort entsteht kein sachkundiges Urteil darüber, was eine Regelung bewirkt. Gesetze und Verordnungen entwickeln Menschen, die aus eigener Arbeit im jeweiligen Feld urteilen — wie ein Arzt, der den Befund und die möglichen Heilwege findet. Was die in der Sache Tätigen selbst verwalten können, Schule, Forschung oder Heilkunst, bleibt im Geistesleben und wird gar nicht erst Gesetz. Ins Rechtsleben geht nur über, was alle gleich betrifft. Ein solches Gesetz fasst das Geistesleben mit Spielraum und zeigt jedem mündigen Bürger, was jede Einstellung bewirkt — wie Lautstärke- und Bassregler an einer Musikanlage. Ein Beispiel ist die Arbeitszeit: Kein Einzelner weiß, was jeder Produktionszweig braucht; die Fachleute zeigen, was 35 oder 40 Stunden für Versorgung und Preise bedeuten. Wo die Regler stehen, entscheiden die Mündigen gemeinsam, unmittelbar oder durch Vertretung, aus ihrem Rechtsempfinden — denn darüber, was unter Gleichen gelten soll, ist jeder urteilsfähig. Wie der Patient bringen sie ein, was kein Fachmann hat: welches Maß sie miteinander tragen wollen. Hier erschafft die Mehrheit etwas — nicht das Gerät, aber die Einstellung, die gilt. Die Wirtschaft richtet sich danach wie nach einer Naturgrundlage. Fehlt den Mündigen ein Regler oder ist der Spielraum zu eng, geben sie die Fassung mit diesem Einwand ins Geistesleben zurück; wer den Spielraum zu eng baut, entscheidet sonst heimlich vor. Wird ein Gesetz weiterentwickelt, dann wieder durch Menschen mit der nötigen Erfahrung, und wieder stellt das Rechtsleben ein. Der Politiker erfindet den Inhalt nicht; er schaut auf die Menschen, für die er spricht, und stellt die Regler so, wie es ihrem Rechtsempfinden entspricht.
         references:
@@ -188,12 +188,12 @@ felder:
             relevance: 0.85
             begruendung: "Freie Lehranstalten schöpfen den Inhalt der Jurisprudenz aus dem Geistesleben; der Staat wartet auf das, was ihm von dort überantwortet wird — bestätigt, dass die Rechtsideen aus dem Geistesleben kommen (das Gesetz selbst entsteht im Rechtsleben)."
         chunk_id: 04a07eaa-26f6-4f1d-9e83-6978efb115a0
-      - schlagwort: Miturteil
-        schlagsatz: Vier Augen sehen mehr, bevor es gilt.
+      - schlagwort: Zweiter Blick
+        schlagsatz: Bevor etwas gilt, prüft es ein Zweiter, den der Verfasser selbst wählt.
         kurztext: >
-          Wer das Gesetz, die Verordnung, das Vorhaben entwickelt, bezieht in seinem Tun alle ein, die er für wichtig hält. Aus diesem Tun wird der Pull Request — und der geht an einen. Review ist das Urteil eines Zweiten am konkreten Schritt, nicht die Sitzung eines Gremiums. Bis zur Einführung bleibt der Verfasser frei, wen er hinzuzieht; niemand weist ihm die Gutachter zu. Erst was so gesehen wurde, geht ins Rechtsleben, das über die Geltung entscheidet.
+          Wer das Gesetz, die Verordnung, das Vorhaben entwickelt, bezieht in seinem Tun alle ein, die er für wichtig hält. Aus diesem Tun wird ein fertiger Änderungsvorschlag, und den prüft ein Zweiter, den der Verfasser selbst wählt (in der Softwarewelt: Pull Request und Review). Geprüft wird der konkrete Schritt, nicht in einer Gremiensitzung. Bis zur Einführung bleibt der Verfasser frei, wen er hinzuzieht; niemand weist ihm die Gutachter zu. Nur etwas, was in jedem Schritt so gesehen wurde, kann ins Rechtsleben, das über die Geltung entscheidet.
         text: >
-          Miturteil ist das Paar Pull Request und Review. Wer das Gesetz, die Verordnung, das Vorhaben entwickelt, bezieht in seinem Tun alle ein, die er für wichtig hält: den, der die benachbarte Stelle kennt, den, den die Änderung trifft, den, der die Historie trägt, den, dessen Urteil er traut. Aus diesem Tun wird der Pull Request — und der geht an einen. Review ist das Urteil eines Zweiten am konkreten Unterschied zum geltenden Stand, auf Augenhöhe, aus der Sache: zustimmen, ändern, nachfragen. Im Geistesleben spricht der Einzelne; darum urteilt hier ein Zweiter und kein Gremium. Der Verfasser nimmt auf, lässt begründet stehen, zieht in der Arbeit weitere hinzu. Bis zur Einführung bleibt er frei, wen er hinzuzieht und wann der Schritt reif ist — keine Pflichtstation, kein Ausschuss, keine Gegenzeichnung von Referat zu Abteilung. Das verhindert, dass ein Einzelner aus Blindheit oder Eigennutz entscheidet, ohne dass eine Hierarchie ihm vorschreibt, wer mitschaut. Das Geistesleben stellt die Menschen bereit, die so urteilen können; ob einer es kann, zeigt sich an der Sache, nicht an Zeugnissen oder Titeln. Erst was so Schritt für Schritt gesehen wurde, liegt den Beteiligten als Ergebnis vor; ob es gilt und wie die Regler im Spielraum stehen, entscheidet danach das Rechtsleben. In der Fachfrage ändert es nichts; fehlt ihm ein Regler oder ist der Spielraum zu eng, gibt es die Fassung an die zurück, die sie bisher bearbeitet haben.
+          Miturteil ist der fertige Änderungsvorschlag und die Prüfung durch einen Zweiten (in der Softwarewelt: Pull Request und Review). Wer das Gesetz, die Verordnung, das Vorhaben entwickelt, bezieht in seinem Tun alle ein, die er für wichtig hält: den, der die benachbarte Stelle kennt, den, den die Änderung trifft, den, der die Historie trägt, den, dessen Urteil er traut. Aus diesem Tun wird ein fertiger Änderungsvorschlag, und den prüft ein Zweiter, den der Verfasser selbst wählt. Geprüft wird der konkrete Schritt — der Unterschied zum geltenden Stand —, auf Augenhöhe, aus der Sache: zustimmen, ändern, nachfragen, nicht in einer Gremiensitzung. Im Geistesleben spricht der Einzelne; darum urteilt hier ein Zweiter und kein Gremium. Der Verfasser nimmt auf, lässt begründet stehen, zieht in der Arbeit weitere hinzu. Bis zur Einführung bleibt er frei, wen er hinzuzieht und wann der Schritt reif ist — keine Pflichtstation, kein Ausschuss, keine Gegenzeichnung von Referat zu Abteilung. Das verhindert, dass ein Einzelner aus Blindheit oder Eigennutz entscheidet, ohne dass eine Hierarchie ihm vorschreibt, wer mitschaut. Das Geistesleben stellt die Menschen bereit, die so urteilen können; ob einer es kann, zeigt sich an der Sache, nicht an Zeugnissen oder Titeln. Nur etwas, was in jedem Schritt so gesehen wurde, kann ins Rechtsleben, das über die Geltung entscheidet und darüber, wie die Regler im Spielraum stehen. In der Fachfrage ändert es nichts; fehlt ihm ein Regler oder ist der Spielraum zu eng, gibt es die Fassung an die zurück, die sie bisher bearbeitet haben.
         references:
           - id: edec5ab3-acdd-4cf0-bdcb-aa321b62337e
             chunk_id: 77c1de24-3032-53bc-9eb0-5b93caabe204
@@ -224,8 +224,8 @@ felder:
             relevance: 0.7
             begruendung: "Das Geistesleben kann unter keiner Oberaufsicht stehen, sondern entsteht in freier Selbstverwaltung der Individualitäten — veranschaulicht die freie Wahl der Mitprüfenden ohne Pflichtstation."
         chunk_id: bda9e924-bc02-4262-a410-7bf4b8bde76a
-      - schlagwort: Verständlichkeit
-        schlagsatz: Gesetze muss jeder mündige Bürger verstehen können.
+      - schlagwort: Verständliche Gesetze
+        schlagsatz: Ein Gesetz gilt erst, wenn jeder mündige Bürger es verstehen kann.
         kurztext: >
           Ein Gesetz, das nur Fachleute durchschauen, schließt die meisten von der Mitbestimmung aus. Das freie Geistesleben formuliert klar und allgemeinverständlich — und stellt die Unterstützung bereit, die Texte zu verstehen: im Zusammenhang, in der Vertiefung, in der Historie. Erst wenn jeder mündige Bürger versteht, was gilt, geht es ins Rechtsleben über. Nur so ist Demokratie mehr als eine Illusion.
         text: >
@@ -281,8 +281,8 @@ felder:
             relevance: 0.75
             begruendung: "Das Wahlrecht stand nur in der Verfassung und lebte nicht in den Seelen der Menschen — veranschaulicht ein Recht, das nur auf dem Papier steht."
         chunk_id: 181f57f5-2bc5-414f-9e1a-3a80ee6bf638
-      - schlagwort: Mitwirken
-        schlagsatz: Einsprechen, nachdem es gilt.
+      - schlagwort: Einwand mit Verbesserung
+        schlagsatz: Auch was schon gilt, kann jeder öffentlich verbessern – mit eigenem Vorschlag.
         kurztext: >
           Was gilt, bleibt korrigierbar. Wer erkennt, dass ein Gesetz nicht aus der Sache kommt oder nicht für alle gleich gilt, bringt den Einwand dort öffentlich vor, wo das Gesetz steht. Er ist ein Vorschlag: Er benennt den Fehler und die bessere Fassung. Wer die Fassung pflegt, entscheidet im Offenen; gültig wird sie erst durch das Rechtsleben. Das Geistesleben pflegt die Urteilskraft und eine Kultur, in der ein Einwand nichts kostet. So erstarrt das Recht nicht.
         text: >
@@ -317,8 +317,8 @@ felder:
             relevance: 0.75
             begruendung: "Recht wird aus der lebendigen Empfindung von Mensch zu Mensch geboren, nicht aus Konvention — zeigt, warum das Recht durch Mitwirken lebendig bleibt und nicht zum Buchstaben erstarrt."
         chunk_id: 24d80fb3-93d3-4fe3-a9ff-2fdfaacb7a32
-      - schlagwort: Geraderichten
-        schlagsatz: Den Richter wählen, dem man vertraut.
+      - schlagwort: Selbstgewählter Richter
+        schlagsatz: Jeder wählt sich auf Zeit einen Richter, dem er vertraut.
         kurztext: >
           Im Geistesleben stellen sich Menschen aus den verschiedensten Tätigkeiten als Richter zur Verfügung. Die Verwaltung des Geisteslebens stellt sie auf; nach einer Zeit kehren sie in ihre eigene Arbeit zurück. In gewissen Grenzen wählt jeder aus dieser Gruppe auf Zeit seinen Richter; ein Kläger wendet sich an den Richter, den der Beklagte gewählt hat. Das Urteil kommt aus Lebensnähe und persönlichem Vertrauen, nicht aus Ernennung; vollstreckt wird es vom Rechtsstaat.
         text: >
@@ -368,11 +368,11 @@ felder:
             begruendung: "Sobald der Einzelne zivil- oder strafrechtlich sein Recht sucht, geht das Recht vom Rechtsboden auf den Boden des Geisteslebens über — erläutert, warum die Urteilsfindung beim Geistesleben liegt."
         chunk_id: 1e668299-3c83-47f4-94d2-29f5863e5d4a
       - schlagwort: Rechtssinn
-        schlagsatz: Wer einsieht, braucht keinen Zwang.
+        schlagsatz: Wer den Grund eines Gesetzes selbst sieht, braucht keinen Zwang.
         kurztext: >
           Das Geistesleben bildet nicht nur Fähigkeiten aus, sondern den Sinn für das, was allgemein gilt. Er ist nicht angeboren; er wächst in der Kindheit aus Vertrauen und wird zur eigenen Urteilskraft. Wer so urteilen gelernt hat, erkennt im Einzelfall, was der Sache entspricht — nicht was ihm nützt. Er folgt dem Gesetz, weil er den Grund selbst sieht, nicht weil es befohlen ist. Ohne diesen Sinn bleiben die anderen Aspekte Mechanismen ohne Fundament.
         text: >
-          Das Geistesleben bildet nicht nur die Fähigkeiten des Einzelnen aus, sondern pflegt auch den Sinn für das, was allgemein gilt. Dieser Sinn ist nicht angeboren: Er wächst in der Kindheit aus dem Vertrauen zu Menschen, die man als Autorität erlebt, und wird beim Erwachsenen zur eigenen Urteilskraft. Wer aus eigener Anschauung urteilen gelernt hat, erkennt im Einzelfall, was über ihn hinausweist: nicht was ihm nützt, sondern was der Sache entspricht. Wer aus Einsicht handelt, folgt dem Gesetz nicht, weil es befohlen ist, sondern weil er den Grund selbst sieht. Weder ein äußeres Gebot noch die innere Stimme ersetzt den Grund, den man selbst gesehen hat. Die Prüfung, die diesen Sinn trägt, hat kein bestelltes Ergebnis. Was einer gesehen hat, kann ein anderer an derselben Sache wieder sehen; Widerspruch hält sie lebendig. Die Politik entscheidet dann auf einer Grundlage, die sie durchschauen kann — und die Bürger ebenso. Nur wo jeder mündige Mensch urteilsfähig ist, gehört die Sache ins Recht. Mit diesem Sinn trägt jeder Aspekt: Die Entfaltung braucht keine Lehre als Gesetz; die Erfahrung bringt Gesetze aus der Sache; das Miturteil weiß, wen die Sache braucht; die Verständlichkeit macht gültig, was jeder durchschaut; das Mitwirken stellt den Einwand ans Gesetz; das Geraderichten macht das Urteil nachvollziehbar statt ernannt. Ohne ihn bleiben sie Mechanismen ohne Fundament. Eine Politik auf dieser Grundlage kann überzeugen. Das Vertrauen, das Prüfung stiften soll, erneuert sich, sooft jemand die Sache selbst sieht.
+          Das Geistesleben bildet nicht nur die Fähigkeiten des Einzelnen aus, sondern pflegt auch den Sinn für das, was allgemein gilt. Dieser Sinn ist nicht angeboren: Er wächst in der Kindheit aus dem Vertrauen zu Menschen, die man als Autorität erlebt, und wird beim Erwachsenen zur eigenen Urteilskraft. Wer aus eigener Anschauung urteilen gelernt hat, erkennt im Einzelfall, was über ihn hinausweist: nicht was ihm nützt, sondern was der Sache entspricht. Wer aus Einsicht handelt, folgt dem Gesetz nicht, weil es befohlen ist, sondern weil er den Grund selbst sieht. Weder ein äußeres Gebot noch die innere Stimme ersetzt den Grund, den man selbst gesehen hat. Die Prüfung, die diesen Sinn trägt, hat kein bestelltes Ergebnis. Was einer gesehen hat, kann ein anderer an derselben Sache wieder sehen; Widerspruch hält sie lebendig. Die Politik entscheidet dann auf einer Grundlage, die sie durchschauen kann — und die Bürger ebenso. Nur wo jeder mündige Mensch urteilsfähig ist, gehört die Sache ins Recht. Mit diesem Sinn trägt jeder Aspekt: „Fähigkeiten statt Programm“ brauchen keine Lehre als Gesetz; „Gesetz mit Spielraum“ zeigt die Folgen und lässt die Mündigen wählen; „Zweiter Blick“ weiß, wen die Sache braucht; „Verständliche Gesetze“ gelten erst, wenn jeder sie durchschaut; „Einwand mit Verbesserung“ stellt den Vorschlag ans Gesetz; „Selbstgewählter Richter“ macht das Urteil nachvollziehbar statt ernannt. Ohne ihn bleiben sie Mechanismen ohne Fundament. Eine Politik auf dieser Grundlage kann überzeugen. Das Vertrauen, das Prüfung stiften soll, erneuert sich, sooft jemand die Sache selbst sieht.
         references:
           - id: 842ad230-ff87-4546-b49e-fafc644e3921
             chunk_id: 85cba29d-7761-5c34-b327-1efa42cc1cf2
@@ -439,12 +439,12 @@ felder:
 
       Der Gegenpol ist „Sachkenntnis prägt das Recht“: Dort gibt das Geistesleben Fähigkeiten und Einsicht, und das Recht bestimmt selbst, was unter Gleichen gilt.
     aspekte:
-      - schlagwort: Vorschrift
-        schlagsatz: Die Überzeugung Einzelner wird zum Gesetz.
+      - schlagwort: Weltanschauung als Gesetz
+        schlagsatz: Eine Lehre wird Gesetz und gilt auch für die, die sie nie geteilt haben.
         kurztext: >
-          Das kranke Geistesleben liefert dem Recht keine Fähigkeiten, sondern eine fertige Weltsicht: Gottesgesetz, Rassenlehre, das Dogma vom grenzenlosen Wachstum. Was zuerst Lehre war, soll für alle gelten; der Lehrplan sorgt dafür, dass schon die Kinder es lernen. Der christliche Zionismus macht aus einer Endzeitlehre Staatsräson. Eine Geldtheorie aus Thinktanks und Lehrstühlen wird Gesetz: Fiat-Geld gilt, weil das Gesetz es sagt, und duldet keine Alternative neben sich. Krank ist der Zwang, nicht die Lehre.
+          Das kranke Geistesleben liefert dem Recht keine Fähigkeiten, sondern eine fertige Weltsicht. Was zuerst Lehre war, soll für alle gelten; der Lehrplan sorgt dafür, dass schon die Kinder es lernen. Aus einer Endzeitlehre wird Staatsräson. Ungedecktes Staatsgeld (Fiat-Geld) gilt, weil das Gesetz es sagt, und duldet keine Alternative neben sich. Krank ist der Zwang, nicht die Lehre.
         text: >
-          Das kranke Geistesleben liefert dem Rechtsleben keine Fähigkeiten, sondern eine fertige Weltsicht: ein Gottesgesetz, eine Rassenlehre, das Dogma vom grenzenlosen Wachstum. Was zuerst Lehre war, soll für alle gelten; der Lehrplan lehrt es schon den Kindern, und so wird eine Überzeugung zum Paragraphen, auch für die, die sie nie geteilt haben. Der christliche Zionismus liest Gen 12,3 als Auftrag an die Völker: Wer Israel unterstützt, steht unter dem Segen, wer sich gegen Israel stellt, unter dem Fluch. Aus der Landzusage wird ein Rechtstitel, aus einer Endzeitlehre Außenpolitik und Staatsräson. Sie gilt für alle, auch für die Araber im Land, denen diese Lesart das Land abspricht. Ob eine Grenze verläuft, entscheidet dann die Auslegung. Ähnlich bei der Frage, wie in Umkleiden mit sichtbaren männlichen Geschlechtsteilen einer Frau umzugehen ist: Die eine Lehre sagt, die Geschlechtsteile bestimmen das Geschlecht; die andere sagt, jeder bestimmt sein Geschlecht selbst. Jede darf frei werben; krank wird es, wenn eine Seite ihre Lehre durch das Gesetz erzwingt. Gesund ist es, wenn die Mündigen als Gleiche wählen, welche Regelung gilt. Auch die Geldlehre entsteht im Geistesleben als eine Theorie unter mehreren: Geld als Geschöpf des Staates, gedeckt durch nichts als das Gesetz. Steiner zeigt die Einseitigkeit solcher Theorien: Je nach Lage der Wirtschaft ist Geld Ware oder bloßes Zeichen. Krank wird es, wenn eine davon absolut gesetzt wird: Fiat-Währungen wie Dollar und Euro gelten, weil das Gesetz es sagt, und dulden keine Alternative. Wer Geld anders denkt, steht außerhalb des Gesetzes, und niemand prüft die Theorie. Verbindlich wird eine Regelung erst, wenn die Betroffenen die Lehren verstanden haben und die Mündigen unter Gleichen wählen. Die Richtung hat sich umgekehrt. Der politische Bereich erhält fertige Inhalte, die er nur beschließt; Recht und Politik machen aus einer vorhandenen Lehre ein Gesetz, das niemand hinterfragen soll.
+          Das kranke Geistesleben liefert dem Rechtsleben keine Fähigkeiten, sondern eine fertige Weltsicht: ein Gottesgesetz, eine Rassenlehre, das Dogma vom grenzenlosen Wachstum. Was zuerst Lehre war, soll für alle gelten; der Lehrplan lehrt es schon den Kindern, und so wird eine Überzeugung zum Paragraphen, auch für die, die sie nie geteilt haben. Der christliche Zionismus liest Gen 12,3 als Auftrag an die Völker: Wer Israel unterstützt, steht unter dem Segen, wer sich gegen Israel stellt, unter dem Fluch. Aus der Landzusage wird ein Rechtstitel, aus einer Endzeitlehre Außenpolitik und Staatsräson. Sie gilt für alle, auch für die Araber im Land, denen diese Lesart das Land abspricht. Ob eine Grenze verläuft, entscheidet dann die Auslegung. Ähnlich bei der Frage, ob eine Person mit männlichen Geschlechtsteilen die Frauenumkleide benutzen darf: Die eine Lehre sagt, die Geschlechtsteile bestimmen das Geschlecht; die andere sagt, jeder bestimmt sein Geschlecht selbst. Jede darf frei werben; krank wird es, wenn eine Seite ihre Lehre durch das Gesetz erzwingt. Gesund ist es, wenn die Mündigen als Gleiche wählen, welche Regelung gilt. Auch die Geldlehre entsteht im Geistesleben als eine Theorie unter mehreren: Geld als Geschöpf des Staates, gedeckt durch nichts als das Gesetz. Steiner zeigt die Einseitigkeit solcher Theorien: Je nach Lage der Wirtschaft ist Geld Ware oder bloßes Zeichen. Krank wird es, wenn eine davon absolut gesetzt wird: Fiat-Währungen wie Dollar und Euro gelten, weil das Gesetz es sagt, und dulden keine Alternative. Wer Geld anders denkt, steht außerhalb des Gesetzes, und niemand prüft die Theorie. Verbindlich wird eine Regelung erst, wenn die Betroffenen die Lehren verstanden haben und die Mündigen unter Gleichen wählen. Die Richtung hat sich umgekehrt. Der politische Bereich erhält fertige Inhalte, die er nur beschließt; Recht und Politik machen aus einer vorhandenen Lehre ein Gesetz, das niemand hinterfragen soll.
         references:
           - id: f45edd14-1d7d-42e2-a292-72e598e923e0
             chunk_id: 96b22031-e293-5839-bc67-63af1201698c
@@ -496,8 +496,8 @@ felder:
             relevance: 0.6
             begruendung: "Im gesunden Organismus erkennt nicht mehr die Staatsverwaltung das Geld als gesetzliches Zahlungsmittel an; Geld ist Anweisung auf Waren — Gegenbild zum Fiat-Geld, das gilt, weil das Gesetz es sagt."
         chunk_id: 53b9c65a-7887-470e-8de3-cfc545625e95
-      - schlagwort: Verhaltensnorm
-        schlagsatz: Gesetze aus Gesinnung — je nach Mehrheit.
+      - schlagwort: Gesetz aus Gesinnung
+        schlagsatz: Die Mehrheit schreibt ihre Gesinnung ins Gesetz – bis die nächste alles umdreht.
         kurztext: >
           Wo das gesunde Geistesleben Erfahrung liefert, liefert das kranke Überzeugungen — und die brauchen eine Mehrheit, keine Bewährung. Die Mehrheit ändert dann den Inhalt selbst, nicht nur die ausgewiesenen Regler — aus Gesinnung statt aus Rechtsempfinden. Das Gesetz entsteht aus Kompromiss, Gefälligkeit und Lobby. Wechselt die Mehrheit, verbietet die nächste, was die vorige vorgeschrieben hat. Der Politiker bestellt beim Geistesleben, was er braucht, und würzt die Bestellung mit den Interessen seiner Geldgeber.
         text: >
@@ -540,11 +540,11 @@ felder:
             begruendung: Kritisiert ein Geistesleben, das zum Anhängsel von Staat/Wirtschaft wurde – stützt die These, dass Politik beim Geistesleben bestellt.
         chunk_id: d7c947cc-89ec-4b16-882a-2033591fdb20
       - schlagwort: Dienstweg
-        schlagsatz: Die Hierarchie bestimmt, wer prüft – und mitredet.
+        schlagsatz: Geprüft wird von dem, den der Rang zuweist – nicht von dem, der die Sache kennt.
         kurztext: >
           Üblich sind Aufträge, die die Hierarchie hinuntergehen, und Gremien, die sie hinauf absegnen: Referentenentwurf, Ressortabstimmung, geladene Sachverständige, Ausschuss nach Fraktionslinie, Gegenzeichnung von Referat zu Abteilung. Hier wählt nicht der Verfasser, wer prüft — die Hierarchie weist ihm den Prüfer zu. Geladen wird, wer ins Haus passt; gezeichnet wird, weil der Rang es verlangt. Der Verfasser darf nicht selbst wählen, wen die Sache braucht; er muss vorlegen, wem der Dienstweg das Vorlegen zuweist.
         text: >
-          Gesund bezieht, wer das Gesetz, das Urteil macht, das Vorhaben entwickelt, in seinem Tun alle ein, die er für wichtig hält. Der Pull Request geht an einen. Bis zur Einführung bleibt er frei, wen er hinzuzieht. Das ist heute nicht der Brauch. Üblich sind Aufträge, die die Hierarchie hinuntergehen, und Gremien, die sie hinauf absegnen: der Referentenentwurf aus dem Haus, die Ressortabstimmung, die Anhörung geladener Sachverständiger, die Ausschussberatung nach Fraktionslinie, die Gegenzeichnung von Referat zu Abteilung. Hier wählt nicht der Verfasser, wer prüft — die Hierarchie weist ihm den Prüfer zu. Geladen wird, wer ins Haus passt; abgestimmt wird nach Linie; gezeichnet wird, weil der Rang es verlangt. Gesetze, Urteile, Vorhaben durchlaufen diese Stationen. Der Verfasser darf nicht selbst wählen, wen die Sache braucht; er muss vorlegen, wem der Dienstweg das Vorlegen zuweist.
+          Gesund bezieht, wer das Gesetz, das Urteil macht, das Vorhaben entwickelt, in seinem Tun alle ein, die er für wichtig hält. Der fertige Vorschlag geht an den, der die geltende Fassung pflegt. Bis zur Einführung bleibt er frei, wen er hinzuzieht. Das ist heute nicht der Brauch. Üblich sind Aufträge, die die Hierarchie hinuntergehen, und Gremien, die sie hinauf absegnen: der Referentenentwurf aus dem Haus, die Ressortabstimmung, die Anhörung geladener Sachverständiger, die Ausschussberatung nach Fraktionslinie, die Gegenzeichnung von Referat zu Abteilung. Hier wählt nicht der Verfasser, wer prüft — die Hierarchie weist ihm den Prüfer zu. Geladen wird, wer ins Haus passt; abgestimmt wird nach Linie; gezeichnet wird, weil der Rang es verlangt. Gesetze, Urteile, Vorhaben durchlaufen diese Stationen. Der Verfasser darf nicht selbst wählen, wen die Sache braucht; er muss vorlegen, wem der Dienstweg das Vorlegen zuweist.
         references:
           - id: 236497f1-2caf-4fe7-8345-5673ebd9d78e
             chunk_id: 407f8dfc-5962-5da3-9565-99bf8c3c78bd
@@ -582,8 +582,8 @@ felder:
             relevance: 0.35
             begruendung: Problematisiert, dass Stellenbesetzung und Entscheidungen durch allgemeines Wahlrecht bzw. äußere Verfahren bestimmt werden statt durch sachliche Eignung – tangiert die hierarchische Zuweisung von Zuständigkeiten.
         chunk_id: 092c22cb-f090-49a2-8ade-e4edd51df385
-      - schlagwort: Wortverstrickung
-        schlagsatz: Gesetze, die absichtlich keiner versteht.
+      - schlagwort: Paragraphendschungel
+        schlagsatz: Gesetze, die nur noch Juristen und Lobbyisten verstehen.
         kurztext: >
           Gesetze werden so komplex formuliert, dass nur Juristen, Beamte und Lobbyisten sie auslegen können. Das wirkt als Machttechnik: Verstünde jeder die Texte, könnte jeder mitbestimmen. Formal darf jeder mitreden, faktisch redet nur mit, wer die Sprache der Paragraphen beherrscht. Die Auslegung wird zur eigentlichen Gesetzgebung. Das Recht kehrt seinen Adressaten den Rücken — geschrieben, um verwaltet, nicht um verstanden zu werden.
         text: >
@@ -626,7 +626,7 @@ felder:
             begruendung: Thematisiert die Kluft zwischen juristischer Fachsprache und allgemein Verständlichem ('hätte nicht ein Jurist geschrieben').
         chunk_id: 23126d18-1fdc-47e1-8f7d-0387844d3a1d
       - schlagwort: Vorverurteilung
-        schlagsatz: Das Urteil fällt ohne Verfahren.
+        schlagsatz: Bestraft wird, bevor jemand gehört wurde.
         kurztext: >
           Ein Missstand kommt offen auf den Tisch — das ist gesund. Die Krankheit beginnt einen Schritt nach der Offenlegung. Dann fällt man über den Menschen ein Urteil; daraus wird Strafe ohne Verfahren — Ausschluss, Entzug der Arbeit, Rufzerstörung. Es urteilt, wen niemand als Richter gewählt hat. Das rechtskräftige Urteil steht erst am Ende des Verfahrens; bis dahin keine Nachteile. Auch der Schuldige hat ein Verfahren verdient, sonst hat es niemand.
         text: >
@@ -661,8 +661,8 @@ felder:
             relevance: 0.7
             begruendung: "Sobald der Einzelne sein Recht sucht, geht das Recht vom Rechtsboden auf den Boden des Geisteslebens über — erläutert den Ort der Rechtsfindung, den die Vorverurteilung ohne Verfahren besetzt."
         chunk_id: 89479a03-e402-40ab-b287-ee1a756ed7f2
-      - schlagwort: Expertokratie
-        schlagsatz: Experten entscheiden, was die Politiker wollen — Bürger schauen zu.
+      - schlagwort: Herrschaft der Experten
+        schlagsatz: Bestellte Experten erklären eine Entscheidung für alternativlos.
         kurztext: >
           Sachverstand wird zum Vorwand, demokratische Entscheidungen zu umgehen — Alternativlosigkeit ist das Lieblingswort. Der Experte baut ein Gerät mit nur einer Stellung: Der Spielraum ist so eng, dass die Mündigen nichts mehr einzustellen haben, und was die Regler bewirken, bleibt im Gutachten verschlossen. Ernannt hat ihn, wessen Entscheidung er absichern soll. Gesund zeigen Fachkundige offen und Schritt für Schritt, was jede Einstellung bewirkt — die Stellung wählen die Mündigen.
         text: >
@@ -719,11 +719,11 @@ felder:
             begruendung: "Die Grenzen der Demokratie: Beschlüsse nur über das, worin jeder Mensch dem anderen gleich ist — zeigt, was den Mündigen als ihre Entscheidung bleibt und was der Expertokrat ihnen nimmt."
         chunk_id: 92e9374a-c688-4386-b883-e0f47d1b0292
       - schlagwort: Desinformation
-        schlagsatz: Macht verkleidet die Lüge als Wahrheit.
+        schlagsatz: Scheingutachten und Geheimberichte ersetzen die Prüfung.
         kurztext: >
           Das kranke Geistesleben liefert der Politik kontrollierte Information: Geheimdienstberichte, die niemand prüfen darf, Gefälligkeitsgutachten, deren Auftraggeber das Ergebnis bezahlt, Scheinprüfungen, die zum gewünschten Resultat führen oder nie stattfinden. Die Politik entscheidet auf einer Grundlage, die sie nicht durchschauen kann. Wer später echte Prüfung fordert, wird auf die erledigte verwiesen. Wo die Informationsgrundlage vergiftet ist, kann sich kein Rechtssinn bilden. Überzeugen kann eine solche Politik nicht mehr — nur noch gehorchen lassen.
         text: >
-          Das kranke Geistesleben liefert der Politik nicht Wahrheit, sondern kontrollierte Information: Geheimdienstberichte, die niemand prüfen darf, Deutungen als Tatsachen, Gefälligkeitsgutachten, deren Auftraggeber das Ergebnis bezahlt. Scheinprüfung: angekündigt und nie durchgeführt — oder durchgeführt mit Ergebnis von vornherein klar. Gutachter ausgewählt, Kommission besetzt. Nach außen Kontrolle, in Wahrheit verbraucht die Scheinprüfung den Ruf echter Prüfung. Wer später wissende Augen fordert, wird auf die absolvierte verwiesen. Die Entscheidung immunisiert sich doppelt: gefällt und „geprüft“. Politik und Bürger entscheiden auf Grundlage, die sie nicht durchschauen können. Wer die Regler falsch beschriftet, lässt die Mündigen einstellen, was sie nie wollten. Wo die Informationsgrundlage vergiftet ist, bildet sich kein Rechtssinn. Wer aus Einsicht handeln wollte, findet nichts dafür; ihm bleiben Glauben oder Gehorsam. Wie Rechtssinn auf der gesunden Seite das Fundament ist, ist Desinformation das Fundament der anderen Pathologien — Vorschrift, Verhaltensnorm, Dienstweg, Wortverstrickung, Vorverurteilung, Expertokratie. Überzeugen kann eine solche Politik nicht mehr, nur gehorchen lassen. Das Vertrauen, das Prüfung stiften soll, wird planmäßig aufgezehrt, bis niemand mehr einer Untersuchung glaubt — auch keiner ehrlichen. Wahrheitsfindung stirbt nicht am Widerspruch, sondern an ihrer Inszenierung.
+          Das kranke Geistesleben liefert der Politik nicht Wahrheit, sondern kontrollierte Information: Geheimdienstberichte, die niemand prüfen darf, Deutungen als Tatsachen, Gefälligkeitsgutachten, deren Auftraggeber das Ergebnis bezahlt. Scheinprüfung: angekündigt und nie durchgeführt — oder durchgeführt mit Ergebnis von vornherein klar. Gutachter ausgewählt, Kommission besetzt. Nach außen Kontrolle, in Wahrheit verbraucht die Scheinprüfung den Ruf echter Prüfung. Wer später wissende Augen fordert, wird auf die absolvierte verwiesen. Die Entscheidung immunisiert sich doppelt: gefällt und „geprüft“. Politik und Bürger entscheiden auf Grundlage, die sie nicht durchschauen können. Wer die Regler falsch beschriftet, lässt die Mündigen einstellen, was sie nie wollten. Wo die Informationsgrundlage vergiftet ist, bildet sich kein Rechtssinn. Wer aus Einsicht handeln wollte, findet nichts dafür; ihm bleiben Glauben oder Gehorsam. Wie Rechtssinn auf der gesunden Seite das Fundament ist, ist Desinformation das Fundament der anderen Pathologien — „Weltanschauung als Gesetz“, „Gesetz aus Gesinnung“, „Dienstweg“, „Paragraphendschungel“, „Vorverurteilung“, „Herrschaft der Experten“. Überzeugen kann eine solche Politik nicht mehr, nur gehorchen lassen. Das Vertrauen, das Prüfung stiften soll, wird planmäßig aufgezehrt, bis niemand mehr einer Untersuchung glaubt — auch keiner ehrlichen. Wahrheitsfindung stirbt nicht am Widerspruch, sondern an ihrer Inszenierung.
         references:
           - id: ae9cf4a5-7387-4cfb-85bc-efb820b9c79a
             chunk_id: 34fc6c82-bf79-5214-b4e4-5c0213e8fefa
@@ -790,8 +790,8 @@ felder:
 
       Der Gegenpol ist „Der Geist erfindet Bedürfnisse“: Dort denkt der Anbieter vom Angebot aus und erfindet die Bedürfnisse, die er bedienen will.
     aspekte:
-      - schlagwort: Bedürfnisse
-        schlagsatz: Das Bedürfnis ist der Anfang — es zu erkennen, lehrt das Geistesleben.
+      - schlagwort: Echter Bedarf
+        schlagsatz: Die Wirtschaft beginnt bei dem, was Menschen wirklich brauchen.
         kurztext: >
           Bedürfnisse haben eine dreifache Wurzel: von der Natur gegeben, erworben, geistig. Das Tier hat dafür den Instinkt, der Mensch muss ihn durch Denken ersetzen. Ein gesundes Geistesleben befähigt Menschen, ihre wirklichen Bedürfnisse zu erkennen; Urteilskraft ist auch Konsumreife. In der Assoziation sitzen Verwender und Erzeuger von Anfang an an einem Tisch; die Verwender sprechen aus, was sie brauchen — damit beginnt der Wirtschaftsprozess. Haben die Verwender keine Bedürfnisse, gibt es keinen Grund, etwas zu tun.
         text: >
@@ -840,8 +840,8 @@ felder:
             relevance: 0.85
             begruendung: "Man kann nicht mit den Produzenten unter sich anfangen, da entstehen nur Trusts und Kartelle; die Konsumenten gehören von Anfang an in die Assoziation — begründet, dass Verwender und Erzeuger an einem Tisch sitzen und die Verwender ihr Bedürfnis aussprechen."
         chunk_id: 3de40161-315a-40cb-b63a-8ee779fc2ff2
-      - schlagwort: Ideen
-        schlagsatz: Die Idee befeuert die Produktion — nicht Gewinn, nicht Zwang.
+      - schlagwort: Tragende Idee
+        schlagsatz: Eine gute Idee setzt sich durch, weil sie überzeugt – und jeder darf sie übernehmen.
         kurztext: >
           Der schöpferische Einfall gibt der Arbeit Inhalt und Ziel. Der Geist bietet an — Einsicht, Erfindung, Sachkenntnis — und die Wirtschaft nimmt an, weil die Idee trägt, nicht weil jemand sie verordnet. Unter Ideen ist Wettstreit fruchtbar: Das Bessere wird nicht geschlagen, sondern übernommen — Open Source lebt davon. Unter Erzeugern wird daraus der Kampf gegen den anderen. Darum tritt nur das frei Gereifte in die Produktion ein.
         text: >
@@ -897,7 +897,7 @@ felder:
             relevance: 0.75
             begruendung: "Was der Geist an der Arbeit organisiert, emanzipiert sich vollständig von der Natur, bis zum Kapitalisten, dem die Arbeit gleichgültig ist — warnt, dass das gelöste Kapital an Fähigkeit gebunden bleiben muss."
         chunk_id: 6059635f-d42e-47d5-99b7-0f2a02120300
-      - schlagwort: Materialisierung
+      - schlagwort: Teilen und Verteilen
         schlagsatz: Der Gedanke vermehrt sich beim Teilen — das Brot nicht.
         kurztext: >
           Wer einen Gedanken weitergibt, hat ihn immer noch — darum steht er außerhalb der Wirtschaft. Er tritt in sie ein, sobald er Stoff, Arbeitszeit und Werkzeuge bindet, die es nur einmal gibt. Was endlich ist, muss verteilt werden: Darum ist Brüderlichkeit die Bedingung der Wirtschaft, keine moralische Zugabe. Was materialisiert ist, dient dem Bedarf; der Urheber verwaltet es, solange er es am besten kann. Unterricht, Forschung und Rat werden nie Ware.
@@ -961,12 +961,12 @@ felder:
             relevance: 0.8
             begruendung: "Das geistige Gut ist an die Begabung des Einzelnen gebunden und zugleich Ergebnis des sozialen Zusammenlebens, in das es im rechten Augenblick übergeleitet werden muss — bestätigt, dass der Urheber verwaltet, aber nicht besitzt."
         chunk_id: bf4de293-064e-4434-b1f2-0d4c228cd183
-      - schlagwort: Übergabe
-        schlagsatz: Was brachliegt, wird sichtbar — und geht an den, der es nutzen kann.
+      - schlagwort: Weitergabe nach Fähigkeit
+        schlagsatz: Der Betrieb geht an den Fähigsten, nicht an Erben oder Meistbietende.
         kurztext: >
           Wer einen Betrieb nicht mehr führt, übergibt ihn an den Fähigsten — nicht verkauft, nicht vererbt. Ebenso geht, was brachliegt, dorthin, wo es gebraucht wird. Das Geistesleben macht sichtbar, wo etwas ungenutzt steht und wo es fehlt; es urteilt, setzt aber nicht durch. Bezahlt wird nur die Herstellung, die fertige Maschine ist keine Ware mehr. Das Recht sorgt dafür, dass übergeben wird.
         text: >
-          Produktionsmittel sind geronnene Fähigkeit: In der Maschine steckt Können, das anderen zur Verfügung steht, solange jemand sie für Bedarf von andern einsetzt. Ein Betrieb bleibt nur so lange an einen Menschen gebunden, wie dessen Fähigkeiten das tragen. Zwei Fälle: Hört der Leiter auf — aus Alter, Krankheit, neuer Aufgabe —, geht der Betrieb nicht an Meistbietenden oder Erben, sondern an den Besten; zuerst schlägt vor, wer die Sache getragen hat. Steht ein Produktionsmittel brach, während es anderswo fehlt, ist das Verlust an Fähigkeit, nicht Effizienzrechnung. Die gesunde Seite vermeidet das oft: Assoziationen kennen den Bedarf, niemand baut fünf Hallen für dasselbe. Was dennoch brachliegt, wird sichtbar und geht weiter. Das Geistesleben macht einsehbar, wo etwas ungenutzt steht, wo es fehlt und wer es am besten führt — über Maschine und Mensch ohne Unterschied. Es urteilt, es setzt nicht durch; Einsicht, nicht Anweisung. Assoziationen konkurrieren nicht ums Produktionsmittel, sie melden Bedarf. Bezahlt wird nur die Herstellung: der Bauende erhält seinen Anteil, der Betrieb tilgt Leihgeld und Pflege über die Preise. Fertig ist die Maschine keine Ware — und wird übertragen, nicht gekauft; der Übernehmer trägt Rückzahlung und Pflege, keinen Kaufpreis. Das Recht sorgt, dass übergeben und nicht verkauft oder vererbt wird; es verfügt selbst nie. So wandern die Mittel zu denen, die sie der Gemeinschaft am besten nutzen — nicht über Preis, sondern über Urteil derer, die die Sache kennen.
+          Produktionsmittel sind geronnene Fähigkeit: In der Maschine steckt Können, das anderen zur Verfügung steht, solange jemand sie für Bedarf von andern einsetzt. Ein Betrieb bleibt nur so lange an einen Menschen gebunden, wie dessen Fähigkeiten das tragen. Zwei Fälle: Hört der Leiter auf — aus Alter, Krankheit, neuer Aufgabe —, geht der Betrieb nicht an Meistbietenden oder Erben, sondern an den Besten; zuerst schlägt vor, wer die Sache getragen hat. Steht ein Produktionsmittel brach, während es anderswo fehlt, ist das Verlust an Fähigkeit, nicht Effizienzrechnung. Die gesunde Seite vermeidet das oft: Assoziationen kennen den Bedarf, niemand baut fünf Hallen für dasselbe. Was dennoch brachliegt, wird sichtbar und geht weiter. Das Geistesleben macht einsehbar, wo etwas ungenutzt steht, wo es fehlt und wer es am besten führt — über Maschine und Mensch ohne Unterschied. Es urteilt, es setzt nicht durch; Einsicht, nicht Anweisung. Assoziationen konkurrieren nicht ums Produktionsmittel, sie melden Bedarf. Das Recht sorgt, dass übergeben und nicht verkauft oder vererbt wird; es verfügt selbst nie. So wandern die Mittel zu denen, die sie der Gemeinschaft am besten nutzen — nicht über Preis, sondern über Urteil derer, die die Sache kennen.
         references:
           - id: 4f1082ea-0557-4184-b5cb-2871009b6e28
             chunk_id: bd83ceb2-49f1-5f50-8d29-9222b74a029b
@@ -1005,7 +1005,7 @@ felder:
             begruendung: Verbindet freie Pflege individueller Fähigkeiten im Geistesleben mit dem Kapitalkreislauf, was den Übergabe-Mechanismus erläutert.
         chunk_id: 50ee8f94-a26f-400a-ad33-f5e6e3e88bb1
       - schlagwort: Überblick
-        schlagsatz: Wer das Ganze übersieht, arbeitet für andere.
+        schlagsatz: Wer weiß, für wen er arbeitet, arbeitet für ihn.
         kurztext: >
           Brüderlichkeit lässt sich nicht verordnen. Wer nicht weiß, woher kommt, was er bearbeitet, und wohin es geht, arbeitet nach Anweisung und wartet auf den Feierabend. Wer den Zusammenhang kennt und sieht, wessen Bedarf am Ende steht, arbeitet für diesen Bedarf — weil es sachlich richtig ist. Diesen Überblick schafft das Geistesleben: durch Bildung und dadurch, dass es offenlegt, was in der Assoziation besprochen wird.
         text: >
@@ -1054,12 +1054,12 @@ felder:
             relevance: 0.66
             begruendung: Zeigt, wie Assoziationen als lebendiger Zusammenhang den Bedarf erkennen statt nur Marktmechanismen zu folgen – veranschaulicht das Arbeiten für den erkannten Bedarf anderer.
         chunk_id: 6b5ec43c-eead-4edb-afc7-6877261a8e47
-      - schlagwort: Aufgaben
-        schlagsatz: Es gibt keine Stellen, nur Aufgaben — ob ich mitarbeite, entscheide ich selbst.
+      - schlagwort: Offene Aufgaben
+        schlagsatz: Offene Aufgaben statt Stellen – jeder wählt selbst, woran er mitarbeitet.
         kurztext: >
-          Ein freies Geistesleben entdeckt die Fähigkeiten jedes Einzelnen. Die Assoziationen führen ihre Projekte öffentlich durch; welche Aufgaben offen sind, ergibt sich aus dem erkannten Bedarf — ein Buffet, keine Stelle. Wer welche Aufgabe nimmt, entscheidet jeder selbst; Maß und Zeit der Arbeit setzt das Recht. Die Mitarbeit beginnt mit dem ersten Pull Request. Die Wahl ist frei, die Bindung nicht. Menschen leisten ihre beste Arbeit, wenn sie selbst bestimmen, woran sie arbeiten.
+          Ein freies Geistesleben entdeckt die Fähigkeiten jedes Einzelnen. Die Assoziation findet sich, bevor die Arbeit beginnt: Wer sie trägt, bespricht zuerst, wie die Erlöse verteilt werden. Danach stehen die Aufgaben für alle offen — eine offene Aufgabenliste, keine Stelle. Wer später eine Aufgabe nimmt, entscheidet das selbst und tritt in diese Verteilung ein; er verhandelt sie nicht neu. Maß und Zeit der Arbeit setzt das Recht. Die Wahl ist frei, die Bindung nicht. Menschen leisten ihre beste Arbeit, wenn sie selbst bestimmen, woran sie arbeiten.
         text: >
-          Ein freies Geistesleben entdeckt und pflegt die Fähigkeiten jedes Einzelnen. Welche Aufgaben es gibt, ergibt sich aus dem Bedarf, den die Assoziation erkennt. Wer welche Aufgabe übernimmt, entscheidet jeder aus seinen Fähigkeiten — das ist Geistesleben. Maß und Zeit der Arbeit setzt das Recht, gleich für alle. Niemand bestimmt, was der Einzelne tut. Im Wirtschaftsgebiet führen die Assoziationen ihre Projekte in der Öffentlichkeit durch: Jedes Projekt ist beschrieben, und die aktuell offenen Aufgaben sind für jeden einsehbar. Das ist ein Aufgaben-Buffet, eine Issue-Liste, von dem sich jeder bedienen kann. Eine Stelle gibt es hier nicht, nur Aufgaben. Ob jemand dort arbeitet, entscheidet er selbst, niemand muss ihn vorher einstellen. Die Mitarbeit beginnt mit der ersten gelösten Aufgabe — so wie im Open-Source-Projekt mit dem ersten Pull Request —, und was er kann, zeigt sich an dem, was er beiträgt. Wer sich einer Aufgabe zuwendet, übernimmt damit auch die Verantwortung für ihre Ausführung — die Wahl ist frei, die Bindung an das Gewählte ist es nicht. So findet jeder die Aufgaben, die seinem Können entsprechen. Open Source zeigt es: Menschen leisten ihre beste Arbeit, wenn sie selbst bestimmen, woran sie arbeiten.
+          Ein freies Geistesleben entdeckt und pflegt die Fähigkeiten jedes Einzelnen. Welche Aufgaben es gibt, ergibt sich aus dem Bedarf, den die Assoziation erkennt. Wer welche Aufgabe übernimmt, entscheidet jeder aus seinen Fähigkeiten — das ist Geistesleben. Maß und Zeit der Arbeit setzt das Recht, gleich für alle. Niemand bestimmt, was der Einzelne tut. Im Wirtschaftsgebiet findet sich die Assoziation, bevor die Arbeit beginnt: Wer sie trägt, bespricht zuerst, wie die Erlöse verteilt werden. Erst danach führen die Assoziationen ihre Projekte in der Öffentlichkeit durch: Jedes Projekt ist beschrieben, und die aktuell offenen Aufgaben sind für jeden einsehbar. Das ist eine offene Aufgabenliste, aus der sich jeder bedienen kann. Eine Stelle gibt es hier nicht, nur Aufgaben. Wer später eine Aufgabe nimmt, entscheidet das selbst; er muss dafür nicht Mitglied der Assoziation werden. Er tritt in die besprochene Verteilung ein und verhandelt sie nicht neu; was er kann, zeigt sich an dem, was er beiträgt. Wer das Projekt trägt und wer eine einzelne Aufgabe nimmt, ist nicht dasselbe — in der Softwarewelt Maintainer und Contributor. Wird er selbst einer von denen, die das Projekt tragen, sitzt er bei der nächsten Besprechung der Erlöse mit am Tisch. Wer sich einer Aufgabe zuwendet, übernimmt damit auch die Verantwortung für ihre Ausführung — die Wahl ist frei, die Bindung an das Gewählte ist es nicht. So findet jeder die Aufgaben, die seinem Können entsprechen. Menschen leisten ihre beste Arbeit, wenn sie selbst bestimmen, woran sie arbeiten — das ist die Freiheit des Geisteslebens.
         references:
           - id: 73512e62-4321-4def-a62e-bb4370de87fc
             chunk_id: ec62efab-7d2b-53f2-8fbb-abc2fbc2fbb7
@@ -1104,12 +1104,12 @@ felder:
             relevance: 0.8
             begruendung: "Die Arbeit kommt immer mehr in das Gebiet des Rechtslebens; darüber verständigen sich die Menschen demokratisch — begründet, dass Maß und Zeit der Arbeit das Recht setzt, nicht die Wirtschaft."
         chunk_id: a7f7ed6c-00cb-4083-a3f1-3b11af473af2
-      - schlagwort: Korrektur
-        schlagsatz: Die Fehlermeldung ist ein Geschenk — die Mitarbeit kommt als Pull Request.
+      - schlagwort: Fehler als Geschenk
+        schlagsatz: Wer einen Fehler meldet, macht ein Geschenk – am besten gleich mit Verbesserung.
         kurztext: >
-          Wer einen Fehler findet oder etwas verbessern kann, reicht einen Vorschlag ein: einen Pull Request im öffentlichen Projekt der Assoziation. Damit arbeitet er schon mit. Die Fehlermeldung ist ein Geschenk: Sie fügt der Sache hinzu, was ihr fehlte. Das setzt Urteilskraft voraus und eine Kultur, in der ein Einwand nichts kostet. Jede angenommene Verbesserung ist ein neu ausgesprochenes Bedürfnis — dort beginnt der Prozess von vorn.
+          Wer einen Fehler findet oder etwas verbessern kann, reicht einen Vorschlag ein: einen konkreten Änderungsvorschlag, sichtbar im öffentlichen Projekt der Assoziation. Damit arbeitet er schon mit. Die Fehlermeldung ist ein Geschenk: Sie fügt der Sache hinzu, was ihr fehlte. Das setzt Urteilskraft voraus und eine Kultur, in der ein Einwand nichts kostet. Jede angenommene Verbesserung ist ein neu ausgesprochenes Bedürfnis — dort beginnt der Prozess von vorn.
         text: >
-          Wer an einem Projekt arbeitet, einen Fehler findet oder eine Verbesserungsmöglichkeit sieht, reicht einen konkreten Vorschlag ein: einen Pull Request im öffentlichen Projekt der Assoziation, für jeden einsehbar — egal, ob er regelmäßig mitarbeitet oder nur einmal vorbeikommt. Damit arbeitet er schon mit — auch die Verbesserung ist eine Aufgabe, und er hat sie selbst gewählt. Wie bei einem Open-Source-Projekt lässt sich an der Liste der Beiträge ablesen, wer eng in das Projekt eingebunden ist und wer nur ab und zu dabei ist. Die Fehlermeldung ist ein Geschenk: Sie fügt der Sache etwas hinzu, das ihr fehlte. Das setzt Urteilsbildung voraus, und es setzt eine Kultur voraus, in der ein Einwand nichts kostet. So arbeitet auch die Assoziation selbst: Sie beobachtet aus ihren Erfahrungen, ob ein Preis zu hoch oder zu niedrig ist, und ergreift dann die nötigen Maßregeln; Durchsichtigkeit macht, dass man aus dem Wirtschaftsleben lernen kann. Damit bleibt der ganze Kreis in Bewegung — denn jede angenommene Verbesserung ist ein neu ausgesprochenes Bedürfnis, und dort, beim Bedürfnis, beginnt der Prozess wieder von vorn.
+          Wer an einem Projekt arbeitet, einen Fehler findet oder eine Verbesserungsmöglichkeit sieht, reicht einen konkreten Änderungsvorschlag ein, sichtbar im öffentlichen Projekt der Assoziation — egal, ob er regelmäßig mitarbeitet oder nur einmal vorbeikommt. Damit arbeitet er schon mit — auch die Verbesserung ist eine Aufgabe, und er hat sie selbst gewählt. Wie bei einem Open-Source-Projekt lässt sich an der Liste der Beiträge ablesen, wer eng in das Projekt eingebunden ist und wer nur ab und zu dabei ist. Die Fehlermeldung ist ein Geschenk: Sie fügt der Sache etwas hinzu, das ihr fehlte. Das setzt Urteilsbildung voraus, und es setzt eine Kultur voraus, in der ein Einwand nichts kostet. So arbeitet auch die Assoziation selbst: Sie beobachtet aus ihren Erfahrungen, ob ein Preis zu hoch oder zu niedrig ist, und ergreift dann die nötigen Maßregeln; Durchsichtigkeit macht, dass man aus dem Wirtschaftsleben lernen kann. Damit bleibt der ganze Kreis in Bewegung — denn jede angenommene Verbesserung ist ein neu ausgesprochenes Bedürfnis, und dort, beim Bedürfnis, beginnt der Prozess wieder von vorn.
         references:
           - id: 8e1f39cf-f838-4e56-b9ad-9fe176cede28
             chunk_id: 2b1b0271-e70e-5237-9c81-bafc693906a5
@@ -1177,8 +1177,8 @@ felder:
 
       Der Gegenpol ist „Fähigkeiten befruchten die Wirtschaft“: Dort sitzen Verwender und Erzeuger an einem Tisch, die Verwender sprechen das Bedürfnis aus, und das Geistesleben macht sichtbar, was gebraucht wird.
     aspekte:
-      - schlagwort: Bedarfserfindung
-        schlagsatz: Der Anbieter sucht nach einem Bedürfnis.
+      - schlagwort: Erfundener Bedarf
+        schlagsatz: Erst steht die Fabrik da, dann sucht man ein Bedürfnis dazu.
         kurztext: >
           Hier denkt der Anbieter vom Angebot aus: Was muss ich anbieten, damit ich erfolgreich bin und Geld verdiene? Am Anfang steht keine erkannte Not, sondern ein Betrieb, der ausgelastet sein will. Ein gedeckter Bedarf ist für ihn ein Umsatzproblem; also erfindet er zu den erworbenen Bedürfnissen neue hinzu. Der Verwender wird nicht gefragt, sondern erforscht. Heraus kommen Antworten auf Fragen, die niemand gestellt hat.
         text: >
@@ -1285,7 +1285,7 @@ felder:
             begruendung: Das Beispiel des jahrelang unbeachteten Bildes zeigt, wie Darstellung erst durch Zuwendung Wirkung entfaltet – aufdeckend für den Verführungstopos.
         chunk_id: 978ced68-a177-40ba-afb3-bbbdab258b90
       - schlagwort: Goldener Käfig
-        schlagsatz: Wer drin ist, kommt nicht mehr heraus.
+        schlagsatz: Gekauft ist nur gemietet – und wer geht, verliert alles.
         kurztext: >
           Hier fragt der Anbieter: Wie halte ich den Kunden fest? Verkauft werden nur Nutzungsrechte; die Geräte sind versiegelt und lassen sich nicht selbst reparieren. Mit der Kündigung des Abos sind die Filme weg. Knapp gemacht wird, was sich beim Teilen vermehrt. Was bindet, ist nicht die Güte, sondern der Preis des Austritts. Die besten Köpfe machen den Verwender zum Bestand und nennen das Kundenbindung.
         text: >
@@ -1341,7 +1341,7 @@ felder:
             relevance: 0.35
             begruendung: Behandelt das Aufgehen des Geldes in Produktionsmitteln und deren Wertverlust – kontrastierend zur Frage, was den Nutzer im System festhält.
         chunk_id: 7b06c6e0-e896-4d53-b15b-baeefb594c1a
-      - schlagwort: Besitz
+      - schlagwort: Leitung durch Besitz
         schlagsatz: Wer das Kapital hat, hat die Leitung — ob er sie kann oder nicht.
         kurztext: >
           Hier fragt der Besitzer: Was ist mein Betrieb wert, und was bringt er mir ein? Produktionsmittel werden gehandelt wie Ware — verkauft, vererbt, ausgeschlachtet — und bei jedem Verkauf neu bezahlt. Die Leitung folgt dem Anteil, nicht der Fähigkeit. Maschinen stehen ungenutzt, weil ihr Besitzer sie hält. Das Geistesleben macht nicht sichtbar, wo sie fehlen; es liefert die Bewertung für den Verkauf.
@@ -1394,9 +1394,9 @@ felder:
       - schlagwort: Kennzahl
         schlagsatz: Wer die Zahl sieht, sieht die Sache nicht mehr.
         kurztext: >
-          Entscheidungen trifft das Dashboard, nicht der Sachverstand. Die Kennzahl scheint Überblick zu liefern, zeigt aber nur, was sich zählen lässt — nicht Haltbarkeit, nicht Vertrauen, nicht den Verwender hinter der Nachfrage. Wer nach Zahlen arbeitet, arbeitet wieder nach Anweisung — jetzt nach der des Dashboards. Wird die Zahl zum Ziel, verstellt man das Thermometer, statt zu heizen. Das erfundene Bedürfnis erscheint als Nachfrage, die Darstellung als Leistung.
+          Entscheidungen trifft die Kennzahlen-Übersicht (Dashboard), nicht der Sachverstand. Die Kennzahl scheint Überblick zu liefern, zeigt aber nur, was sich zählen lässt — nicht Haltbarkeit, nicht Vertrauen, nicht den Verwender hinter der Nachfrage. Wer nach Zahlen arbeitet, arbeitet wieder nach Anweisung — jetzt nach der Anweisung der Übersicht. Wird die Zahl zum Ziel, verstellt man das Thermometer, statt zu heizen. Das erfundene Bedürfnis erscheint als Nachfrage, die Darstellung als Leistung.
         text: >
-          Entscheidungen trifft das Dashboard, nicht der Sachverstand. Die Kennzahl trennt das Entscheiden vom Tun: Wer entscheidet, hat das Produkt nie in der Hand gehabt; wer es tut, tut es im Hinblick auf bessere Zahlen, nicht um der Sache willen. Das Tückische ist, dass die Kennzahl genau das zu liefern scheint, was hier fehlt — den Überblick. Sie ist aber ein Ersatz, ein Schein-Zusammenhang: Sie zeigt, was sich zählen lässt, und lässt weg, was sich nicht zählen lässt — die Haltbarkeit, die Zusammenarbeit, das Vertrauen, den Impuls dessen, der es macht, den Verwender hinter der Nachfrage. Und sie ist ein Überblick von gestern: Eine Statistik gilt für das letzte Jahr, den letzten Monat, nicht für heute. Wer nach Zahlen arbeitet, arbeitet wieder nach Anweisung, nur kommt die Anweisung jetzt vom Dashboard. Er sieht nicht, wessen Bedarf am Ende steht, sondern nur, welche Zahl steigen soll. Dazu kommt der Hebel: Weil die Zahl nicht die Sache ist, lässt sie sich leichter ändern als die Sache selbst. Ist es im Raum zu kalt, kann man heizen oder das Thermometer verstellen — das Verstellen ist billiger, schneller und wird belohnt. Also werden Kennzahlen geglättet, Fälle umdefiniert, Messpunkte verlegt, Wartezeiten anders gezählt; sobald eine Zahl zum Ziel wird, hört sie auf, ein Maß zu sein, und was sie anzeigt, ist nicht mehr die Qualität der Arbeit, sondern die Quantität des Erfolgs. So gibt die Zahl ein Scheinziel: Nach der einen Seite erscheint das erfundene Bedürfnis als Nachfrage, nach der anderen die Darstellung als Leistung.
+          Entscheidungen trifft die Kennzahlen-Übersicht (Dashboard), nicht der Sachverstand. Die Kennzahl trennt das Entscheiden vom Tun: Wer entscheidet, hat das Produkt nie in der Hand gehabt; wer es tut, tut es im Hinblick auf bessere Zahlen, nicht um der Sache willen. Das Tückische ist, dass die Kennzahl genau das zu liefern scheint, was hier fehlt — den Überblick. Sie ist aber ein Ersatz, ein Schein-Zusammenhang: Sie zeigt, was sich zählen lässt, und lässt weg, was sich nicht zählen lässt — die Haltbarkeit, die Zusammenarbeit, das Vertrauen, den Impuls dessen, der es macht, den Verwender hinter der Nachfrage. Und sie ist ein Überblick von gestern: Eine Statistik gilt für das letzte Jahr, den letzten Monat, nicht für heute. Wer nach Zahlen arbeitet, arbeitet wieder nach Anweisung, nur kommt die Anweisung jetzt von der Übersicht. Er sieht nicht, wessen Bedarf am Ende steht, sondern nur, welche Zahl steigen soll. Dazu kommt der Hebel: Weil die Zahl nicht die Sache ist, lässt sie sich leichter ändern als die Sache selbst. Ist es im Raum zu kalt, kann man heizen oder das Thermometer verstellen — das Verstellen ist billiger, schneller und wird belohnt. Also werden Kennzahlen geglättet, Fälle umdefiniert, Messpunkte verlegt, Wartezeiten anders gezählt; sobald eine Zahl zum Ziel wird, hört sie auf, ein Maß zu sein, und was sie anzeigt, ist nicht mehr die Qualität der Arbeit, sondern die Quantität des Erfolgs. So gibt die Zahl ein Scheinziel: Nach der einen Seite erscheint das erfundene Bedürfnis als Nachfrage, nach der anderen die Darstellung als Leistung.
         references:
           - id: 2e8aae38-c350-4cfc-8c23-f83976d55962
             chunk_id: d3e61f9f-cc13-5fef-9972-13f5f9a71602
@@ -1510,7 +1510,7 @@ felder:
         kurztext: >
           Wer jahrelang gelernt hat, Bedürfnisse zu erfinden, verliert den Sinn dafür, was wirklich gebraucht wird — und merkt es nicht, weil die Zahlen steigen. Die Korrektur verbessert hier nur das Erfinden. Der Verwender landet im Beschwerdekanal, der Mitarbeiter beim Vorgesetzten: Der Einwand geht nach oben statt in die Sache und kostet den, der ihn vorbringt. Wer noch etwas ändern will, braucht Macht, nicht das bessere Argument.
         text: >
-          Die Fähigkeit, den Bedarf überhaupt noch zu erkennen, verkümmert. Wer jahrelang gelernt hat, Bedürfnisse zu erfinden statt sie zu erkennen, verliert den Sinn dafür, was wirklich gebraucht wird — und merkt es nicht, weil die Zahlen weiter steigen. Damit schließt sich der Kreis nicht mehr, der dieses Feld gesund macht: Gesund kommt die Korrektur zurück und lässt den Bedarf genauer erkennen und besser decken. Hier verbessert sie nur das Erfinden. Wer etwas einwendet, findet keinen Ort dafür: Der Verwender landet im Beschwerdekanal, der Mitarbeiter bei seinem Vorgesetzten. In beiden Fällen geht der Einwand nach oben statt in die Sache, und er kostet den, der ihn vorbringt — darum kommt er immer seltener. Wer dann noch etwas ändern will, braucht dafür Macht und nicht mehr das bessere Argument. Dass kein Einwand mehr kommt, hält alle Krankheiten dieses Feldes fest: Der Bedarfserfindung widerspricht niemand, die Verführung muss keinen Einwand mehr fürchten, die Abhängigkeit wird nicht gekündigt, der Besitz nicht übergeben, die Kennzahl nicht bestritten, die Selbstvermarktung nicht abgelegt. Ein Organ, das nicht gebraucht wird, bildet sich zurück — und mit ihm die Fähigkeit, seinen Verlust zu bemerken.
+          Die Fähigkeit, den Bedarf überhaupt noch zu erkennen, verkümmert. Wer jahrelang gelernt hat, Bedürfnisse zu erfinden statt sie zu erkennen, verliert den Sinn dafür, was wirklich gebraucht wird — und merkt es nicht, weil die Zahlen weiter steigen. Damit schließt sich der Kreis nicht mehr, der dieses Feld gesund macht: Gesund kommt die Korrektur zurück und lässt den Bedarf genauer erkennen und besser decken. Hier verbessert sie nur das Erfinden. Wer etwas einwendet, findet keinen Ort dafür: Der Verwender landet im Beschwerdekanal, der Mitarbeiter bei seinem Vorgesetzten. In beiden Fällen geht der Einwand nach oben statt in die Sache, und er kostet den, der ihn vorbringt — darum kommt er immer seltener. Wer dann noch etwas ändern will, braucht dafür Macht und nicht mehr das bessere Argument. Dass kein Einwand mehr kommt, hält alle Krankheiten dieses Feldes fest: Dem erfundenen Bedarf widerspricht niemand, die Verführung muss keinen Einwand mehr fürchten, der goldene Käfig wird nicht gekündigt, die Leitung durch Besitz nicht übergeben, die Kennzahl nicht bestritten, die Selbstvermarktung nicht abgelegt. Ein Organ, das nicht gebraucht wird, bildet sich zurück — und mit ihm die Fähigkeit, seinen Verlust zu bemerken.
         references:
           - id: 5143925a-840c-4c1c-9b9d-fc52239ca4ed
             chunk_id: c632334f-ba63-5112-af1c-064f7e7b0bf2
@@ -1568,8 +1568,8 @@ felder:
 
       Der Gegenpol ist „Die Politik bestimmt, was wir wissen sollen“: Dort legt der Staat Inhalte fest, hält Wissen zurück und bindet seine Mittel an Bedingungen.
     aspekte:
-      - schlagwort: Freiheit
-        schlagsatz: Niemand greift dir ins Denken.
+      - schlagwort: Freiheit des Denkens
+        schlagsatz: Niemand schreibt dir vor, was du denkst – und dem Lehrer nicht, was er lehrt.
         kurztext: >
           Das Rechtsleben schützt die innere Freiheit gegen staatliche Bevormundung und wirtschaftlichen Druck. Es bestimmt keine Inhalte, es schafft nur den äußeren Rahmen. In der Schule heißt das: Der Lehrer findet die Inhalte in der Begegnung mit dem Kind. Mitbestimmen darf nur, wer selbst unterrichtet. Die Freiheit des Geisteslebens ist kein Privileg, sondern ein garantiertes Recht: Das Rechtsleben stellt sie nicht her — es gibt sie frei.
         text: >
@@ -1618,8 +1618,8 @@ felder:
             relevance: 0.7
             begruendung: Bestätigt das freie, selbstverwaltete Geistesleben im dreigegliederten sozialen Organismus als Bedingung menschlicher Freiheit — stützt den Kerngedanken des Kurztextes.
         chunk_id: 177a979d-a51c-4f7c-821b-b089e087a1fb
-      - schlagwort: Zugang
-        schlagsatz: Wissen ist Anspruch, nicht Entgegenkommen.
+      - schlagwort: Recht auf Wissen
+        schlagsatz: Was der Staat weiß, darf jeder erfahren – in Wochen, nicht in Jahren.
         kurztext: >
           Das Rechtsleben garantiert jedem das Wissen, das er zum Urteilen braucht: über politisches Handeln, die Herstellung der Dinge und was der Staat weiß. Alles wird veröffentlicht, binnen Wochen, nicht Monaten. Gesetze, Urteile, Diagnosen, Algorithmen müssen verstehbar sein. Bildung ist Anspruch des Kindes: Will es in die Schule, zu seinem Lehrer oder den Mitschülern, dürfen nicht einmal die Eltern das verweigern. Das Recht verleiht kein Wissen, es öffnet die Tür.
         text: >
@@ -1675,8 +1675,8 @@ felder:
             relevance: 0.3
             begruendung: Veranschaulicht staatliche Steuerung von Lehranstalten und bestätigt die Notwendigkeit, Bildung dem staatlichen Zugriff zu entziehen.
         chunk_id: 2214b7de-1c34-4a05-929f-071cdc90afda
-      - schlagwort: Chancen
-        schlagsatz: Gleiche Voraussetzung für die eigene Entfaltung.
+      - schlagwort: Gleiche Chancen
+        schlagsatz: Anerkannt wird, was einer kann – nicht, wo er es gelernt hat.
         kurztext: >
           Das Rechtsleben sichert gleiche Chancen zu Bildung und Kultur, über das ganze Leben hinweg: die eigenen Talente zu entdecken und Fähigkeiten zu üben — handwerklich, künstlerisch, organisatorisch, sozial. Zugang öffnet die Tür, Chancen ebnen den Weg dahinter. Die Wege dürfen verschieden sein: Anerkannt wird, was einer im Werkstück, im Gespräch, in der Zusammenarbeit zeigt, gleich wo er es gelernt hat. Das Recht gleicht die Startbedingungen aus, nicht die Ergebnisse.
         text: >
@@ -1725,12 +1725,12 @@ felder:
             relevance: 0.7
             begruendung: "„Freie Bahn dem Tüchtigen“ bleibt Phrase, wenn am Ende doch Neffe oder Geschwisterkind als der Tüchtigste gilt; ernst gemacht werden muss mit der Pflege der Begabung — Gegenbild zu Chancen, die von Herkunft statt von Fähigkeit abhängen."
         chunk_id: 7a4144e1-a3c3-4f31-9b1e-b5e7403791bd
-      - schlagwort: Schenkung
-        schlagsatz: Dem Fähigen wird geschenkt, bevor das Ergebnis feststeht.
+      - schlagwort: Freie Schenkung
+        schlagsatz: Geschenkt wird dem Fähigen, ohne das Ergebnis vorher zu verlangen.
         kurztext: >
           Geistiges entsteht, bevor jemand weiß, was herauskommt; es ist nicht an Bedürfnisse gebunden. Darum wird es durch Schenkung finanziert — aus Überschüssen der Wirtschaft für Forschung, Schule, Kunst und Heilkunst. Das Recht sichert den Zufluss — für die Erziehung als Recht des Kindes. Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben pflegt; das kann scheitern. Wer ohne Anlage dasselbe immer wieder versucht, bekommt nicht auf Dauer Mittel. Wohin die Mittel fließen, entscheidet das Geistesleben.
         text: >
-          Bildung und Kultur sind dem Markt entzogen. Geistiges entsteht, bevor jemand weiß, was herauskommt. Es zielt auf ein Bedürfnis, aber wer weiß, ob es trifft. Darum ist Schenkung die dem gemäße Finanzierung: aus Überschüssen des assoziativen Wirtschaftslebens in Forschung, Schule, Kunst, Heilkunst. Für die Erziehung sichert das Recht den Zufluss, weil das Kind ein Recht darauf hat; für Forschung, Kunst und Heilkunst sichert es, dass frei geschenkt werden kann — direkt und mit Vernunft, nicht im Nebel der Steuer. Schenkung ist keine Gnade, sondern Notwendigkeit — damit Überschüsse nicht in Grund und Boden stauen, sondern dem Geistesleben zufließen. Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben erkennt — nicht jedem gleich viel, sondern dem, dessen Anlage Fachgenossen beurteilen. Das kann scheitern, solange das Ergebnis offen ist. Wer ohne Anlage immer wieder dasselbe versucht, erhält nicht auf Dauer: Prüfung am Werk und am Urteil der Fachgenossen, nicht an Paragraphen. Recht sichert Überschuss und öffnet Zufluss; wer empfängt und wofür, ist keine demokratische Rechtsfrage — nur das sachverständige Geistesleben entscheidet. Wie das Gesetz mit seinen Reglern vom Geist ins Recht geht, fließen Mittel vom Recht ins Geistesleben — das Rechtsleben bestimmt nur, dass es fließen soll, nicht wohin.
+          Bildung und Kultur sind dem Markt entzogen. Geistiges entsteht, bevor jemand weiß, was herauskommt. Es zielt auf ein Bedürfnis, aber wer weiß, ob es trifft. Darum ist Schenkung die dem gemäße Finanzierung: aus Überschüssen des assoziativen Wirtschaftslebens in Forschung, Schule, Kunst, Heilkunst. Für die Erziehung sichert das Recht den Zufluss, weil das Kind ein Recht darauf hat; für Forschung, Kunst und Heilkunst sichert es, dass frei geschenkt werden kann — direkt vom Schenkenden an den Empfänger, nicht über die Steuerkasse. Schenkung ist keine Gnade, sondern Notwendigkeit — damit Überschüsse nicht in Grund und Boden stauen, sondern dem Geistesleben zufließen. Geschenkt wird, wessen Begabung und Fähigkeit das Geistesleben erkennt — nicht jedem gleich viel, sondern dem, dessen Anlage Fachgenossen beurteilen. Das kann scheitern, solange das Ergebnis offen ist. Wer ohne Anlage immer wieder dasselbe versucht, erhält nicht auf Dauer: Prüfung am Werk und am Urteil der Fachgenossen, nicht an Paragraphen. Recht sichert Überschuss und öffnet Zufluss; wer empfängt und wofür, ist keine demokratische Rechtsfrage — nur das sachverständige Geistesleben entscheidet. Wie das Gesetz mit seinen Reglern vom Geist ins Recht geht, fließen Mittel vom Recht ins Geistesleben — das Rechtsleben bestimmt nur, dass es fließen soll, nicht wohin.
         references:
           - id: 6f5e4e86-ab22-401d-8388-8f72e057a56f
             chunk_id: 7628e3e7-30ac-509e-b253-31e637ff860a
@@ -1782,8 +1782,8 @@ felder:
             relevance: 0.55
             begruendung: Bestätigt die Notwendigkeit, das Geistesleben vom Staat loszulösen und auf eigene Beine zu stellen, was die Trennung von Rechtsleben und Mittelwahl stützt.
         chunk_id: 0cc6bdd6-d1db-4eb5-8918-1c33e2413f20
-      - schlagwort: Schutzraum
-        schlagsatz: Was reift, braucht Ruhe.
+      - schlagwort: Privatsphäre
+        schlagsatz: Was noch nicht veröffentlicht ist, liest niemand mit.
         kurztext: >
           Das Rechtsleben schützt den inneren Raum der heutigen Arbeit: Entwurf, KI-Dialog und Austausch, solange nichts geteilt ist. Privatsphäre ist nicht Ausnahme von der Offenheit, sondern ihr notwendiges Gegenstück. Gläsern ist der Staat, geschützt der Bürger — niemand darf mitlesen oder auswerten. Öffentlich wird erst, was jemand einbringt; das Denken davor gehört ihm allein.
         text: >
@@ -1825,12 +1825,12 @@ felder:
             relevance: 0.58
             begruendung: Bestätigt die Gliederung des sozialen Organismus mit selbständigem rechtlich-staatlichem Glied — stützt die rechtliche Schutzraum-Argumentation.
         chunk_id: 03252204-e344-44d5-bc63-254090ffb1e0
-      - schlagwort: Richten
-        schlagsatz: Persönliches Richten ohne Vorgabe.
+      - schlagwort: Urteil mit Geltung
+        schlagsatz: Der gewählte Richter urteilt frei – das Recht sorgt dafür, dass sein Urteil gilt.
         kurztext: >
           Jeder wählt seinen Richter auf Zeit, noch bevor es zu einem Fall kommt, aus Lebensnähe und Vertrauen; die Verwaltung des Geisteslebens stellt die Richter auf. Das Richten entspringt der Urteilskraft des Einzelnen, nicht staatlicher Vorgabe. Das Rechtsleben schützt es vor Weisung und Abhängigkeit, legt die Verhaltensnormen offen und verleiht dem Urteil Geltung — auch für den Kläger, der den Richter nicht gewählt hat. Der Geist urteilt, das Recht trägt das Urteil.
         text: >
-          Dass Richter aus Lebensnähe und Vertrauen wirken, ist eine innere Angelegenheit des Geisteslebens: Die Verwaltung des Geisteslebens stellt die Richter auf, und jeder wählt sich aus ihnen für eine bestimmte Zeit seinen Richter — noch bevor es zu einem Fall kommt. Ein Kläger wendet sich an den Richter, den der Beklagte gewählt hat. Das Richten entspringt der begründeten Urteilskraft des Einzelnen, nicht einer staatlichen Vorgabe. Das Rechtsleben schafft dafür nur den Rahmen — es schützt das Richten vor staatlichen Weisungen und wirtschaftlichen Abhängigkeiten und macht transparent, auf welche Verhaltensnormen sich die Gesellschaft geeinigt hat. Was es dann hinzufügt, kann das Geistesleben nicht selbst leisten: die Geltung. Das Rechtsleben macht es für alle verbindlich und sorgt dafür, dass es vollzogen wird — auch gegenüber denen, die den Richter nicht gewählt haben. So bleibt das Richten eine freie geistige Tat, die im Rechtsleben ihre äußere Geltung findet: Der Geist urteilt, das Recht trägt das Urteil. Und so kehrt das Richten zurück zu seinen Ursprüngen: dem Richten im Sinne von Berichtigen.
+          Wie der Richter gefunden wird, regelt das Geistesleben (siehe „Selbstgewählter Richter“). Das Rechtsleben schafft dafür nur den Rahmen — es schützt das Richten vor staatlichen Weisungen und wirtschaftlichen Abhängigkeiten und macht transparent, auf welche Verhaltensnormen sich die Gesellschaft geeinigt hat. Was es dann hinzufügt, kann das Geistesleben nicht selbst leisten: die Geltung. Das Rechtsleben macht es für alle verbindlich und sorgt dafür, dass es vollzogen wird — auch gegenüber denen, die den Richter nicht gewählt haben. So bleibt das Richten eine freie geistige Tat, die im Rechtsleben ihre äußere Geltung findet: Der Geist urteilt, das Recht trägt das Urteil. Und so kehrt das Richten zurück zu seinen Ursprüngen: dem Richten im Sinne von Berichtigen.
         references:
           - id: fcd81439-1399-43a9-b92d-ee5428ef3f91
             chunk_id: 91e4c7bf-78dc-508f-aabd-fd6e6db5953e
@@ -1875,8 +1875,8 @@ felder:
             relevance: 0.8
             begruendung: Ordnet die richterliche Rechtsprechung dem freiheitlichen geistigen Glied zu und veranschaulicht so das Richten aus persönlicher Urteilskraft.
         chunk_id: 4725e514-183f-4c5e-9dbe-e53478637db9
-      - schlagwort: Mitreden
-        schlagsatz: Kein Einwand geht verloren.
+      - schlagwort: Recht auf Widerspruch
+        schlagsatz: Jeder darf öffentlich widersprechen – ohne Vorprüfung, unter seinem Namen.
         kurztext: >
           Das Geistesleben lebt vom Einwand, von der Korrektur, vom Widerspruch, von neuen Ideen. Darum garantiert das Rechtsleben jedem, Ergebnisse zu kommentieren und Verbesserungen vorzuschlagen — ohne Vorprüfung. Ein Archiv sammelt und sortiert, macht es sichtbar, urteilt aber nicht. Wer öffentlich einbringt, zeichnet mit seinem Namen: Autorschaft macht den Einwand verbindlich. Offenheit gilt für das, was jemand öffentlich einbringt, nie für das Denken davor. Was der Rechtssinn von innen leistet, leistet dieses Recht von außen.
         text: >
@@ -1934,8 +1934,8 @@ felder:
 
       Der Gegenpol ist „Der Staat bewahrt die Freiheit des Einzelnen“: Dort schafft das Recht den äußeren Rahmen und bestimmt keine Inhalte.
     aspekte:
-      - schlagwort: Vorgabe
-        schlagsatz: Der Plan greift dir ins Denken.
+      - schlagwort: Lehrplan von oben
+        schlagsatz: Das Ministerium legt fest, was jedes Kind lernt – bevor ein Lehrer es gesehen hat.
         kurztext: >
           Hier fragt das Ministerium: Was muss jedes Kind in diesem Jahr können? Der Lehrplan legt es fest, bevor der Lehrer das Kind je angeschaut hat. Inhalte wandern weiter, weil sie im Plan stehen, nicht weil sie tragen. Der Lehrer wird zum Vollzugsorgan von Papier. Das Rechtsleben lässt sich die Inhalte gestalten, die in seinem Interesse liegen. Es verwaltet die Freiheit — und nennt die Verwaltung Bildung.
         text: >
@@ -1977,8 +1977,8 @@ felder:
             relevance: 0.75
             begruendung: Stellt dem verwalteten Geistesleben das Gegenbild eines selbständigen, in völliger Freiheit geregelten Erziehungs- und Schullebens gegenüber.
         chunk_id: 103d1899-aa6c-4bca-bef5-d7a15e635055
-      - schlagwort: Vorenthaltung
-        schlagsatz: Wissen ist Entgegenkommen — kein Anspruch.
+      - schlagwort: Amtsgeheimnis
+        schlagsatz: Auskunft gibt es nur auf Antrag, gegen Gebühr und geschwärzt.
         kurztext: >
           Hier denkt die Behörde: Was wir wissen, gehört uns. Auskunft wird zum Gnadenakt: Anträge, Gebühren, Fristen, am Ende Geschwärztes. Die Verzögerung ist Methode — was zu spät kommt, ändert nichts mehr. Auch Bildung wird zur Leistung, die gewährt und entzogen werden kann. Verborgen bleibt, wie entschieden wird: Maßstäbe, Algorithmen, „interner Vorgang“. Das Recht bewacht die Tür — und das Denken hungert, ohne es zu merken.
         text: >
@@ -2020,8 +2020,8 @@ felder:
             relevance: 0.65
             begruendung: "Ein Organismus, der Rechte aus rein menschlichen Verhältnissen sieht: Kinder werden das Recht auf Erziehung haben — Gegenbild zum Wissen als Gnadenakt."
         chunk_id: 8e21f6ab-c2f6-467d-8eed-f078faf9d72e
-      - schlagwort: Vermessung
-        schlagsatz: Gleiches Raster für verschiedene Menschen.
+      - schlagwort: Einheitsraster
+        schlagsatz: Alle bekommen dieselbe Prüfung – gemessen wird das Training, nicht das Können.
         kurztext: >
           Hier fragt die Verwaltung: Wie machen wir alle Schulen vergleichbar? Was im Recht Tugend ist — Gleichheit, Ordnung — wird im Geistesleben zum Gift. Geprüft wird mit gleichen Fragen, ohne Hilfsmittel — Zusammenarbeit heißt hier Betrug. Die Prüfung zeigt nur Prüfungstraining. Das Raster misst am Durchschnitt, alle reden mit. Im gesunden Geistesleben gilt, was der Fähige durchschaut. Gemessen wird nicht, was einer kann, sondern wie genau er ins Raster passt.
         text: >
@@ -2070,8 +2070,8 @@ felder:
             relevance: 0.55
             begruendung: Zeigt das freie Geistesleben, das individuelle Fähigkeiten erzeugt, als Gegenbild zur gleichmachenden Vermessung.
         chunk_id: f0fcc1f1-ed3a-4326-b5dd-1e301d25f176
-      - schlagwort: Zweckbindung
-        schlagsatz: Wer zahlt, bestimmt.
+      - schlagwort: Förderung an der Leine
+        schlagsatz: Gefördert wird nur, wer das Ergebnis vorher verspricht.
         kurztext: >
           Hier fragt die Förderstelle: Passt das ins Programm? Die Mittel kommen aus der Staatskasse — und mit ihnen die Bedingungen. Wer beantragt, muss das Ergebnis vorher versprechen. Das Geistesleben lernt zu beantragen, was bewilligt wird, statt zu tun, was nötig ist; die vorauseilende Anpassung braucht keinen Zensor. Auch die Stiftung, selbst Schenkung, wird krank, wo ihr Zweck auf ewig bindet: Der Wille eines Toten wird maßgeblich. Die Förderung wird zur Leine.
         text: >
@@ -2170,7 +2170,7 @@ felder:
             relevance: 0.5
             begruendung: Warnt vor Grenzen des staatlich-politischen Lebens und dessen Beschränkung – tangiert die Frage nach der Reichweite rechtlicher Durchleuchtung.
         chunk_id: ec34eccd-24e9-40e3-afff-06ed9ab0926c
-      - schlagwort: Weisungsjustiz
+      - schlagwort: Abhängige Justiz
         schlagsatz: Der Richter spricht, was das Amt verlangt.
         kurztext: >
           Hier ordnet der Staat: Richter sind Amtsträger, nicht Vertrauenspersonen, die sich jeder vorab selbst gewählt hat. Verbeamtet, in Laufbahnen — wer unbequem urteilt, bleibt unten, wer gefällig urteilt, wird befördert. Die Staatsanwaltschaft folgt Weisungen; der Minister kann bestimmen, was verfolgt wird und was liegen bleibt. Die Gesetze stehen im Buch; ob sie greifen, hängt von der Hierarchie ab. Nach außen wirkt das Gericht unabhängig — für den Richter ist es ein Amt unter Vorgesetzten.
@@ -2220,8 +2220,8 @@ felder:
             relevance: 0.6
             begruendung: Plädiert für Trennung der Glieder, damit Richtentscheidungen nicht in staatliche Hierarchie eingebunden sind — Gegenbild zur Amtsjustiz.
         chunk_id: aabcc3f7-27b0-4e74-b6be-4c553b6f582c
-      - schlagwort: Zensur
-        schlagsatz: Wer nicht gehört wird, verstummt.
+      - schlagwort: Zensur durch Zermürbung
+        schlagsatz: Einwände versanden im Verfahren – keiner verbietet, keiner hört.
         kurztext: >
           Der Einwand hat seinen vorgeschriebenen Weg — und der führt im Kreis. Die Beschwerde geht an die Stelle, über die sie sich beschwert; die Dienstaufsicht beaufsichtigt sich selbst. Zehntausend gleiche Einwände bleiben zehntausend Einzelvorgänge. Wo öffentlich kommentiert werden darf, geschieht es nach Vorprüfung: Freigegeben wird, was nicht stört. Das Geistesleben verliert Korrektur und Widerspruch nicht durch ein Verbot, das man anklagen könnte, sondern durch Zermürbung, die keinen Täter kennt.
         text: >
@@ -2287,8 +2287,8 @@ felder:
 
       Der Gegenpol ist „Die Politik führt Krieg für die Wirtschaft“: Dort wird das Recht selbst zum Markt, und gehandelt wird der Rahmen.
     aspekte:
-      - schlagwort: Menschenarbeit
-        schlagsatz: Arbeitskraft ist keine Ware, sie ist nicht trennbar vom Menschen.
+      - schlagwort: Arbeit ist keine Ware
+        schlagsatz: Wie lange und unter welchen Bedingungen gearbeitet wird, regelt das Recht – bevor der Markt beginnt.
         kurztext: >
           Das Rechtsleben bestimmt Art, Maß und Zeit der Arbeit, bevor irgendein Markt beginnt: unter Gleichen als Bürgern, nicht unter Ungleichen als Käufer und Verkäufer. Wer seine Arbeitskraft verkauft, verkauft ein Stück seiner selbst; darum nimmt das Recht den Menschen aus dem Warenverkehr. Verhandelt wird über Leistungen, nie über den, der sie hervorbringt. Der Mensch gibt der Wirtschaft seine Leistung, nicht sich selbst. Die Wirtschaft darf Arbeit nicht erzwingen.
         text: >
@@ -2330,8 +2330,8 @@ felder:
             relevance: 0.82
             begruendung: "Zeigt, wie ein abgesondertes Arbeits-Rechtsleben die Verwendung der Arbeitskraft regelt, statt wirtschaftliche Interessen walten zu lassen."
         chunk_id: 24f84aff-24bc-45d2-ab8f-a93de408f52e
-      - schlagwort: Grundlage
-        schlagsatz: Der Boden ist keine Ware — was man an ihm arbeitet, schon.
+      - schlagwort: Boden ist keine Ware
+        schlagsatz: Bezahlt wird die Arbeit am Boden, nicht der Boden selbst.
         kurztext: >
           Durch den Boden läuft eine Trennlinie. Was Menschen an ihm gearbeitet haben, ist wirtschaftlicher Wert. Was vor aller Arbeit da war, ist niemandes Erzeugnis und keine Ware. Über die Nutzung urteilt das Geistesleben nach Bedarf und Fähigkeit, nicht nach Geldmacht; das Recht sichert die Übertragung. Wer ausscheidet, erhält seine Arbeit vergütet, nicht den Boden. Horten kann keiner, was er nicht nutzt. Das Recht öffnet der Wirtschaft den Zugang zur Natur: als Anspruch, nicht als Beute.
         text: >
@@ -2387,10 +2387,10 @@ felder:
             relevance: 0.8
             begruendung: "Wie lange die Fähigkeiten vorhanden sind und wer nachfolgt, zu bestimmen ist Angelegenheit des Geisteslebens — begründet, dass das Urteil über die Nutzung aus dem Geistesleben kommt."
         chunk_id: 793b29f5-b9dd-4257-b483-fa119df9b812
-      - schlagwort: Harmoniepreis
-        schlagsatz: Der Preis entsteht in der Assoziation — nicht am blinden Markt, nicht per Verordnung.
+      - schlagwort: Der richtige Preis
+        schlagsatz: Ein Preis ist richtig, wenn der Erzeuger davon leben kann, bis er dasselbe wieder hergestellt hat.
         kurztext: >
-          Ein Preis ist richtig, wenn er dem Erzeuger erlaubt, dasselbe noch einmal zu tun — nicht mehr und nicht weniger. Er ist ein Eintrag in der Weltbuchhaltung: Jeder Posten bedeutet etwas, und im Ausgleich der Posten entsteht der Preis. Er entsteht in der Assoziation: Wer verkauft, weist aus, woraus der Preis besteht; wer kauft, kann nachrechnen. Zins und Rente stehen nicht darin, denn sie decken nichts, was wiederholt werden müsste.
+          Ein Preis ist richtig, wenn er dem Erzeuger erlaubt, dasselbe noch einmal zu tun — nicht mehr und nicht weniger. Er ist ein Eintrag in der Weltbuchhaltung: Jeder Posten bedeutet etwas, und im Ausgleich der Posten entsteht der Preis. Er entsteht in der Assoziation: Wer verkauft, weist aus, woraus der Preis besteht; wer kauft, kann nachrechnen. Zins und Rente stehen nicht darin, denn sie decken nichts, was wiederholt werden müsste. Beispiel Brot: Der Bäcker weist aus, was er zum Leben braucht, was Mehl und Strom kosten und was er für den nächsten Ofen zurücklegt. Daraus ergibt sich der Preis, und jeder Kunde kann nachrechnen.
         text: >
           Ein Preis ist richtig, wenn er dem Erzeuger erlaubt, dasselbe noch einmal zu tun — nicht mehr und nicht weniger. Er ist ein Eintrag in der Weltbuchhaltung: Jeder Posten bedeutet etwas — mit Natur verbundene Arbeit oder ersparte Arbeit —, und im Ausgleich der Posten entsteht der Preis. Das Rechtsleben sichert, dass dieser Grundsatz gilt und dass die Rechnung offenliegt. Und weil es Maß und Zeit der Arbeit festlegt, richten sich die Warenpreise nach dem Arbeitsrecht, nicht das Arbeitsrecht nach den Warenpreisen. Der Preis selbst lässt sich nicht errechnen; er entsteht im lebendigen Zusammenwirken der Assoziation, wo Erzeuger, Handel und Verwender zusammensitzen. Damit er sich prüfen lässt, gilt: Wer verkauft, weist aus, woraus sein Preis sich zusammensetzt — Lebensunterhalt, Erneuerung der Produktionsmittel, Vorleistungen und ein Spielraum für das Weiterkommen. Wer kauft, kann nachrechnen. Keine Stelle setzt Preise fest, keine Behörde und kein Kartell — aber jeder Preis lässt sich prüfen, weil seine Bestandteile offen sind. Zins und Rente stehen nicht darin, denn sie decken nichts, was wiederholt werden müsste. Weil der Preis im Zusammenwirken der Assoziationen entsteht und nicht am blinden Markt, fällt die Preissteuerung weg — und an ihre Stelle tritt eine andere Korrektur: die Bewegung von Menschen. Der Preis hängt an der Zahl derer, die auf einem bestimmten Feld arbeiten. Wo zu viele dasselbe herstellen, finden ihre Erzeugnisse keinen Bedarf mehr — der richtige Preis läuft ins Leere. Wo zu wenige stehen, bleibt der Bedarf ungedeckt. Die Assoziation sieht beides, weil sie den Überblick über Erzeugung und Bedarf hat, und spricht es aus; wer hingeht, geht selbst. Das überschüssige Kapital dient dazu, den Arbeitern etwas beizubringen, um sie in andere Berufszweige überzuführen. Wer die Preise über den Geldwert korrigiert, bringt bei Kälte die Thermometersäule zum Steigen: Er kuriert am Anzeiger statt an der Wirklichkeit.
         references:
@@ -2458,10 +2458,10 @@ felder:
             relevance: 0.55
             begruendung: "Sagt, dass nicht Gesetze Erzeugung, Zirkulation und Verbrauch regeln, sondern Menschen in Assoziation — bestätigt den Aspekt des gerechneten Preises ohne Steuerung."
         chunk_id: 4e79b241-751b-426a-9438-c06873387e2e
-      - schlagwort: Eigentumszeit
-        schlagsatz: Nutzen auf Zeit statt Besitz für immer.
+      - schlagwort: Eigentum auf Zeit
+        schlagsatz: Ein Betrieb gehört dem, der ihn führt – solange er ihn führt.
         kurztext: >
-          Produktionsmittel, auch Grund und Boden, gehören dem, der sie fähig führt — und nur solange. Eigentum ist Verfügungsrecht auf Zeit, gebunden an Leistung. Wer aufhört, wählt seinen Nachfolger selbst; das Kapital wandert unentgeltlich weiter, weder an Erben noch an Meistbietende. Persönlich bleibt nur, was er für seine Arbeit bezieht und zurücklegt; es verliert mit der Zeit an Wert. Das Recht sichert den Übergang und nimmt das Kapital nie an sich.
+          Produktionsmittel, auch Grund und Boden, gehören dem, der sie fähig führt — und nur solange. Eigentum ist Verfügungsrecht auf Zeit, gebunden an Leistung. Wer aufhört, wählt seinen Nachfolger selbst; das Kapital wandert unentgeltlich weiter, weder an Erben noch an Meistbietende. Persönlich bleibt nur, was er für seine Arbeit bezieht und zurücklegt; es verliert mit der Zeit an Wert, weil das Geld altert (siehe „Schenkgeld“). Das Recht sichert den Übergang und nimmt das Kapital nie an sich.
         text: >
           Werkstätten, Maschinen, Betriebe, auch Grund und Boden — die Produktionsmittel gehören dem, der sie fähig führt, und nur solange er die Produktion leitet. Eigentum an ihnen ist kein ewiger Besitz, sondern ein Verfügungsrecht auf Zeit, gebunden an tatsächliche Leistung. Die Arbeit macht die Fähigkeit sichtbar. Wer aufhört, wählt seinen Nachfolger selbst; wer nicht selbst wählen will, setzt eine Korporation der geistigen Organisation ein. Das Kapital geht unentgeltlich und mit allen Verpflichtungen an den Nachfolger über, denn nach seiner Fertigstellung ist es keine Ware mehr — nicht an den Erben, nicht an den Meistbietenden. Persönlich bleibt nur, was jemand für seine Arbeit bezieht und davon zurücklegt; alles andere geht über. Und was bleibt, verliert mit der Zeit an Wert. Das Recht sichert nur, dass der Übergang ungehindert geschieht; das Kapital nimmt es nie selbst an sich. So bleibt Eigentum in Bewegung, weil es der Fähigkeit folgt statt dem Erbgang.
         references:
@@ -2515,8 +2515,8 @@ felder:
             relevance: 0.66
             begruendung: "Definiert Besitz im gesellschaftlichen Leben als ausschließliches Verfügungsverhältnis — grundlegend für das Verständnis von Eigentum als Verfügungsrecht auf Zeit."
         chunk_id: abc1a531-e654-4e9d-9643-3f06c3c4a606
-      - schlagwort: Vertragssicherheit
-        schlagsatz: Das Recht macht keine Verträge, es überwacht sie nur.
+      - schlagwort: Verlässliche Verträge
+        schlagsatz: Was vereinbart ist, gilt – was vereinbart wird, entscheiden die Beteiligten.
         kurztext: >
           Verträge sind das Rückgrat des Wirtschaftslebens: Was vereinbart ist, gilt. Aber was vereinbart wird — Preise, Mengen, Wege —, bestimmt das Recht nicht; das entscheiden die Assoziationen. Kein Preis wird verordnet. Das Recht reicht den leeren Vertrag, die Assoziation schreibt hinein. Eine Grenze bleibt: Das Recht selbst ist unverkäuflich — kein Gesetz gegen Geld, kein Amt für Vermögen. Innerhalb dieser Grenze verhandelt die Wirtschaft frei; außerhalb gilt: nicht verhandelbar.
         text: >
@@ -2559,7 +2559,7 @@ felder:
             begruendung: "Veranschaulicht das Verhältnis von Wirtschaftsleben und Recht/Arbeitskraft als gesunde Abhängigkeit — passt zum Aspekt der rechtlichen Rahmung ohne inhaltliche Bestimmung."
         chunk_id: 46a03295-9837-428c-b767-f6adc5b39622
       - schlagwort: Transparenz
-        schlagsatz: Jeder hat ein Recht, alles zu erfahren — wie die Ware entsteht und was danach mit ihr geschieht.
+        schlagsatz: Jeder darf wissen, wie seine Ware entsteht und was danach mit ihr geschieht.
         kurztext: >
           Jeder hat das Recht zu erfahren, wie seine Waren hergestellt wurden und werden. Das Rechtsleben sichert, dass man jederzeit in die Prozesse hineinschauen kann — und erfahren, was danach mit der Ware geschieht, bis zur Entsorgung. Das ist volle Transparenz für den Verwender, nicht Gnade des Herstellers, sondern Anspruch. Sie ist das Gegenstück zum Zugang zum Wissen im Geistesleben: Dort kann jeder erfahren, hier muss die Wirtschaft zeigen.
         text: >
@@ -2615,8 +2615,8 @@ felder:
             relevance: 0.35
             begruendung: "Begründet die Grenzziehung des Wirtschaftslebens gegenüber Naturordnung und Rechtsleben und damit die Zuständigkeit des Rechts für die Folgen wirtschaftlichen Handelns."
         chunk_id: b87b9f79-5e7f-45ee-99d9-798c2873db30
-      - schlagwort: Einbringung
-        schlagsatz: Konstruktiv vorschlagen — vermerkt, nicht befohlen.
+      - schlagwort: Vorschlagsrecht
+        schlagsatz: Jeder darf Verbesserungen einreichen – sie werden festgehalten, aber nicht befohlen.
         kurztext: >
           Wer in einer Assoziation mitarbeitet, kann dort ohnehin mitgestalten. Das Recht öffnet dazu, wo es möglich ist, auch über die eigene Aufgabe hinaus: konstruktiv sagen, was geändert werden soll und wie es gehen könnte — als Einreichung, nicht als Befehl. Wer zuständig ist, muss nicht annehmen; eingereicht und vermerkt wird, was kommt. Wo der Weg möglich ist, soll das Recht ihn nicht schließen. So bleibt die Wirtschaft offen für Verbesserung.
         text: >
@@ -2676,8 +2676,8 @@ felder:
 
       Der Gegenpol ist „Das Gesetz sichert den fairen Rahmen“: Dort bindet das Recht, ohne zu bestimmen, und Arbeit und Boden bleiben außerhalb des Warenverkehrs.
     aspekte:
-      - schlagwort: Weisungsbefugnis
-        schlagsatz: Wer eine Arbeit hat, muss folgen.
+      - schlagwort: Gehorsam gegen Lohn
+        schlagsatz: Wer bezahlt wird, muss gehorchen.
         kurztext: >
           Hier gilt: Wer bei mir Arbeit hat, folgt meinen Anweisungen — fest oder befristet, und faktisch auch der Freiberufler, der nach Stunden abrechnet. Ich habe seine Arbeitskraft gekauft, also bestimme ich Art, Zeit und Ort. Das ist Handel unter Ungleichen: Er braucht das Einkommen, ich habe den Auftrag. Das Recht nennt es Weisungsbefugnis. Weil Arbeitskraft vom Menschen nicht zu trennen ist, wird er mitgekauft. Er arbeitet nicht für die Sache, sondern für den Anweisenden.
         text: >
@@ -2719,8 +2719,8 @@ felder:
             relevance: 0.4
             begruendung: "Die Regelung des Arbeitsrechts fällt dem selbständigen Staat auf demokratischer Basis zu, die Arbeitszeit unterliegt der Staatskörperschaft — Gegenbild zur Weisungsbefugnis dessen, der bezahlt."
         chunk_id: 54da0fa7-7ec0-4468-8fa7-2ec00af12393
-      - schlagwort: Bodenrente
-        schlagsatz: Haus, Wohnung, Grundstück sind Waren wie jede andere.
+      - schlagwort: Spekulation mit Boden
+        schlagsatz: Wer Boden besitzt, verdient an der Not derer, die wohnen müssen.
         kurztext: >
           Hier sagt der Eigentümer: Haus, Wohnung, Grundstück sind Waren wie jede andere. Was ich gebaut habe und was die Natur schon war, kaufe und verkaufe ich in einem Preis. Ich besitze, was ich nicht nutze — leer oder vermietet; entweder ich warte, bis der Preis steigt, oder ich kassiere, ohne etwas zu geben. Wer wohnen muss, zahlt, was ich verlange. Wer Geld hat, bekommt den Boden. Das Recht schützt mein Eigentum.
         text: >
@@ -2762,7 +2762,7 @@ felder:
             relevance: 0.78
             begruendung: "Beschreibt die Eigentendenz des volkswirtschaftlichen Prozesses, Bodenrente zu erzeugen und die Landwirtschaft teurer zu machen — stützt die Analyse der Bodenrente."
         chunk_id: 529207b2-054a-45cc-9395-84da4a6600d7
-      - schlagwort: Willkürpreis
+      - schlagwort: Machtpreis
         schlagsatz: Der Preis sagt, wer stärker ist — nicht, was aufgewendet wurde.
         kurztext: >
           Hier sagt der Anbieter: Der Preis ist, was ich durchsetze. Ich bin allein am Markt, oder wir sprechen uns ab, oder ich treibe den Kurs. Der Staat greift von der anderen Seite zu: Preisdeckel, Subventionen aus politischem Kalkül. Keiner weist aus, was aufgewendet wurde, keiner kann nachrechnen. Die Posten bedeuten nichts mehr; der Preis zeigt nicht, wo Hände fehlen, sondern wo Macht sitzt. Wer am Hebel sitzt, bestimmt, wer gedeiht.
@@ -2812,8 +2812,8 @@ felder:
             relevance: 0.6
             begruendung: "Zeigt, dass gerechte Preisbestimmung unmöglich ist, solange Produktionsmittel und Grund und Boden als Verfügungsmacht im Wirtschaftsleben wirken — Preis als Machtfrage."
         chunk_id: dc579699-6244-4718-b40e-22d504a508d6
-      - schlagwort: Papiermacht
-        schlagsatz: Papier verfügt — Können geht leer aus.
+      - schlagwort: Papiereigentum
+        schlagsatz: Wer Aktien hält, verfügt über Betriebe, die er nie geführt hat.
         kurztext: >
           Geld und Wertpapiere sind Verfügungsrechte — und werden zur Ware: Aktien, Optionen, Verbriefungen zirkulieren losgelöst von Fähigkeit und Produktion. Wer nie einen Betrieb geführt hat, verfügt über tausende; wer ihn führt, gehört zur Verfügungsmasse. Geld ist Papier, es kann kein Geld verdienen — was wächst, sind Ansprüche an fremde Arbeit. Der Zins ist das Urbild: Einkommen, weil Geld da war. Der Staat erklärt das Geld zum Zahlungsmittel, seine Deckung ist Macht.
         text: >
@@ -2856,7 +2856,7 @@ felder:
             begruendung: "Freies Verfügungsrecht über Produktionsmittel unter Rechts- und Machtverhältnissen — wer verfügt, ohne zu können; Können wird zur Verfügungsmasse."
         chunk_id: 8e8a7b93-6ed7-4bd5-a1a2-ed7edf8cba8a
       - schlagwort: Vorrechte
-        schlagsatz: Das Recht bevorzugt – und nennt es Rahmen.
+        schlagsatz: Subventionen und Zölle entscheiden, wer gewinnt – nicht die bessere Ware.
         kurztext: >
           Das Recht, das nur binden soll, bestimmt: Subventionen für die einen, Auflagen für die anderen, Vergaben, die vor der Ausschreibung entschieden sind. Der Vertrag ist nicht mehr leer, wenn das Recht ihn reicht — die Bedingungen stehen schon darin. Der Wettbewerb verlagert sich vom Erzeugnis auf den Einfluss. Zölle dienen als Waffe. Das Rechtsleben, das den fairen Rahmen sichern soll, wird selbst zum Markt — gehandelt wird der Rahmen.
         text: >
@@ -2912,8 +2912,8 @@ felder:
             relevance: 0.48
             begruendung: "Kritisiert die bestehende Einheit von Wirtschafts-, Rechts- und Geistesleben als Chaos – stützt die These, dass der Rechtsrahmen nicht neutral ist."
         chunk_id: 5bc1929b-7177-406e-8391-8d08122e2bdb
-      - schlagwort: Geheimnisschutz
-        schlagsatz: Patente, NDAs und andere Geheimnisse behindern die Entwicklung.
+      - schlagwort: Geschäftsgeheimnis
+        schlagsatz: Patente und Schweigeklauseln verschließen, was alle wissen müssten.
         kurztext: >
           Hier sage ich: Ich sage nur das Nötigste. Das Recht hilft mir: Patente sperren die Nutzung, Verschwiegenheitsklauseln binden Mitarbeiter, das Geschäftsgeheimnis ist geschützt. Wer wissen will, was in seinem Produkt steckt, steht vor einer Tür, die das Recht selbst verriegelt — bis auf einige wenige Ausnahmen. Verbraucherschutzgesetze gibt es, aber wenige. Was ich geheim halte, kann kein anderer weiterentwickeln. So behindert mein Vorsprungschutz die Entwicklung aller.
         text: >
@@ -2948,12 +2948,12 @@ felder:
             relevance: 0.7
             begruendung: "Das assoziative Prinzip ersetzt das Unüberschaubare durch etwas Durchsichtiges, von dem man lernen kann — Gegenbild zum Geheimnis, das die Entwicklung aller behindert."
         chunk_id: 067bf0f4-86ab-4d47-a9b3-1104a120560d
-      - schlagwort: Feststecken
-        schlagsatz: Konstruktiv helfen könntest du — der Weg führt über die Hierarchie.
+      - schlagwort: Warteschleife
+        schlagsatz: Die Lösung liegt in Reichweite, aber der Weg führt über die Hierarchie.
         kurztext: >
-          Hier stehe ich fest: Für meine Arbeit fehlt, was eine andere Stelle liefern soll — oder jemand anderes könnte meine Komponente brauchen, und ich könnte sie bauen. Statt einzureichen und mitzuhelfen wie in offener Gemeinschaft geht alles über Projekt oder Management: Feature ja oder nein, irgendwann. Solange kann ich nicht weiter. Das Recht erzwingt diese Hierarchie nicht, aber es öffnet den direkten Weg nicht — ich hänge in der Warteschleife.
+          Hier stehe ich fest: Für meine Arbeit fehlt, was eine andere Stelle liefern soll — oder jemand anderes könnte meine Komponente brauchen, und ich könnte sie bauen. Statt einzureichen und mitzuhelfen wie in offener Gemeinschaft geht alles über Projekt oder Management: ob sie die Funktion wollen, wann sie Zeit dafür haben, ob es in den Plan passt. Solange kann ich nicht weiter. Das Recht erzwingt diese Hierarchie nicht, aber es öffnet den direkten Weg nicht — ich hänge in der Warteschleife.
         text: >
-          Hier steht der, der abhängig ist: Jede größere Arbeit verbindet, was viele Stellen tun — und oft fehlt genau das, womit der Nächste weitermachen könnte. Manchmal sieht man auch umgekehrt, dass woanders etwas brachliegt, weil eine Komponente fehlt, die man selbst bauen könnte. In einer offenen Gemeinschaft hilft man oder reicht direkt ein, was fehlt. In der großen Firma fängt die Hierarchie das ab: Nicht direkt beisteuern, sondern dem Projekt oder dem Management sagen, was fehlt — und warten, ob sie das Feature wollen, wann sie Kapazität haben, ob es in die Roadmap passt. Bis dahin steht man still; zwei Abteilungen warten gegenseitig, obwohl die Lösung in Reichweite ist. Das Recht schreibt diese Warteschleife nicht vor, aber es schafft auch nicht die Wege, die Einbringung ermöglichen — es lässt zu, dass Zuständigkeiten den direkten Beitrag ersetzen. So bleibt Feststecken die Regel: nicht weil niemand könnte, sondern weil der Weg nicht offen ist.
+          Hier steht der, der abhängig ist: Jede größere Arbeit verbindet, was viele Stellen tun — und oft fehlt genau das, womit der Nächste weitermachen könnte. Manchmal sieht man auch umgekehrt, dass woanders etwas brachliegt, weil eine Komponente fehlt, die man selbst bauen könnte. In einer offenen Gemeinschaft hilft man oder reicht direkt ein, was fehlt. In der großen Firma fängt die Hierarchie das ab: Nicht direkt beisteuern, sondern dem Projekt oder dem Management sagen, was fehlt — und warten, ob sie die Funktion wollen, wann sie Zeit dafür haben, ob es in den Plan passt. Bis dahin steht man still; zwei Abteilungen warten gegenseitig, obwohl die Lösung in Reichweite ist. Das Recht schreibt diese Warteschleife nicht vor, aber es schafft auch nicht die Wege, die Einbringung ermöglichen — es lässt zu, dass Zuständigkeiten den direkten Beitrag ersetzen. So bleibt Feststecken die Regel: nicht weil niemand könnte, sondern weil der Weg nicht offen ist.
         references:
           - id: 1eaf0b7d-171e-4bc8-bfbc-b6b0ac4bc81f
             chunk_id: b2489e81-d235-5e17-8a6c-64ce6154fa8d
@@ -3005,7 +3005,7 @@ felder:
       Der Gegenpol ist „Die Wirtschaft kauft die Politik“: Dort wird aus dem Beitrag ein Druckmittel, und wer zahlt, bestimmt doch.
     aspekte:
       - schlagwort: Versorgung
-        schlagsatz: Das Recht erzeugt nichts — es braucht Versorgung. Persönliche Versorgung.
+        schlagsatz: Richter und Abgeordnete werden versorgt wie jeder Verbraucher – ohne Vorrecht.
         kurztext: >
           Das Wirtschaftsleben versorgt das Rechtsleben: Richter, Abgeordnete und Beamte erhalten Nahrung, Wohnung und Kleidung wie jeder andere Verbraucher. In den Assoziationen ist das Rechtsleben die Konsumentenseite: Es bestellt, die Wirtschaft liefert — ohne Vorrecht und ohne Weisung. Der Rechtsstaat wirtschaftet nicht selbst; die Versorgung kommt von außen und ist kein Geschäft. Mit ihr endet der Beitrag. So hält die Wirtschaft dem Recht den Rücken frei.
         text: >
@@ -3062,7 +3062,7 @@ felder:
             begruendung: "Kernpunkte, Kap. II, Abs. 21: Forderung nach völliger Trennung des Rechtsstaats vom Wirtschaftsgebiet — begründet, dass der Rechtsstaat nicht selbst wirtschaftet und seine Versorgung von außen kommt."
         chunk_id: 990b66f0-294e-48ab-81f9-0c4ff3261d88
       - schlagwort: Infrastruktur
-        schlagsatz: Das Recht entscheidet mithilfe des Geisteslebens, welche Infrastruktur gebraucht wird; die Wirtschaft liefert, was sie kann.
+        schlagsatz: Die Politik entscheidet, was gebaut wird – die Wirtschaft, wie.
         kurztext: >
           Die Wirtschaft baut und liefert, was das Rechtsleben und was alle brauchen: Sachmittel für Polizei, Justiz, Verwaltung und Verteidigung ebenso wie Straßen, Netze und Register. Sie liefert im Rahmen von Arbeitskraft, Material und Naturgrundlage und meldet ehrlich ihre Grenzen. Das Recht entscheidet mithilfe des Geisteslebens, ob und wofür gebaut wird; die Wirtschaft, wie es am besten geschieht. Der Auftrag ist ein Vertrag: Das Recht bestellt und bindet sich.
         text: >
@@ -3150,8 +3150,8 @@ felder:
             relevance: 0.35
             begruendung: Erläutert das Ineinanderwirken von wirtschaftlichem und staatlich-rechtlichem Verhältnis, das dem Bestellen des Rechts und Liefern der Wirtschaft zugrunde liegt.
         chunk_id: d4d4a1fc-1033-4308-a9e8-09cd91584858
-      - schlagwort: Unterhalt
-        schlagsatz: Wer nicht verdienen kann, hat Anspruch — das Recht setzt ihn fest, die Wirtschaft trägt ihn.
+      - schlagwort: Unterhaltsanspruch
+        schlagsatz: Wer nicht verdienen kann, wird über die Preise mitgetragen – die Höhe bestimmt das Recht.
         kurztext: >
           Alte Menschen, Arbeitsunfähige, Allein-Gebliebene und Kranke haben Anspruch auf Lebensunterhalt, so wie Kinder auf Schutz, Geborgenheit und Sicherheit. Seine Höhe setzt das Rechtsbewusstsein fest, nicht der Markt. Die Wirtschaft trägt ihn: Er ist in die Preise eingerechnet und fließt als Schenkungsgeld. Die Arbeitenden haben entsprechend weniger, doch dieses „Weniger“ tragen alle gleichmäßig. Niemand fällt heraus, nur weil er noch nicht oder gerade nicht oder nicht mehr leisten kann.
         text: >
@@ -3207,12 +3207,12 @@ felder:
             relevance: 0.6
             begruendung: "Kernpunkte, Kap. III, Abs. 45: Die Verwaltung des Rechts findet Verständnis für eine gerechte Güterverteilung; das „Mehr“ für den Familienvater fließt durch Einrichtungen aller drei Glieder — grenzt den Unterhalt der Angehörigen ab."
         chunk_id: 89927a94-e738-40bb-a20c-3e7b1a5ffee0
-      - schlagwort: Steuer
-        schlagsatz: Die Wirtschaft stellt sicher, dass jeder Steuern bezahlt.
+      - schlagwort: Ausgabensteuer
+        schlagsatz: Steuer zahlt jeder, wenn er ausgibt – nicht auf sein Einkommen.
         kurztext: >
-          Das Rechtsleben braucht Mittel aus dem Wirtschaftskreislauf. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt: Steuermarken werden online gekauft, das Geld fließt direkt an das Rechtsleben, und bei jedem Verkauf entwertet sie die vorgeschriebene Zahl an Marken. Sie verwaltet kein Steuergeld, und das Recht muss dafür nicht selbst in die Betriebe hineinregieren. Besteuert wird die Ausgabe, nicht das Einkommen. Bedarf und Verwendung bestimmt das Recht.
+          Das Rechtsleben braucht Mittel aus dem Wirtschaftskreislauf. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt: Steuermarken werden online gekauft, das Geld fließt direkt an das Rechtsleben. Wie viel Steuer auf ein Produkt entfällt, legt das Rechtsleben fest, auf Vorschlag der Assoziationen: Güter des Grundbedarfs gering, Entbehrliches höher. Bei jedem Verkauf werden entsprechend viele Marken entwertet. Die Steuermarke ist ein Umsetzungsvorschlag; Steiners Grundsatz ist die Ausgabensteuer aus dem Portemonnaie des Einzelnen. Die Wirtschaft verwaltet kein Steuergeld, und das Recht muss dafür nicht selbst in die Betriebe hineinregieren. Besteuert wird die Ausgabe, nicht das Einkommen. Bedarf und Verwendung bestimmt das Recht.
         text: >
-          Das Rechtsleben braucht Mittel, die aus dem Wirtschaftskreislauf kommen. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt — und zwar so, dass das Recht nicht selbst in die Betriebe hineinregieren muss. Steuermarken werden online gekauft, und das Geld fließt dabei direkt an das Rechtsleben. Bei jedem Verkauf entwertet die Wirtschaft die vorgeschriebene Zahl an Marken und sorgt so dafür, dass mit jedem Geschäft die Steuer tatsächlich entrichtet ist. Sie verwaltet kein Steuergeld. Besteuert wird, was wirklich wirtschaftet: wenn der Einzelne ausgibt und das Geld in den Prozess übergeht — auch wenn er es bei einer Bank anlegt, damit es dort für den wirtschaftlichen Prozess verwendet wird. Das ist eine Art von Ausgabe. Nicht besteuert wird die abstrakte Zeile im Konto, auf die eine Einkommensteuer zielt. Das ist die Ausgabensteuer: Sie fließt aus dem Portemonnaie des einzelnen Menschen, nicht aus Konsortien. So ist die Steuer Hingabe des Kreislaufs an die Allgemeinheit, kein Parasit an ihm. Welcher Steuerbedarf gilt und wofür die Mittel verwendet werden, regelt das Rechtsleben unter Gleichen. Wie viel Steuer welcher Wirtschaftszweig trägt, legen die Assoziationen der Wirtschaft fest. Die Wirtschaft stellt sicher, dass gezahlt wird; über die Verwendung entscheidet sie nicht.
+          Das Rechtsleben braucht Mittel, die aus dem Wirtschaftskreislauf kommen. Die Wirtschaft stellt sicher, dass jeder Steuern zahlt — und zwar so, dass das Recht nicht selbst in die Betriebe hineinregieren muss. Steuermarken werden online gekauft, und das Geld fließt dabei direkt an das Rechtsleben. Bei jedem Verkauf entwertet die Wirtschaft die vorgeschriebene Zahl an Marken und sorgt so dafür, dass mit jedem Geschäft die Steuer tatsächlich entrichtet ist. Sie verwaltet kein Steuergeld. Besteuert wird, was wirklich wirtschaftet: wenn der Einzelne ausgibt und das Geld in den Prozess übergeht — auch wenn er es bei einer Bank anlegt, damit es dort für den wirtschaftlichen Prozess verwendet wird. Das ist eine Art von Ausgabe. Nicht besteuert wird die abstrakte Zeile im Konto, auf die eine Einkommensteuer zielt. Das ist die Ausgabensteuer: Sie fließt aus dem Portemonnaie des einzelnen Menschen, nicht aus Konsortien. So ist die Steuer Hingabe des Kreislaufs an die Allgemeinheit, kein Parasit an ihm. Welcher Steuerbedarf gilt und wofür die Mittel verwendet werden, regelt das Rechtsleben unter Gleichen. Wie hoch die Steuer auf ein Produkt ist, beschließt das Rechtsleben auf Vorschlag der Assoziationen. Die Wirtschaft stellt sicher, dass gezahlt wird; über die Verwendung entscheidet sie nicht.
         references:
           - id: 5cd5e35d-22cf-4d44-8f8e-1174783c4385
             chunk_id: a8033d62-7220-51a7-ac29-b22c6298fe0a
@@ -3306,10 +3306,10 @@ felder:
             relevance: 0.8
             begruendung: "Steuern sind von einzelnen Menschen zu zahlen, nicht von juristischen Personen; eine Verbrauchssteuer ist nötig, denn Geld erlangt erst Bedeutung, wenn es ausgegeben wird — bestätigt die Ausgabensteuer aus dem Portemonnaie des Einzelnen."
         chunk_id: b68bb785-a81c-47f7-a2d5-c818193e1936
-      - schlagwort: Geldsystem
-        schlagsatz: Die Wirtschaft stellt allen ein Geldsystem zur Verfügung.
+      - schlagwort: Geld als Buchhaltung
+        schlagsatz: Geld steht für wirklich hergestellte Güter – die Wirtschaft verwaltet es, nicht der Staat.
         kurztext: >
-          Die Wirtschaft führt das Geldsystem als wandernde Buchhaltung ihrer Leistungen und bindet die Währung an Produktionsmittel und Naturgrundlage. Im Zentrum steht der richtige Preis: Wer etwas erzeugt, erhält so viel, bis er dasselbe wieder herstellen kann — nicht Lohn, sondern den Anteil am Preis, den er braucht. Es gibt Kaufgeld, Leihgeld und Schenkgeld. So erhält auch das Rechtsleben verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen.
+          Die Wirtschaft führt das Geldsystem als wandernde Buchhaltung ihrer Leistungen und bindet die Währung an Produktionsmittel und Naturgrundlage. Im Zentrum steht der richtige Preis: Wer etwas erzeugt, erhält so viel, bis er dasselbe wieder herstellen kann — nicht Lohn, sondern den Anteil am Preis, den er braucht. Es gibt Kaufgeld für den Verbrauch, Leihgeld für Unternehmungen und Schenkgeld für das freie Geistesleben. So erhält auch das Rechtsleben verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen.
         text: >
           Die Wirtschaft stellt allen ein Geldsystem zur Verfügung. Sie übernimmt die Verwaltung des Geldes, die heute beim Staat liegt, und führt es als wandernde Buchhaltung ihrer Leistungen. Sie bindet die Währung an das, was an brauchbaren Produktionsmitteln und an Naturgrundlage tatsächlich da ist, und gibt dem Geld damit festen Boden. So erhält auch das Rechtsleben ein verlässliches Geld, ohne selbst den Geldwert festlegen zu müssen. Im Zentrum dieses Geldsystems steht der Preis. Der richtige Preis entsteht nicht durch staatliche Festsetzung und nicht durch Spekulation, sondern in den Assoziationen aus dem lebendigen Zusammenspiel von Erzeugung und Bedarf. Wer etwas erzeugt, erhält dafür so viel, dass er seine Bedürfnisse befriedigen kann, bis er dasselbe Produkt wieder hergestellt hat. Nicht der Lohn für die Arbeit wird festgesetzt, sondern der Anteil am Preis, den er braucht. Geld berechtigt nur dazu, Waren zu bekommen — und das gilt erst, wenn die Waren wirklich hergestellt und geliefert sind. Dabei sind drei Arten von Geld zu unterscheiden, die qualitativ ganz verschieden sind: Kaufgeld für den Verbrauch, Leihgeld für Unternehmungen und Schenkgeld für das, was das freie Geistesleben braucht. Nur wenn das Geld so geführt wird und im Kreislauf mit Gütern verbunden bleibt — nicht als abstrakte Zeile im Konto —, dient es dem Rechtsleben und bleibt Sache der Wirtschaft, nicht des Staates.
         references:
@@ -3371,11 +3371,11 @@ felder:
             begruendung: "Zürich 25.10.1919, Abs. 88–89: Die Arbeit wird nicht bezahlt, sondern einem Rechtsverhältnis unterstellt; die Urzelle des Wirtschaftslebens: für das Erzeugte so viel erhalten, bis ein gleiches Produkt wieder hergestellt ist."
         chunk_id: 257a9b10-15f1-4d14-8f94-5c42a1630c06
       - schlagwort: Freistellung
-        schlagsatz: Menschen aus der Wirtschaft helfen dem Recht.
+        schlagsatz: Wer ein Amt übernimmt, behält Arbeitsplatz und Auskommen.
         kurztext: >
-          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird. Die Wirtschaft arbeitet so effizient, dass sie den Ausfall trägt; niemand verliert sein Auskommen, und es bleibt genug Zeit, sich zu informieren und mitzuentscheiden. So können Bürger mündig im Rechtsleben urteilen. Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen.
+          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird. Der Ausfall ist wie der Unterhalt in die Preise eingerechnet und wird von allen gleichmäßig getragen; niemand verliert sein Auskommen, und es bleibt genug Zeit, sich zu informieren und mitzuentscheiden. So können Bürger mündig im Rechtsleben urteilen. Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen.
         text: >
-          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird; die Wirtschaft arbeitet so effizient, dass sie den Ausfall trägt, ohne dass jemand sein Auskommen verliert. Sie richtet die Arbeit danach ein, dass genug Zeit bleibt, sich zu informieren, mitzuhelfen und mitzuentscheiden. Damit schafft sie die Voraussetzung, dass Bürger mündig im Rechtsleben urteilen können. Demokratie lebt nicht allein von Geld, sondern von Menschen, die ihre Zeit einbringen: Abgeordnete, Schöffen, Wahlhelfer, Bürger an Projekten für die Allgemeinheit. Deshalb gibt die Wirtschaft hier ihre knappste Ressource ab: Arbeitszeit. Sie trägt den Ausfall und hält den Arbeitsplatz offen — wer zurückkehrt, findet seinen Platz im Betrieb unverändert vor. Denn Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen können. Wie das Recht den Menschen aus dem Warenverkehr herausnimmt, gibt die Wirtschaft den Bürger frei: für die Zeit, in der er nicht Arbeitskraft ist, sondern Rechtsgenosse unter Gleichen.
+          Das Recht legt fest, dass und wie lange für Wahlen, Ämter, Schöffendienst und öffentliche Debatte freigestellt wird. Der Ausfall ist wie der Unterhalt in die Preise eingerechnet und wird von allen gleichmäßig getragen, ohne dass jemand sein Auskommen verliert. Die Wirtschaft richtet die Arbeit danach ein, dass genug Zeit bleibt, sich zu informieren, mitzuhelfen und mitzuentscheiden. Damit schafft sie die Voraussetzung, dass Bürger mündig im Rechtsleben urteilen können. Demokratie lebt nicht allein von Geld, sondern von Menschen, die ihre Zeit einbringen: Abgeordnete, Schöffen, Wahlhelfer, Bürger an Projekten für die Allgemeinheit. Deshalb gibt die Wirtschaft hier ihre knappste Ressource ab: Arbeitszeit. Sie trägt den Ausfall und hält den Arbeitsplatz offen — wer zurückkehrt, findet seinen Platz im Betrieb unverändert vor. Denn Gesetze, die jeder verstehen können muss, brauchen Menschen aus der Wirtschaft, die sie mitbeurteilen und ihre Regler einstellen können. Wie das Recht den Menschen aus dem Warenverkehr herausnimmt, gibt die Wirtschaft den Bürger frei: für die Zeit, in der er nicht Arbeitskraft ist, sondern Rechtsgenosse unter Gleichen.
         references:
           - id: 7f691485-74ee-40d0-8f47-a9ee8ad5d7e6
             chunk_id: 25a8f2b5-9cf0-5781-a40f-e672c42f311a
@@ -3420,12 +3420,12 @@ felder:
             relevance: 0.45
             begruendung: Spricht von rechtlichem Boden, auf dem Abhilfe geschaffen wird, wenn Arbeitskraft nicht geleistet werden kann — berührt Freistellung/Ausfall und rechtliche Traegerschaft.
         chunk_id: a8fbb636-b62e-4aa6-acad-056c49f5312e
-      - schlagwort: Enthaltung
+      - schlagwort: Zahlen ohne Bestimmen
         schlagsatz: Wer zahlt, bestimmt nicht.
         kurztext: >
           Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das Recht, in dem jeder mündige Mensch gleich zählt. Die Versuchung liegt in der Sache: Wer zahlt, will bestimmen. Erst diese Trennung macht alle anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt zum Deal.
         text: >
-          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das Recht, in dem jeder mündige Mensch gleich zählt. Diese Enthaltung ist der schwerste Beitrag der Wirtschaft, denn die Versuchung liegt in der Sache: Wer zahlt, will bestimmen. Das Recht zieht von außen die Grenze, dass Geld nur Waren kaufen kann; die Wirtschaft hält sie von innen ein, indem sie gibt, ohne mit der Gabe etwas zu erwarten. Erst diese Trennung von Zahlen und Bestimmen macht alle anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt zum Deal, ohne sie wird es zur Leine. Das Geld kann die Regeln nicht kaufen, nach denen es selbst gilt: Die Unbestechlichkeit des Rechts ist keine Frage des Charakters, sondern eine Frage der Ordnung.
+          Die Wirtschaft liefert Geld, Waren und Dienstleistungen an das Rechtsleben und hält sich aus seinen Entscheidungen heraus. Sie verzichtet auf Lobbyismus, Parteispenden und Gesetzentwürfe aus Branchenbüros. Gerade durch diese Zurückhaltung stärkt sie das Recht, in dem jeder mündige Mensch gleich zählt. Diese Enthaltung ist der bedeutsamste Beitrag der Wirtschaft, denn die Versuchung liegt in der Sache: Wer zahlt, will bestimmen. Das Recht zieht von außen die Grenze, dass Geld nur Waren kaufen kann; die Wirtschaft hält sie von innen ein, indem sie gibt, ohne mit der Gabe etwas zu erwarten. Erst diese Trennung von Zahlen und Bestimmen macht alle anderen Beiträge gesund. Mit ihr wird das Tragen zum Dienst statt zum Deal, ohne sie wird es zur Leine. Das Geld kann die Regeln nicht kaufen, nach denen es selbst gilt: Die Unbestechlichkeit des Rechts ist keine Frage des Charakters, sondern eine Frage der Ordnung.
         references:
           - id: c9e1cfc4-3896-485c-8ed0-7705dfc24bce
             chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
@@ -3493,8 +3493,8 @@ felder:
 
       Der Gegenpol ist „Die Wirtschaft trägt den Staat“: Dort zahlt die Wirtschaft und bestimmt nicht.
     aspekte:
-      - schlagwort: Ausnutzung
-        schlagsatz: Das Recht ist abhängig, die Wirtschaft stellt Forderungen.
+      - schlagwort: Standorterpressung
+        schlagsatz: Konzerne drohen mit Abwanderung und holen Steuergeschenke heraus.
         kurztext: >
           Konzerne prüfen, wo sie welche Bedingungen bekommen, und holen heraus, was sich herausholen lässt: Sonderregelungen, Steuerbefreiungen, niedrigere Standards. Gibt der Standort nicht nach, droht die Abwanderung. Die Abgabe, die den Rechtsstaat tragen soll, wird zum Druckmittel. Gemeinden unterbieten einander, Steueroasen bieten Briefkästen statt Standorte. Bezahlt wird das Entgegenkommen von denen, die nicht ausweichen können: Handwerk und Angestellte tragen, was die anderen sich ersparen. Das Fundament verhandelt über die Statik.
         text: >
@@ -3544,7 +3544,7 @@ felder:
             begruendung: Beschreibt die Dreigliederung, in der das Wirtschaftsleben klar an Rechtsleben und Naturordnung grenzt – Gegenbild zur Entgrenzung, in der Wirtschaft das Recht erpresst.
         chunk_id: 11be084d-b3b1-4da7-962e-6feb79acb68a
       - schlagwort: Privatjustiz
-        schlagsatz: Die Wirtschaft richtet sich selbst.
+        schlagsatz: Konzerne richten über sich selbst – vor eigenen Schiedsgerichten und nach eigenen AGB.
         kurztext: >
           Die Wirtschaft liefert sich selbst die Urteile. Private Tribunale entscheiden Streit; die Schiedsrichter bestimmt der Stärkere im Vertrag, und kein öffentliches Gericht prüft nach. Konzernklagen gegen Staaten treffen Gesetze, die die Rendite schmälern. Nutzungsbedingungen und AGBs gelten als Gesetz für Milliarden — ohne Einspruch, ohne öffentliche Verhandlung. Interne Compliance ermittelt und sanktioniert ohne Verfahren. So umgeht die Wirtschaft den Staat nicht, indem sie sein Recht bricht, sondern indem sie um es herumliefert.
         text: >
@@ -3594,7 +3594,7 @@ felder:
             begruendung: Verarmung des Wirtschaftslebens soll 'auf rechtlichem Boden' abgeholfen werden — verweist auf öffentlich-rechtliche statt privatwirtschaftliche Regelung als Gegenbild zur Selbstjustiz der Wirtschaft.
         chunk_id: 0094e3f0-4013-45fb-ad69-b79cd8c92f12
       - schlagwort: Schutzabbau
-        schlagsatz: Die Wirtschaft macht, was sie will, die Politik lässt sie.
+        schlagsatz: Schutzrechte werden gestrichen oder umgangen – im Namen der Wettbewerbsfähigkeit.
         kurztext: >
           Wirtschaftsakteure erzwingen die Abschaffung von Arbeits-, Umwelt- und Verbraucherschutz — im Namen der Wettbewerbsfähigkeit, in Wahrheit um Haftung zu umgehen. Gestrichen wird nicht das überflüssige Formular, sondern die Vorschrift, die den Schwächeren deckte. Was jedem zustand, weil er Mensch ist, soll sich rechnen. Neue Zähne werden nur noch zum kleinen Teil bezahlt. Leiser ist die andere Strategie: Arbeit über Apps umgeht das Arbeitsrecht, Scheinselbstständigkeit das Sozialrecht — man baut um den Schutz herum.
         text: >
@@ -3644,7 +3644,7 @@ felder:
             begruendung: Das Geistesleben als Regulator des Kapitals — Gegenentwurf dazu, dass Wirtschaftsmacht sich von der Pflicht befreit und Schutzvorschriften abgebaut werden.
         chunk_id: fda76469-6b38-4823-abc3-8d88b7134bab
       - schlagwort: Bestechung
-        schlagsatz: Geld und Vorteile sichern die Loyalität der Politik.
+        schlagsatz: Geld, Beziehungen und die Aussicht auf Posten machen Aufseher nachsichtig.
         kurztext: >
           Richter, Staatsanwälte, Aufsicht sollen Verstöße nicht verfolgen. Der grobe Weg ist die Bestechung, leiser die Drohung, am unauffälligsten die Beziehung. Am weitesten reicht die Drehtür: Der Aufseher von heute ist der Vorstand von morgen. Gesund trägt die Wirtschaft die Träger des Rechts und trägt ihnen nichts auf; hier sucht sich die Zahlung den Weg in die Hand, die urteilen soll. Ein gekaufter Richter richtet nicht mehr — er liefert.
         text: >
@@ -3679,8 +3679,8 @@ felder:
             relevance: 0.65
             begruendung: "Der Rechtsstaat steht dem Wirtschaftskreislauf als Konsumorganisation gegenüber — Gegenbild: Versorgung über Kassen und Besoldung, nicht der Umschlag in die Hand des Einzelnen."
         chunk_id: 4b46fa7b-e31f-4f01-9570-8d1b7c47487b
-      - schlagwort: Machtspiel
-        schlagsatz: Die Wirtschaft erpresst die Politik.
+      - schlagwort: Systemrelevanz
+        schlagsatz: Wer zu groß ist, wird gerettet statt bestraft.
         kurztext: >
           Ist der Staat auf Steuern oder Kredite großer Akteure angewiesen, fehlt ihm die Kraft, gegen sie vorzugehen. Die Bank, deren Zusammenbruch das Land erschüttert, wird gerettet statt bestraft. Der Ladendieb wird bestraft, der Bilanzfälscher bekommt eine Abfindung. Hinter der juristischen Person verschwindet die Verantwortung. Substanzlose Finanztitel machen „systemrelevant“, weil der Sturz alles mitreißt. Nichts zersetzt den Rechtssinn gründlicher als Geltung, die vor der Größe haltmacht.
         text: >
@@ -3736,8 +3736,8 @@ felder:
             relevance: 0.65
             begruendung: "Die einzige gesunde Währung ist die Summe der brauchbaren Produktionsmittel — Gegenbild zu Finanztiteln ohne Substanz, die Systemrelevanz erzwingen."
         chunk_id: 04f20cf8-c44c-41a0-a608-369dad625dac
-      - schlagwort: Sklaventum
-        schlagsatz: Der Mensch bleibt Arbeitskraft, kein Rechtsgenosse.
+      - schlagwort: Lohnsklaverei
+        schlagsatz: Der Markt bestimmt Arbeitszeit und Lohn – rechtlich frei, wirtschaftlich leibeigen.
         kurztext: >
           Die Wirtschaft entscheidet eigenmächtig, wer wo arbeitet, wie lange und zu welchem Preis — obwohl Maß und Art der Arbeit dem Rechtsleben zustehen. Gesund werden die Arbeitsverhältnisse vor der Produktion auf dem Boden des Rechts geregelt; hier vereinbart sie der Markt. Wer seine Arbeitskraft verkauft, verkauft sich. Steiner sah darin die Fortsetzung der alten Sklaverei und Leibeigenschaft — rechtlich frei und wirtschaftlich leibeigen.
         text: >
@@ -3794,11 +3794,11 @@ felder:
             begruendung: Kritisiert, dass Arbeit heute wie eine Ware bezahlt wird und fordert deren Herauslösung ins Rechtsleben — entspricht der Grundkrankheit 'rechtlich frei, wirtschaftlich leibeigen'.
         chunk_id: 52816c01-a185-4668-9f4f-038e7d3f13cb
       - schlagwort: Lobbykauf
-        schlagsatz: Wer zahlt, bestimmt.
+        schlagsatz: Wer zahlt, bestimmt – mit Spenden und fertigen Gesetzentwürfen.
         kurztext: >
           Wirtschaftsgruppen finanzieren Wahlkämpfe und setzen eigene Gesetzentwürfe durch. Die Wirtschaft gibt nicht mehr, ohne mit der Gabe etwas zu erwerben — sie investiert. Die Spende ist eine Anzahlung, der fertige Entwurf eine Bestellung, der Termin im Ministerium eine Abnahme. Wer zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon im Entwurf. Fällt die Trennung von Zahlen und Bestimmen, kippen alle anderen Beiträge mit. Ist die Ordnung selbst gekauft, hilft auch kein Charakter mehr.
         text: >
-          Wirtschaftliche Interessengruppen finanzieren Wahlkämpfe und setzen eigene Gesetzentwürfe durch — das Recht dient nicht mehr dem Gemeinwohl, sondern Einzelinteressen. Die Wirtschaft gibt nicht mehr, ohne mit der Gabe etwas zu erwerben — sie investiert. Die Wahlkampfspende ist keine Schenkung, sondern eine Anzahlung; der fertige Entwurf aus der Kanzlei keine Hilfestellung, sondern eine Bestellung; der Termin im Ministerium kein Gespräch, sondern eine Abnahme. So wird aus „Wer zahlt, bestimmt nicht" das Gegenteil: Wer zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon im Entwurf. Die Trennung von Zahlen und Bestimmen machte alle anderen Beiträge gesund; fällt sie, kippen sie alle mit: Die Versorgung wird zur Ausnutzung, die Infrastruktur zur Privatjustiz, der Unterhalt zum Schutzabbau, die Steuer zur Bestechung, das Geldsystem zum Machtspiel, die Freistellung zum Sklaventum. Die Unbestechlichkeit des Rechts war eine Frage der Ordnung, nicht des Charakters — ist die Ordnung selbst gekauft, hilft auch kein Charakter mehr.
+          Wirtschaftliche Interessengruppen finanzieren Wahlkämpfe und setzen eigene Gesetzentwürfe durch — das Recht dient nicht mehr dem Gemeinwohl, sondern Einzelinteressen. Die Wirtschaft gibt nicht mehr, ohne mit der Gabe etwas zu erwerben — sie investiert. Die Wahlkampfspende ist keine Schenkung, sondern eine Anzahlung; der fertige Entwurf aus der Kanzlei keine Hilfestellung, sondern eine Bestellung; der Termin im Ministerium kein Gespräch, sondern eine Abnahme. So wird aus „Wer zahlt, bestimmt nicht" das Gegenteil: Wer zahlt, bestimmt — nur leiser, früher und gründlicher, nämlich schon im Entwurf. Die anderen Beiträge der Wirtschaft an das Recht bleiben nur dann Beiträge, wenn der Zahlende die Entscheidung nicht mitbestimmt. Kauft er den Entwurf, bevor das Rechtsleben berät, bringt das Geld die Regel mit, nach der es selbst gelten soll. Ein unbestechlicher Beamter kann das nicht mehr geradebiegen: Die Entscheidung ist gefallen, bevor er sie prüft.
         references:
           - id: fc8007a8-ca0d-4c77-9d8f-6f92ba079c3a
             chunk_id: 3fb5da6d-9713-5698-8a3c-f5832f27612e
@@ -3870,7 +3870,7 @@ felder:
 
       Der Gegenpol ist „Das Geld kauft unser Denken“: Dort wird der Gast zum Hausherrn, und das Geld bestimmt Fragen und Antworten.
     aspekte:
-      - schlagwort: Unterhalt
+      - schlagwort: Versorgung der Geistesarbeiter
         schlagsatz: Wer lehrt, lernt, erfindet und spielt, muss essen.
         kurztext: >
           Lehrer, Forscherinnen, Künstler stellen kein Brot her — und leben doch davon. Wer im Geistesleben arbeitet, gehört als Verbraucher einer Wirtschaftskörperschaft an und erhält dort unmittelbar, was er braucht — nicht auf dem Umweg über die Steuer. Das ist kein Lohn, denn was der Geist hervorbringt, lässt sich nicht bestellen. Eine Gemeinschaft trägt ihre Geistesarbeiter, wie ein Bauer sein Saatgut beiseitelegt: Es fehlt am Tisch, aber ohne dieses Fehlen gibt es keine nächste Ernte.
@@ -3920,8 +3920,8 @@ felder:
             relevance: 0.7
             begruendung: Bestätigt, dass Angehörige des Geisteslebens als Teilnehmer am Wirtschaftsleben wirtschaftlich eingebunden sind und versorgt werden müssen.
         chunk_id: 38cf31a5-a992-4053-af87-75ee2b55fa0d
-      - schlagwort: Werk- und Wirkstätten
-        schlagsatz: Der Geist braucht Dach und Werkzeug.
+      - schlagwort: Räume für den Geist
+        schlagsatz: Die Wirtschaft baut Schule, Labor und Bühne – was darin geschieht, bestimmt der Geist.
         kurztext: >
           Denken kann man überall — Forschen braucht ein Labor, Lehren ein Schulhaus, Kunst eine Bühne. Die Wirtschaft baut und erhält diese Orte nach Ideen und Plänen aus dem Geistesleben. Das Wie des Bauens verantwortet sie aus eigener Sachkenntnis; was in den Räumen geschieht, bestimmt allein das Geistesleben. Kein Hörsaal trägt die Bedingung seines Stifters in sich. Die Wirtschaft gibt dem Geist eine Herberge — und betritt sie nur als Gast.
         text: >
@@ -3964,7 +3964,7 @@ felder:
             begruendung: Betont, dass das Geistesleben sich nur auf eigenem freien Boden entwickeln kann — bestätigt die Forderung, dass die Wirtschaft die Herberge gibt, aber den Raum dazwischen frei lässt.
         chunk_id: 78c02aba-0a69-406b-8f20-145f4e16a1b2
       - schlagwort: Verlässlichkeit
-        schlagsatz: Getragen wird in Jahren, nicht in Stunden.
+        schlagsatz: Versorgt wird auf Jahre – ohne jedes Jahr Ergebnisse zu verlangen.
         kurztext: >
           Geistige Arbeit lässt sich nicht in Stundenzettel pressen. Wie ein Geistesarbeiter seine Zeit einteilt, ist Sache des Geisteslebens. Die Wirtschaft sichert die Versorgung dauerhaft, ohne zu bewerten, ob dieses Jahr etwas hervorbringt. Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, hat keine Muße, sondern eine Frist. Findet über lange Zeit niemand mehr Zugang zu dem, was einer tut, muss er etwas anderes machen — das erkennt der Geist, nicht die Wirtschaft.
         text: >
@@ -4013,12 +4013,12 @@ felder:
             relevance: 0.62
             begruendung: Zeigt einen Betrieb, dessen Impulse nicht von wirtschaftlicher Gewalt, sondern vom Geistesleben kommen — erläutert die geforderte Trennung von Zeitdruck und geistiger Reifung.
         chunk_id: 781e5fb7-faef-49f1-b907-b6b73c8106ba
-      - schlagwort: Gabe
-        schlagsatz: Mit der Gabe endet der Anspruch.
+      - schlagwort: Schenkgeld
+        schlagsatz: Geschenktes Geld stellt keine Bedingungen.
         kurztext: >
-          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen: als Unterhalt, als freie Schenkung, mit der Menschen zeigen, was sie schätzen, und aus dem alternden Geld, das am Ende seiner Laufzeit nur noch geschenkt werden kann. Geld, das abläuft, stellt keine Bedingungen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit.
+          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen: als Versorgung der Geistesarbeiter (siehe dort), als freie Schenkung, mit der Menschen zeigen, was sie schätzen, und aus dem alternden Geld: Geld hat eine Laufzeit; junges Geld leiht man, altes kann man am Ende nur noch schenken. Geld, das abläuft, stellt keine Bedingungen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit.
         text: >
-          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen. Der erste ist der Unterhalt (siehe dort): Er sichert den Grund, wie beim Rechtsleben, und ist kein Lohn, denn was ein Lehrer gibt, lässt sich nicht bezahlen. Der zweite Weg ist die freie Schenkung aus dem, was einer zum Leben hat: Wer einen Lehrer, eine Ärztin, ein Werk schätzt, gibt von seinem Kaufgeld — Geld mit genügend Laufzeit, damit der Beschenkte frei darüber verfügen kann. Hier spricht die freie Wertschätzung: Niemand verkauft, niemand kauft, und doch erfährt der Geistesarbeiter unmittelbar, wem seine Arbeit Bedürfnis ist. Der dritte Weg liegt im Geld selbst. In einer gesunden Wirtschaft altert es: Junges Geld taugt zum Leihen und Unternehmen, altes verliert diese Kraft und kann am Ende nur noch geschenkt werden — gerade so, dass der Beschenkte noch damit kaufen kann. Was sich sonst in Grund und Boden staut, fließt so dem Geistesleben zu; die Assoziationen leiten es über und geben junges Geld neu aus. Geld, das abläuft, stellt keine Bedingungen: Mit der Gabe endet der Anspruch, weil nichts zurückbleibt, was fordern kann. Es braucht keinen Kapitalstock, der bewahrt wird, und keinen Stifter, dessen Wille auf ewig fortgilt. Auf allen drei Wegen ist das Geben wirtschaftliche Tat; wen und was es trägt, entscheidet das Geistesleben. Es prüft sich selbst: durch die freie Aufnahme derer, die lernen und sich anvertrauen, und durch das Urteil der Fachgenossen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Geistesleben und Schenkungsstrom nähren einander im Kreislauf: Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit — und mit ihr der Anlass zu geben. An diesem Puls lesen die Assoziationen die Gesundheit des Ganzen ab: Aus Zahlungsmittel wird Möglichkeit, und der Strom selbst wird zum Lebenszeichen.
+          Das Geistesleben lässt sich nicht nach Marktgesetzen organisieren; seine Finanzierung ist Schenkungsgeld. Es kommt auf drei Wegen. Der erste ist die Versorgung der Geistesarbeiter (siehe dort): Sie sichert den Grund, wie beim Rechtsleben, und ist kein Lohn, denn was ein Lehrer gibt, lässt sich nicht bezahlen. Der zweite Weg ist die freie Schenkung aus dem, was einer zum Leben hat: Wer einen Lehrer, eine Ärztin, ein Werk schätzt, gibt von seinem Kaufgeld — Geld mit genügend Laufzeit, damit der Beschenkte frei darüber verfügen kann. Hier spricht die freie Wertschätzung: Niemand verkauft, niemand kauft, und doch erfährt der Geistesarbeiter unmittelbar, wem seine Arbeit Bedürfnis ist. Der dritte Weg liegt im Geld selbst. In einer gesunden Wirtschaft altert es: Junges Geld taugt zum Leihen und Unternehmen, altes verliert diese Kraft und kann am Ende nur noch geschenkt werden — gerade so, dass der Beschenkte noch damit kaufen kann. Was sich sonst in Grund und Boden staut, fließt so dem Geistesleben zu; die Assoziationen leiten es über und geben junges Geld neu aus. Geld, das abläuft, stellt keine Bedingungen: Mit der Gabe endet der Anspruch, weil nichts zurückbleibt, was fordern kann. Es braucht keinen Kapitalstock, der bewahrt wird, und keinen Stifter, dessen Wille auf ewig fortgilt. Auf allen drei Wegen ist das Geben wirtschaftliche Tat; wen und was es trägt, entscheidet das Geistesleben. Es prüft sich selbst: durch die freie Aufnahme derer, die lernen und sich anvertrauen, und durch das Urteil der Fachgenossen. Wem niemand zuhört, den trägt auch das freieste Geistesleben nicht. Geistesleben und Schenkungsstrom nähren einander im Kreislauf: Wo freie Arbeit blüht, wird gern geschenkt; wo die Gaben versiegen, verkümmert die Arbeit — und mit ihr der Anlass zu geben. An diesem Puls lesen die Assoziationen die Gesundheit des Ganzen ab: Aus Zahlungsmittel wird Möglichkeit, und der Strom selbst wird zum Lebenszeichen.
         references:
           - id: a2d108f4-72e0-42ca-8f4c-f7bc81a21001
             chunk_id: 151042c4-34b6-5247-94c5-a274fa1c3372
@@ -4056,8 +4056,8 @@ felder:
             relevance: 0.75
             begruendung: Bestätigt, dass sich das Geistesleben nur auf völlig freiem Boden entwickeln kann – stützt die These der anspruchsfreien Gabe.
         chunk_id: 18f9e584-0e73-4702-9f0a-284c3df2888b
-      - schlagwort: Empfang
-        schlagsatz: Empfangen wird der Mensch — mit dem, was er mitbringt.
+      - schlagwort: Mitgebrachte Fähigkeiten
+        schlagsatz: Die Wirtschaft bestellt keine Menschen – sie empfängt, was sie mitbringen.
         kurztext: >
           Die Wirtschaft schreibt der Schule nicht vor, wen sie braucht — sie wartet, wer kommt. Was ein Mensch aus einem freien Geistesleben mitbringt, hat niemand bestellt; die Wirtschaft empfängt es und richtet sich danach ein. Wer etwas wirklich kann, findet Menschen, die genau das suchen. Linux hat niemand in Auftrag gegeben — heute läuft ein Großteil der Server darauf. Eine Wirtschaft, die empfängt, was sie nicht bestellt hat, bekommt ihre Zukunft geschenkt.
         text: >
@@ -4071,7 +4071,7 @@ felder:
             relevance: 0.95
             begruendung: "Mit jedem Menschen werden neue Kräfte aus unbekannten Tiefen geboren; wir haben zu warten, was sie ins Leben hineintragen, und dürfen es nicht durch bestehende Gesetze oder Organisationen tyrannisieren — Quelle des Steiner-Zitats und Kern des Aspekts."
         chunk_id: e1f9832a-037c-4d44-947a-11b0b2dddd18
-      - schlagwort: Begegnung
+      - schlagwort: Orte der Begegnung
         schlagsatz: Wer etwas kann und wer etwas braucht, finden einander.
         kurztext: >
           Wenn niemand von oben zuteilt, braucht es Orte, an denen Fähigkeit und Bedarf einander finden. Die Wirtschaft stellt sie bereit — nicht als Markt, sondern als Raum, Buffet, Kongress und Wettbewerb: Der Forscher findet den Betrieb, die Ärztin die Gemeinschaft, der Meister den Lernenden. Kein Gremium filtert, kein Antrag steht dazwischen. Die Wirtschaft hält den Raum offen; was darin geschieht, bestimmen die Begegnenden selbst. Zuordnung ohne Zuteilung.
@@ -4124,12 +4124,12 @@ felder:
 
       Der Gegenpol ist „Die Wirtschaft ermöglicht das Leben“: Dort endet mit der Gabe jeder Anspruch.
     aspekte:
-      - schlagwort: Überlastung
-        schlagsatz: Was niemand trägt, bricht unter allen zusammen.
+      - schlagwort: Unbezahlte Geistesarbeit
+        schlagsatz: Tausend Firmen bauen auf einer Software, die einer nachts unbezahlt pflegt.
         kurztext: >
-          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Maintainer, auf dessen Bibliothek tausend Firmen aufbauen, pflegt sie nachts, oft unbezahlt. „139 packages are looking for funding“: Das Bedürfnis ist sichtbar und folgenlos. Ein erschöpfter Programmierer, ein geduldiger Angreifer, am Ende eine Hintertür — ein Sozialproblem, das als Sicherheitsproblem auftritt. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Die Wirtschaft finanziert ihre eigene Zukunft nicht.
+          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Entwickler, der allein eine Programmbibliothek pflegt, auf der tausend Firmen aufbauen, tut das nachts, oft unbezahlt. „139 packages are looking for funding“: Das Bedürfnis ist sichtbar und folgenlos. Ein erschöpfter Programmierer, ein geduldiger Angreifer, am Ende eine Hintertür (so geschehen 2024 bei xz) — ein Sozialproblem, das als Sicherheitsproblem auftritt. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Die Wirtschaft finanziert ihre eigene Zukunft nicht.
         text: >
-          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Maintainer, der nachts die Bibliothek pflegt, auf der tausend Firmen aufbauen. Die Forscherin, die unbezahlt begutachtet, was andere veröffentlichen. Der Entwickler, der seit Jahren allein eine Software wartet, die auf Millionen Geräten läuft — ohne Vertrag, ohne Rückhalt, ohne dass ihn jemand kennt. Sechzig Prozent der Maintainer arbeiten nach eigener Angabe unbezahlt. Bei jedem Build meldet die Paketverwaltung etwas wie „139 packages are looking for funding“ — das Bedürfnis ist perfekt sichtbar, automatisch erhoben, und folgenlos; man kann die Meldung abschalten. In einer gesunden Wirtschaft erhält der Geistesarbeiter das Notwendige, damit er tun kann, was sonst niemand tut. Hier erhält er nichts — und verbrennt. Was übrig bleibt, ist die Angriffsfläche: Ein erschöpfter Programmierer, ein geduldiger Angreifer, der sich über Jahre als Nachfolger aufbaut, und am Ende eine Hintertür in einer Software, die auf einem Großteil der Server der Welt läuft — zufällig entdeckt, kurz bevor sie sich verbreitete. Das war kein Sicherheitsproblem, das sich sozial auswirkte — es war ein Sozialproblem, das sich als Sicherheitsproblem zeigte. Es fehlt nicht an Mitteln, es fehlt an der Form, in der sie ankommen: Auch wo großzügig gegeben wird, geschieht es nach dem Schock, nach der Pandemie, nach dem Einbruch — nie vor ihm. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Selbst das Copyleft, das Urheberrecht gegen sich selbst wendet, schützt den Text vor Einschließung, nicht den Menschen vor Erschöpfung. Weitergabe ja, Lebensunterhalt nein. Am Ende finanziert die Wirtschaft ihre eigene Zukunft nicht — und merkt es erst, wenn sie zusammenbricht.
+          Die Wirtschaft lebt von geistiger Arbeit und versorgt sie nicht. Der Entwickler, der allein eine Programmbibliothek pflegt, auf der tausend Firmen aufbauen, tut das nachts. Die Forscherin, die unbezahlt begutachtet, was andere veröffentlichen. Der Entwickler, der seit Jahren allein eine Software wartet, die auf Millionen Geräten läuft — ohne Vertrag, ohne Rückhalt, ohne dass ihn jemand kennt. Sechzig Prozent der Entwickler, die solche Bibliotheken pflegen, arbeiten nach eigener Angabe unbezahlt. Bei jedem Build meldet die Paketverwaltung etwas wie „139 packages are looking for funding“ — das Bedürfnis ist perfekt sichtbar, automatisch erhoben, und folgenlos; man kann die Meldung abschalten. In einer gesunden Wirtschaft erhält der Geistesarbeiter das Notwendige, damit er tun kann, was sonst niemand tut. Hier erhält er nichts — und verbrennt. Was übrig bleibt, ist die Angriffsfläche. 2014 lag in OpenSSL der Fehler Heartbleed offen: Eine Bibliothek, die ein kleiner Kreis kaum bezahlt pflegte, und das Geld kam erst nach dem Schreck. 2024 baute sich bei xz ein geduldiger Angreifer über Jahre als Nachfolger des erschöpften Entwicklers auf; am Ende lag eine Hintertür in einer Bibliothek, die auf einem Großteil der Server der Welt läuft — zufällig entdeckt, kurz bevor sie sich verbreitete. Das war kein Sicherheitsproblem, das sich sozial auswirkte — es war ein Sozialproblem, das sich als Sicherheitsproblem zeigte. Es fehlt nicht an Mitteln, es fehlt an der Form, in der sie ankommen: Auch wo großzügig gegeben wird, geschieht es nach dem Schock, nach der Pandemie, nach dem Einbruch — nie vor ihm. Die Wirtschaft gibt nach der Katastrophe, nicht wenn es gebraucht wird. Selbst das Copyleft, das Urheberrecht gegen sich selbst wendet, schützt den Text vor Einschließung, nicht den Menschen vor Erschöpfung. Weitergabe ja, Lebensunterhalt nein. Am Ende finanziert die Wirtschaft ihre eigene Zukunft nicht — und merkt es erst, wenn sie zusammenbricht.
         references:
           - id: 77599b6c-bad5-4b3d-875c-b9e4ccefb19f
             chunk_id: 2b1b0271-e70e-5237-9c81-bafc693906a5
@@ -4146,8 +4146,8 @@ felder:
             relevance: 0.8
             begruendung: "Überschüsse, die nicht an die geistigen Institutionen geschenkt werden, stauen sich in Grund und Boden; diese Schenkung muss da sein — erläutert, dass es nicht an Mitteln fehlt, sondern an der Form, in der sie ankommen."
         chunk_id: 226e679c-f7f2-4152-ad76-5dc7080a7a28
-      - schlagwort: Betriebsgeheimnis
-        schlagsatz: Das Dach wird zum Deckel.
+      - schlagwort: Verschlossenes Wissen
+        schlagsatz: Was im Labor entsteht, verschwindet im Geschäftsgeheimnis.
         kurztext: >
           Unternehmen entziehen Wissen der öffentlichen Prüfung, obwohl sie in Leben und Denken Dritter eingreifen: Chemikalien, Algorithmen, Wirkungsdaten. Das Patent zeigt wenigstens den Zaun; das Geschäftsgeheimnis hält den Geist in der Dunkelkammer. Steiner nannte die Technik einen durchsichtigen Kristall; proprietäre Software erzeugt die Undurchsichtigkeit neu. Gesund betritt die Wirtschaft die Orte des Geistes als Gast; hier wird sie zum Hausherrn und schließt ab. Was niemand prüfen kann, ist keine Erkenntnis, sondern Behauptung mit Marktzugang.
         text: >
@@ -4182,7 +4182,7 @@ felder:
             relevance: 0.5
             begruendung: Kritik an fehlender gesunder Leitung aus Menschenköpfen – verweist auf die Undurchsichtigkeit wirtschaftlich dominierter Wissensordnung.
         chunk_id: fbf91c2b-5909-4b51-9bcc-4559b7605b32
-      - schlagwort: Kurzsichtigkeit
+      - schlagwort: Quartalsdenken
         schlagsatz: Gerechnet wird in Quartalen, nicht in Jahren.
         kurztext: >
           Verlage, Labels, Plattformen entscheiden nach Rendite, was öffentlich sichtbar wird. Das Werturteil über ein Werk fällt in der Kalkulation, nicht in der Begegnung. Gesund zeigt sich Fruchtbarkeit in der freien Aufnahme; hier bewertet die Wirtschaft nach jedem Quartal. Was wie Stillstand aussieht, kann Reifung sein; die Kalkulation streicht beides. Wer nicht weiß, ob er im nächsten Jahr noch arbeiten kann, denkt nicht über die Förderperiode hinaus. Gedanken, die länger brauchen, denkt niemand mehr.
@@ -4225,8 +4225,8 @@ felder:
             relevance: 0.4
             begruendung: Skizziert einen freien Geistesorganismus, in dem Kapitalkreislauf anders wirkt — Gegenbild zur kurzfristigen wirtschaftlichen Bewertung geistiger Arbeit.
         chunk_id: 74747968-364c-48b9-8d21-fe50e34a34dd
-      - schlagwort: Preisschild
-        schlagsatz: Aus der Gabe wird Kauf und Kredit.
+      - schlagwort: Gebühr und Kredit
+        schlagsatz: Bildung kostet Gebühr, Wissen Lizenz – und das Studium beginnt mit Schulden.
         kurztext: >
           Das Geistesleben lebt von Schenkung; hier muss es verkaufen und borgen. Was sich nicht bezahlen lässt, bekommt einen Preis: der Unterricht die Gebühr, das Wissen die Lizenz, die Forschung die Bezahlschranke — die Bibliothek kauft die Arbeit ihrer eigenen Institute zurück. Kaufen braucht Knappheit, also wird verknappt, was sich beim Teilen vermehrt. Geld, das nicht altert, wird nicht Geschenk, sondern Kredit: Wer mit Schulden studiert, wählt das Fach, das sie tilgt. Aus Möglichkeit wird Zahlungspflicht.
         text: >
@@ -4269,7 +4269,7 @@ felder:
             begruendung: Zeigt das Schuldner-Gläubiger-Verhältnis zwischen Geld und Geist – die Struktur, die aus der Gabe eine Rechnung macht.
         chunk_id: 54d723fc-2aa5-49ea-9548-2b1cdae87be4
       - schlagwort: Humankapital
-        schlagsatz: Bestellt wird der Mensch — passend zur Stelle.
+        schlagsatz: Die Schule liefert, was der Arbeitsmarkt bestellt.
         kurztext: >
           Die Wirtschaft sagt der Schule, wen sie braucht. Bildung heißt Beschäftigungsfähigkeit, der Mensch Humankapital: ein Bestand, in den investiert wird. Lehrpläne folgen dem Arbeitsmarkt; PISA kommt von einer Wirtschaftsorganisation. Gefragt wird, was der Mensch für die bestehende Ordnung können muss — nicht, was in ihm veranlagt ist. Aus der Anlage im Menschen wird eine Anlage in den Menschen. Die Wirtschaft bekommt genau die Menschen, die sie bestellt hat, und keinen, der mehr mitbringt.
         text: >
@@ -4290,7 +4290,7 @@ felder:
             relevance: 0.85
             begruendung: "Wir haben zu warten, was die neuen Kräfte ins Leben hineintragen, und dürfen sie nicht durch bestehende Gesetze oder Organisationen tyrannisieren — Gegenbild zur Schule, die nach Bestellung liefert."
         chunk_id: 8ee29c24-7d23-46f0-9031-48b09ad85a12
-      - schlagwort: Lenkung
+      - schlagwort: Fördergremien
         schlagsatz: Wer das Geld verwaltet, lenkt den Geist.
         kurztext: >
           Stiftungsräte, Fördergremien, Vergabestellen entscheiden über geistige Arbeit, in der sie selbst nicht stehen, nach Antragsprosa, Wirkungsindikatoren, strategischer Passung. Gesund entscheidet, wer die Sache kennt, weil er sie betreibt, und wer sie frei aufnimmt. In einer Stiftung entscheidet, wer das Geld kennt, weil er es verwaltet. Der Kapitalstock muss in der Regel erhalten bleiben; ausgeschüttet werden nur die Erträge. Die Aufsicht prüft nicht, ob gut gefördert wird — sie prüft, ob das Geld noch da ist.
@@ -4340,12 +4340,12 @@ felder:
             relevance: 0.66
             begruendung: Behandelt Schenkung als volkswirtschaftlich bedeutsamen Vorgang und stellt sie als eigenständige Funktion dar — Gegenbild zur stiftungsrechtlichen Unterordnung der Schenkung unter den Kapitalerhalt.
         chunk_id: 1a673902-9034-4d64-9006-97e50cb16803
-      - schlagwort: Berechnung
+      - schlagwort: Der Mensch als Produkt
         schlagsatz: Gerechnet wird mit dem Menschen, nicht für ihn.
         kurztext: >
           Inhalte richten sich nach Quote und Werbeumsatz. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird. Der Mensch ist nicht mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird: nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. Wo die Wirtschaft dem Geist gibt, zeigt sich Brüderlichkeit am reinsten; wo sie ihn zur Ware macht, ihr Fehlen am schärfsten.
         text: >
-          Journalistische Inhalte richten sich nach Quote und Werbeumsatz statt nach Aufklärungswert, bis hin zur Plattform, deren Algorithmus allein nach Werbeertrag sortiert. „If you are not paying for it, you're not the customer; you're the product being sold“, schrieb 2010 ein Nutzer namens blue_beetle. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird — die Öffentlichkeit wird zur Reichweitenware. Damit ist die tiefste Schicht getroffen: Der Mensch ist nicht mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird. Er ist nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. Und wie die Brüderlichkeit in einer gesunden Wirtschaft das Fundament ist, ohne das keine Struktur trägt, ist ihr Bruch hier das Fundament von Krankheiten: Die Überlastung lässt ihn allein, die Kurzsichtigkeit übersieht ihn, die Lenkung verfügt über ihn, das Preisschild kassiert ihn, das Humankapital bestellt ihn, das Betriebsgeheimnis verbirgt ihn. Wer rechnet, sieht keinen Bruder — er sieht einen Posten. Am reinsten zeigt sich Brüderlichkeit dort, wo die Wirtschaft dem Geist gibt, der nichts tauschen kann; am schärfsten zeigt sich ihr Fehlen dort, wo genau dieser zur Ware gemacht wird.
+          Journalistische Inhalte richten sich nach Quote und Werbeumsatz statt nach Aufklärungswert, bis hin zur Plattform, deren Algorithmus allein nach Werbeertrag sortiert. „If you are not paying for it, you're not the customer; you're the product being sold“, schrieb 2010 ein Nutzer namens blue_beetle. Wer die Anzeigen bezahlt, bestimmt, was gesehen wird — die Öffentlichkeit wird zur Reichweitenware. Damit ist die tiefste Schicht getroffen: Der Mensch ist nicht mehr der, für den gearbeitet wird, sondern das, womit gerechnet wird. Er ist nicht Leser, sondern Zielgruppe; nicht Gegenüber, sondern Verweildauer. Verkauft wird nicht ihm etwas — verkauft wird er. In einer gesunden Wirtschaft arbeitet man füreinander, und darauf ruhen die übrigen Einrichtungen. Fehlt das, zeigen die anderen Schäden dieses Feldes dieselbe Verkehrung. Die Geistesarbeit bleibt unbezahlt, und der Einzelne bleibt allein damit. Das Quartalsdenken richtet sich nach der nächsten Zahl und sieht ihn dabei nicht. Fördergremien entscheiden, welche Arbeit überhaupt entstehen darf. Gebühr und Kredit verlangen die Zahlung, bevor er etwas empfangen kann. Als Humankapital wird er bestellt wie ein Einsatz. Verschlossenes Wissen hält ihm vor, was er zum eigenen Urteil bräuchte. Wer rechnet, sieht keinen Bruder — er sieht einen Posten. Am reinsten zeigt sich Brüderlichkeit dort, wo die Wirtschaft dem Geist gibt, der nichts tauschen kann; am schärfsten zeigt sich ihr Fehlen dort, wo genau dieser zur Ware gemacht wird.
         references:
           - id: f56e9592-bd1c-4472-a239-e0046c14c7c4
             chunk_id: 5650b2a3-3ec6-5def-9408-19617c4cddac
