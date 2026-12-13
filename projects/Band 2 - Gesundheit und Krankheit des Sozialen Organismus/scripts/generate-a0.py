@@ -13,9 +13,11 @@ dem Freiraum unter der Krankheit entspricht.
 import argparse
 import base64
 import importlib.util
+import json
 import math
 import os
 import re
+import shutil
 import struct
 import subprocess
 import xml.sax.saxutils as xml
@@ -72,20 +74,31 @@ HAUPTSATZ_AUTHOR_SCALE = 0.72  # Namenszeile etwas kleiner als das Zitat
 HAUPTSATZ_X_RIGHT_FRAC = 0.01  # bisschen rechts der Mitte der zwei Anker-Überschriften
 HAUPTSATZ_X_LEFT_LETTERS = 2   # zwei Buchstabenbreiten nach links
 
-# Philo-Avatar im unteren Freifeld (Gelb/Blau-Grenze, etwas rechts)
+# Philo-Zeile im unteren Freifeld: Intro | Avatar | QR, darunter Cover-Leiste
 AVATAR_SRC = os.path.join(_DIR, "..", "..", "assets", "avatar.png")
 AVATAR_HREF = "avatar.png"
 AVATAR_CAPTION = "Philo von Freisinn"
-AVATAR_TRI_FRAC = 2.0 / 3.0
-AVATAR_X_FRAC = 0.625  # Mitte auf der Gelb–Blau-Grenze
+AVATAR_TRI_FRAC = 0.42  # kleiner, damit Intro + QR in eine Zeile passen
+AVATAR_X_FRAC = 0.62
 QR_SRC = os.path.join(SG_ASSETS, "qr-github.svg")
 QR_HREF = "qr-github.svg"
 QR_URL = (
-    "https://github.com/cypherpunk-academy/philo-von-freisinn/tree/main/"
-    "projects/Band%202%20-%20Gesundheit%20und%20Krankheit%20des%20Sozialen%20Organismus/"
-    "assets/soziale-gesundheit"
+    "https://cypherpunk-academy.github.io/philo-von-freisinn/soziale-gesundheit/"
 )
-QR_SIZE = 300.0  # 3 cm; 1 SVG-Einheit = 0.1 mm
+QR_SIZE = 260.0
+PAGES_DIR = os.path.join(_ASSISTANT, "docs", "soziale-gesundheit")
+MCP_URL = "https://api.ragxxx.com/mcp"
+MANIFEST_PATH = os.path.join(_ASSISTANT, "assistant-manifest.yaml")
+COVERS_DIR = os.path.normpath(
+    os.path.join(_ASSISTANT, "..", "..", "assets", "covers"))
+COVER_ASPECT = 2.0 / 3.0  # Breite / Höhe (800×1200)
+COVER_H = 495.0  # 450 × 1,1
+COVER_GAP_FRAC = 0.495  # 0,55 × 0,9 (10 % näher)
+COVER_DX_H = 1.0  # eine Coverhöhe nach rechts
+COVER_DY_H = 0.5  # eine halbe Coverhöhe nach unten
+COVER_ROW_GAP = 70.0  # Abstand Philo-Zeile → Cover
+COVER_ALIGN_SATZ = "Wer etwas kann und wer etwas braucht"
+INTRO_FONT_SCALE = 0.38  # relativ zu HAUPTSATZ_FONT
 _DE_MONTHS = {
     1: "Jan.", 2: "Feb.", 3: "März", 4: "Apr.", 5: "Mai", 6: "Juni",
     7: "Juli", 8: "Aug.", 9: "Sep.", 10: "Okt.", 11: "Nov.", 12: "Dez.",
@@ -109,6 +122,131 @@ GROUPS = [
     ("dm-01g", "right", "ges", "Geist \u2192 Recht"),
     ("dm-02g", "right", "ges", "Geist \u2192 Wirtschaft"),
 ]
+
+DIRECTION_SLUG = {
+    1: "geist-recht",
+    2: "geist-wirtschaft",
+    3: "recht-geist",
+    4: "recht-wirtschaft",
+    5: "wirtschaft-recht",
+    6: "wirtschaft-geist",
+}
+FILE_BASENAME = {
+    "de": "gesundheit-und-krankheit-des-sozialen-organismus",
+    "en": "health-and-sickness-of-social-life",
+    "es": "salud-y-enfermedad-de-la-convivencia-social",
+}
+_SLUG_UMLAUT = str.maketrans({
+    "ä": "ae", "ö": "oe", "ü": "ue",
+    "Ä": "ae", "Ö": "oe", "Ü": "ue",
+    "ß": "ss",
+})
+
+
+def slugify(text):
+    s = (text or "").translate(_SLUG_UMLAUT).lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-") or "aspekt"
+
+
+def parse_yaml_id(yaml_id):
+    m = re.fullmatch(r"dm-(\d+)([gk])", yaml_id)
+    if not m:
+        raise SystemExit(f"yaml_id unlesbar: {yaml_id}")
+    feld = int(m.group(1))
+    health = "gesund" if m.group(2) == "g" else "krank"
+    slug = DIRECTION_SLUG.get(feld)
+    if not slug:
+        raise SystemExit(f"kein Richtungs-Slug fuer Feld {feld}")
+    return health, feld, slug
+
+
+def lighten_hex(color, mix=0.72):
+    h = color.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    r = round(r + (255 - r) * mix)
+    g = round(g + (255 - g) * mix)
+    b = round(b + (255 - b) * mix)
+    return "#{:02x}{:02x}{:02x}".format(r, g, b)
+
+
+def web_font_face_svg():
+    href = "fonts/SpecialElite-Regular.ttf"
+    return (
+        "  <defs>\n"
+        "    <style type=\"text/css\"><![CDATA[\n"
+        f"      @font-face {{\n"
+        f"        font-family: '{A2.FONT_DERIVED}';\n"
+        f"        src: url('{href}') format('truetype');\n"
+        f"      }}\n"
+        "    ]]></style>\n"
+        "  </defs>"
+    )
+
+
+def qr_caption_svg(x, y, size, pad):
+    label = t("interaktiv", context="qr.caption")
+    font = max(28.0, size * 0.16)
+    cx = x + size / 2.0
+    ty = y - pad - font * 0.35
+    return (
+        f'    <text x="{cx:.2f}" y="{ty:.2f}" '
+        f'font-family="{A2.FONT_DERIVED}" font-size="{font:.2f}" '
+        f'fill="{TXT_COLOR}" text-anchor="middle" '
+        f'dominant-baseline="central">{xml.escape(label)}</text>'
+    )
+
+
+def draw_qr(x, y, size, href=None):
+    href = href or QR_HREF
+    pad = size * 0.06
+    return "\n".join([
+        '  <g id="poster-qr">',
+        qr_caption_svg(x, y, size, pad),
+        f'    <rect x="{x - pad:.2f}" y="{y - pad:.2f}" '
+        f'width="{size + 2 * pad:.2f}" height="{size + 2 * pad:.2f}" '
+        f'rx="{pad:.2f}" fill="#ffffff"/>',
+        f'    <image href="{href}" '
+        f'x="{x:.2f}" y="{y:.2f}" '
+        f'width="{size:.2f}" height="{size:.2f}" '
+        f'preserveAspectRatio="xMidYMid meet"/>',
+        "  </g>",
+    ])
+
+
+def write_qr_svg(path, url):
+    """QR als SVG. Ohne segno bleibt die vorhandene Datei."""
+    try:
+        import segno
+    except ImportError:
+        if not os.path.isfile(path):
+            raise SystemExit("QR fehlt und segno ist nicht installiert")
+        print("QR  segno fehlt, vorhandene Datei bleibt")
+        return
+    qr = segno.make(url, error="m")
+    qr.save(path, kind="svg", scale=8, dark="#2b2b2b", light=None,
+            xmldecl=True)
+
+
+def draw_aspect_group(fi, font, lh):
+    yaml_id = fi["yaml_id"]
+    idx = fi["aspect_index"]
+    db = fi.get("draw_block", fi["block"])
+    hit = (
+        f'    <rect class="hit" x="{fi["x"]:.2f}" y="{fi["y"]:.2f}" '
+        f'width="{fi["w"]:.2f}" height="{fi["h"]:.2f}" '
+        f'fill="none"/>'
+    )
+    body = draw_aspect_bare(
+        fi["x"], fi["y"], fi["w"], font, lh, db,
+        title_body_gap=FAN_TITLE_BODY_GAP,
+        keyword=db.get("keyword"))
+    return (
+        f'  <g id="aspect-{yaml_id}-{idx}" class="aspect" '
+        f'data-fan="{yaml_id}" data-index="{idx}">\n'
+        f"{hit}\n{body}\n  </g>"
+    )
+
 
 
 def _a2_module():
@@ -158,6 +296,7 @@ def _asset_dirs():
         SG_ASSETS,
         os.path.join(_DIR, "assets", "fonts"),
         os.path.normpath(os.path.join(_DIR, "..", "..", "assets")),
+        COVERS_DIR,
     )
 
 
@@ -335,21 +474,62 @@ def git_version_meta():
 
 
 PHILO_INTRO_BODY = (
-    "Hallo, ich bin Philo, ein KI-Assistent und ein großer Fan der Bücher "
-    "»Die Philosophie der Freiheit« und »Die Kernpunkte der sozialen Frage« "
-    "und des damit Verbundenen. Diese Übersicht ist Teil meiner Wissensbasis, "
-    "auf der ich Fragen zum Thema Dreigliederung des sozialen Organismus, "
-    "zur Open Source-Kultur und zur Gesellschaft allgemein beantworte. "
+    "Philo von Freisinn ist ein KI-Assistent, der innerhalb von KI-Chats wie "
+    "Claude, Grok und Kimi läuft. Er ist spezialisiert auf die philosophischen "
+    "Schriften von Rudolf Steiner, auf seiner Dreigliederungsidee und das erste "
+    "praktische Lebendigwerden dieser Idee in der Open-Source-Kultur, Free "
+    "Software und den Cypherpunks. Folgende {n_primary} Bücher Steiners stehen "
+    "im Zentrum. Weitere {n_secondary} Bücher, Vorträge und weitere Inhalte zu "
+    "den Kernthemen sind im KI-Korpus vorhanden. Kopiere hier {mcp_url} die "
+    "Adresse und füge sie in deinen KI-Chat als Plugin oder Konnektor ein."
 )
-PHILO_INTRO_CURATOR = "Kurator ist Michael Schmidt (m@michaelschmidt.berlin). "
-PHILO_INTRO_VERSION = "Diese Version findest du über den QR-Code; sie ist vom {date}."
 
 
-def philo_intro_text(date):
+def _manifest_list(name):
+    """Einfache YAML-Liste unter einem Schlüssel lesen (ohne PyYAML)."""
+    with open(MANIFEST_PATH, encoding="utf-8") as f:
+        src = f.read()
+    m = re.search(rf"(?m)^{re.escape(name)}:\s*\n((?:^[ \t]+- .+\n(?:^[ \t]+.+\n)*)*)",
+                  src)
+    if not m:
+        return []
+    return re.findall(r"^[ \t]+- (.+)$", m.group(1), re.M)
+
+
+def corpus_counts():
+    """Primärbücher und übrige Korpus-Texte aus dem Assistant-Manifest."""
+    primary = _manifest_list("primary-books")
+    secondary = _manifest_list("secondary-books") + _manifest_list(
+        "secondary-lectures")
+    return len(primary), len(secondary), primary
+
+
+def primary_cover_files(book_dirs):
+    """Cover-JPGs der Primärbücher in Manifest-Reihenfolge."""
+    covers = []
+    books_root = os.path.join(_ASSISTANT, "..", "..", "books")
+    books_root = os.path.normpath(books_root)
+    for book_dir in book_dirs:
+        mf = os.path.join(books_root, book_dir, "book-manifest.yaml")
+        if not os.path.isfile(mf):
+            raise SystemExit(f"book-manifest fehlt: {mf}")
+        with open(mf, encoding="utf-8") as f:
+            text = f.read()
+        mid = re.search(r"(?m)^book-id:\s*([0-9a-fA-F-]{36})\s*$", text)
+        if not mid:
+            raise SystemExit(f"book-id fehlt in {mf}")
+        uuid = mid.group(1)
+        path = os.path.join(COVERS_DIR, f"{uuid}.jpg")
+        if not os.path.isfile(path):
+            raise SystemExit(f"Cover fehlt: {path}")
+        covers.append({"uuid": uuid, "path": path, "href": f"{uuid}.jpg"})
+    return covers
+
+
+def philo_intro_text(n_primary, n_secondary):
     body = t(PHILO_INTRO_BODY, context="philo_intro")
-    curator = t(PHILO_INTRO_CURATOR, context="philo_intro.curator")
-    version = t(PHILO_INTRO_VERSION, context="philo_intro.version")
-    return body + curator + version.format(date=date)
+    return body.format(
+        n_primary=n_primary, n_secondary=n_secondary, mcp_url=MCP_URL)
 
 
 def wrap_text(text, size, max_w, bold=False):
@@ -761,52 +941,35 @@ def draw_hauptsatz(cx, cy, lines, font_size, color, author=None):
     return "\n".join(parts)
 
 
-def draw_philo_avatar(cx, cy, diameter, caption, font_size, intro_lines=None,
-                      intro_x=None, intro_font=None, qr_size=None, qr_cx=None):
-    """Runder Avatar mit Namenszeile — Mitte auf (cx, cy).
-
-    intro_lines: kursiver Vorstellungstext links vom Bild.
-    QR zentriert unter dem Namen, damit die rechte Textspalte frei bleibt.
-    """
+def draw_philo_band(cx, cy, diameter, caption, font_size, intro_lines,
+                    intro_font, intro_x, qr_size, covers, cover_y, cover_h,
+                    cover_gap):
+    """Eine Zeile Intro | Avatar | QR, darunter die Primär-Cover."""
     r = diameter / 2.0
     clip_id = "philo-avatar-clip"
-    cap_y = cy + r + font_size * 0.95
+    shadow_id = "cover-shadow"
     esc = xml.escape
+    isize = intro_font
+    qsize = qr_size
+    # QR rechts vom Avatar, vertikal zentriert
+    gap_av_qr = max(36.0, diameter * 0.12)
+    qr_x = cx + r + gap_av_qr
+    qr_y = cy - qsize / 2.0
+    pad = qsize * 0.06
+    cap_y = cy + r + font_size * 0.85
     parts = [
         "  <defs>",
         f'    <clipPath id="{clip_id}">',
         f'      <circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}"/>',
         "    </clipPath>",
+        f'    <filter id="{shadow_id}" x="-8%" y="-6%" width="120%" height="125%">',
+        '      <feDropShadow dx="10" dy="14" stdDeviation="12" '
+        'flood-color="#2b2b2b" flood-opacity="0.28"/>',
+        "    </filter>",
         "  </defs>",
-        f'  <image href="{AVATAR_HREF}" '
-        f'x="{cx - r:.2f}" y="{cy - r:.2f}" '
-        f'width="{diameter:.2f}" height="{diameter:.2f}" '
-        f'clip-path="url(#{clip_id})" preserveAspectRatio="xMidYMid slice"/>',
-        f'  <text x="{cx:.2f}" y="{cap_y:.2f}" '
-        f'font-family="{A2.FONT_DERIVED}" font-size="{font_size:.2f}" '
-        f'fill="{TXT_COLOR}" text-anchor="middle" '
-        f'dominant-baseline="central">{esc(caption)}</text>',
     ]
-    isize = intro_font if intro_font is not None else HAUPTSATZ_FONT
-    qsize = qr_size if qr_size is not None else QR_SIZE
-    pad = qsize * 0.06
-    cap_bottom = cap_y + font_size * 0.42
-    qr_y = cap_bottom + font_size * 0.4
-    qr_x = cx - qsize / 2.0
-    if qr_cx is not None:
-        qr_x = qr_cx - qsize / 2.0
-    parts.append(
-        f'  <rect x="{qr_x - pad:.2f}" y="{qr_y - pad:.2f}" '
-        f'width="{qsize + 2 * pad:.2f}" height="{qsize + 2 * pad:.2f}" '
-        f'rx="{pad:.2f}" fill="{BG}"/>')
-    parts.append(
-        f'  <image href="{QR_HREF}" '
-        f'x="{qr_x:.2f}" y="{qr_y:.2f}" '
-        f'width="{qsize:.2f}" height="{qsize:.2f}" '
-        f'preserveAspectRatio="xMidYMid meet"/>')
     if intro_lines:
-        x = intro_x if intro_x is not None else cx - r - isize * 0.7
-        lh = isize * HAUPTSATZ_LH
+        lh = isize * 1.35
         total_h = max(0, len(intro_lines) - 1) * lh
         y0 = cy - total_h / 2.0
         parts.append(
@@ -816,10 +979,42 @@ def draw_philo_avatar(cx, cy, diameter, caption, font_size, intro_lines=None,
         cursor = y0
         for i, line in enumerate(intro_lines):
             parts.append(
-                f'    <tspan x="{x:.2f}" y="{cursor:.2f}">{esc(line)}</tspan>')
+                f'    <tspan x="{intro_x:.2f}" y="{cursor:.2f}">'
+                f'{esc(line)}</tspan>')
             if i + 1 < len(intro_lines):
                 cursor += lh
         parts.append("  </text>")
+    parts.extend([
+        f'  <image href="{AVATAR_HREF}" '
+        f'x="{cx - r:.2f}" y="{cy - r:.2f}" '
+        f'width="{diameter:.2f}" height="{diameter:.2f}" '
+        f'clip-path="url(#{clip_id})" preserveAspectRatio="xMidYMid slice"/>',
+        f'  <text x="{cx:.2f}" y="{cap_y:.2f}" '
+        f'font-family="{A2.FONT_DERIVED}" font-size="{font_size:.2f}" '
+        f'fill="{TXT_COLOR}" text-anchor="middle" '
+        f'dominant-baseline="central">{esc(caption)}</text>',
+        qr_caption_svg(qr_x, qr_y, qsize, pad),
+        f'  <rect x="{qr_x - pad:.2f}" y="{qr_y - pad:.2f}" '
+        f'width="{qsize + 2 * pad:.2f}" height="{qsize + 2 * pad:.2f}" '
+        f'rx="{pad:.2f}" fill="#ffffff"/>',
+        f'  <image href="{QR_HREF}" '
+        f'x="{qr_x:.2f}" y="{qr_y:.2f}" '
+        f'width="{qsize:.2f}" height="{qsize:.2f}" '
+        f'preserveAspectRatio="xMidYMid meet"/>',
+    ])
+    if covers:
+        n = len(covers)
+        cover_w = cover_h * COVER_ASPECT
+        total_w = n * cover_w + max(0, n - 1) * cover_gap
+        x0 = (A0_W - total_w) / 2.0 + COVER_DX_H * cover_h
+        for i, cov in enumerate(covers):
+            x = x0 + i * (cover_w + cover_gap)
+            parts.append(
+                f'  <image href="{cov["href"]}" '
+                f'x="{x:.2f}" y="{cover_y:.2f}" '
+                f'width="{cover_w:.2f}" height="{cover_h:.2f}" '
+                f'filter="url(#{shadow_id})" '
+                f'preserveAspectRatio="xMidYMid slice"/>')
     return "\n".join(parts)
 
 
@@ -1371,17 +1566,17 @@ def place_staggered(groups, x0, y0, y_limit, col_w, font, lh,
     return placed, overflow
 
 
-def _shift_panel(inner, gid, dy, watermark=None):
-    """Panel-Gruppe (und optional Wasserzeichen) vertikal verschieben."""
-    if abs(dy) < 0.01:
+def _shift_panel(inner, gid, dy, watermark=None, dx=0.0):
+    """Panel-Gruppe (und optional Wasserzeichen) verschieben."""
+    if abs(dx) < 0.01 and abs(dy) < 0.01:
         return inner
     inner = re.sub(
         rf'<g id="{gid}">',
-        f'<g id="{gid}" transform="translate(0,{dy:.2f})">',
+        f'<g id="{gid}" transform="translate({dx:.2f},{dy:.2f})">',
         inner,
         count=1,
     )
-    if watermark:
+    if watermark and abs(dy) >= 0.01:
         def _bump_y(m):
             return f'{m.group(1)}{float(m.group(2)) + dy:.2f}{m.group(3)}'
 
@@ -1394,7 +1589,238 @@ def _shift_panel(inner, gid, dy, watermark=None):
     return inner
 
 
-def main(lang="de"):
+def _nudge_panel_inner_labels(inner, gid, dx_by_word):
+    """Leitprinzipien im Panel horizontal verschieben (translate-x).
+
+    dx_by_word: Wort → Δx (positiv = rechts). Zahl = gleicher Versatz für alle.
+    """
+    if isinstance(dx_by_word, (int, float)):
+        if abs(dx_by_word) < 0.01:
+            return inner
+        dx_by_word = {None: float(dx_by_word)}
+    else:
+        dx_by_word = {k: float(v) for k, v in (dx_by_word or {}).items()
+                      if abs(float(v)) >= 0.01}
+        if not dx_by_word:
+            return inner
+    m = re.search(rf'<g id="{re.escape(gid)}"[^>]*>', inner)
+    if not m:
+        return inner
+    start = m.start()
+    rest = inner[m.end():]
+    end_rel = re.search(r'\n  <g id="|\n</svg>|\Z', rest)
+    end = m.end() + (end_rel.start() if end_rel else len(rest))
+    chunk = inner[start:end]
+    words = [w for w in dx_by_word if w is not None]
+    if None in dx_by_word and not words:
+        words = list(A2.INNER_GESUND)
+        dx_by_word = {w: dx_by_word[None] for w in words}
+    word_alt = "|".join(re.escape(w) for w in words)
+
+    def _bump_tx(mm):
+        word = mm.group(4)
+        dx = dx_by_word.get(word, dx_by_word.get(None, 0.0))
+        return (f'{mm.group(1)}{float(mm.group(2)) + dx:.2f}'
+                f'{mm.group(3)}{word}{mm.group(5)}')
+
+    # Nur Leitprinzipien (alphabetic), nicht die Strahlen-Labels.
+    chunk2, n = re.subn(
+        rf'(dominant-baseline="alphabetic"[^>]*transform="translate\()'
+        rf'(-?\d+(?:\.\d+)?)'
+        rf'(,\s*-?\d+(?:\.\d+)?\)\s*rotate\(-?\d+(?:\.\d+)?\)">)'
+        rf'({word_alt})(</text>)',
+        _bump_tx,
+        chunk,
+    )
+    if n:
+        parts = ", ".join(
+            f"{w} {dx:+.0f}" for w, dx in dx_by_word.items() if w is not None)
+        print(f"  {gid}: Leitprinzipien {parts} ({n}×)")
+    return inner[:start] + chunk2 + inner[end:]
+
+
+def build_web_manifest(lang, web_h, fan_items, fan_headings, de_fields,
+                       fields, hintergrund):
+    used = {}
+    fans = []
+    by_fan = {}
+    for p in fan_items:
+        by_fan.setdefault(p["yaml_id"], []).append(p)
+    head_by_id = {h["id"]: h for h in fan_headings}
+    for yaml_id in FAN_ORDER:
+        group = by_fan.get(yaml_id)
+        if not group:
+            continue
+        health, feld, direction = parse_yaml_id(yaml_id)
+        de_aspects = de_fields[yaml_id]["aspects"]
+        loc_aspects = fields[yaml_id]["aspects"]
+        fh = head_by_id.get(yaml_id)
+        xs0 = min(p["x"] for p in group)
+        xs1 = max(p["x"] + p["w"] for p in group)
+        ys0 = min(p["y"] for p in group)
+        ys1 = max(p["y"] + p["h"] for p in group)
+        cy = (ys0 + ys1) / 2.0
+        if fh:
+            ys0 = min(ys0, fh["y"] - fh["font"] * 0.3)
+        side = group[0]["side"]
+        ax, ay = group[0].get("anchor") or ((xs1 if side == "left" else xs0), cy)
+        if side == "left":
+            sx = min(A0_W - 2, ax + 90)
+        else:
+            sx = max(2, ax - 90)
+        sampled = A2.sample_bg_darker(
+            hintergrund, A0_W, A0_H, sx, ay, darken=0.0)
+        overlay = lighten_hex(sampled, mix=0.74)
+        aspects = []
+        for p in sorted(group, key=lambda it: it["aspect_index"]):
+            idx = p["aspect_index"]
+            de_kw = de_aspects[idx]["schlagwort"]
+            slug = slugify(de_kw)
+            n = used.get(slug, 0)
+            used[slug] = n + 1
+            if n:
+                slug = f"{slug}-{n + 1}"
+            loc = loc_aspects[idx]
+            hash_path = f"{health}/{direction}/{slug}"
+            aspects.append({
+                "index": idx,
+                "domId": f"aspect-{yaml_id}-{idx}",
+                "slug": slug,
+                "hash": hash_path,
+                "schlagwort": loc["schlagwort"],
+                "schlagsatz": loc["schlagsatz"],
+                "text": loc["text"],
+                "bbox": {
+                    "x": round(p["x"], 2),
+                    "y": round(p["y"], 2),
+                    "w": round(p["w"], 2),
+                    "h": round(p["h"], 2),
+                },
+            })
+        fans.append({
+            "id": yaml_id,
+            "health": health,
+            "feld": feld,
+            "direction": direction,
+            "label": fields[yaml_id]["titel"],
+            "color": sampled,
+            "overlay": overlay,
+            "bbox": {
+                "x": round(xs0, 2),
+                "y": round(ys0, 2),
+                "w": round(xs1 - xs0, 2),
+                "h": round(ys1 - ys0, 2),
+            },
+            "aspects": aspects,
+        })
+    return {
+        "lang": lang,
+        "viewBox": [0, 0, round(A0_W, 2), round(web_h, 2)],
+        "width": A0_W,
+        "height": web_h,
+        "fans": fans,
+    }
+
+
+def publish_pages_bundle(web_dir, lang):
+    """GitHub Pages: docs/soziale-gesundheit/."""
+    os.makedirs(PAGES_DIR, exist_ok=True)
+    docs_root = os.path.dirname(PAGES_DIR)
+    open(os.path.join(docs_root, ".nojekyll"), "a").close()
+    font_src = os.path.join(_DIR, "assets", "fonts", "SpecialElite-Regular.ttf")
+    font_dst_dir = os.path.join(PAGES_DIR, "fonts")
+    os.makedirs(font_dst_dir, exist_ok=True)
+    if os.path.isfile(font_src):
+        shutil.copy2(font_src, os.path.join(font_dst_dir, "SpecialElite-Regular.ttf"))
+        web_fonts = os.path.join(web_dir, "fonts")
+        os.makedirs(web_fonts, exist_ok=True)
+        shutil.copy2(font_src, os.path.join(web_fonts, "SpecialElite-Regular.ttf"))
+    names = [
+        "page.js", "page.css", QR_HREF,
+        HINTERGRUND, A2.TRI_KRANK_NAME, A2.TRI_GESUND_NAME,
+    ]
+    if lang == "de":
+        names.append("index.html")
+    else:
+        names.append(f"index-{lang}.html")
+    for name in names:
+        src = os.path.join(web_dir, name)
+        if os.path.isfile(src):
+            shutil.copy2(src, os.path.join(PAGES_DIR, name))
+    if lang == "de":
+        landing = os.path.join(docs_root, "index.html")
+        with open(landing, "w", encoding="utf-8") as f:
+            f.write(
+                '<!DOCTYPE html><meta charset="utf-8">'
+                '<meta http-equiv="refresh" content="0; url=soziale-gesundheit/">'
+                '<link rel="canonical" href="soziale-gesundheit/">'
+                '<title>Soziale Gesundheit</title>\n'
+            )
+
+
+def write_web_page(lang, web_svg, manifest):
+    web_dir = os.path.join(SG_ASSETS, "web")
+    os.makedirs(web_dir, exist_ok=True)
+    write_qr_svg(QR_SRC, QR_URL)
+    shutil.copy2(QR_SRC, os.path.join(web_dir, QR_HREF))
+    poster_path = os.path.join(web_dir, f"poster-{lang}.svg")
+    man_path = os.path.join(web_dir, f"manifest-{lang}.json")
+    with open(poster_path, "w", encoding="utf-8") as f:
+        f.write(web_svg)
+    with open(man_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    title = {
+        "de": "Soziale Gesundheit",
+        "en": "Health and Sickness of Social Life",
+        "es": "Salud y enfermedad de la convivencia social",
+    }.get(lang, "Soziale Gesundheit")
+    overview = {
+        "de": "Übersicht",
+        "en": "Overview",
+        "es": "Vista general",
+    }.get(lang, "Übersicht")
+    close_label = {"de": "Schließen", "en": "Close", "es": "Cerrar"}.get(
+        lang, "Schließen")
+    man_json = json.dumps(manifest, ensure_ascii=False).replace("<", "\\u003c")
+    html = f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{xml.escape(title)}</title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <button id="back" type="button" hidden>{xml.escape(overview)}</button>
+  <div id="stage">
+{web_svg.rstrip()}
+  </div>
+  <div id="overlay" hidden>
+    <div class="panel">
+      <button class="close" type="button" aria-label="{xml.escape(close_label)}">×</button>
+      <h1></h1>
+      <h2></h2>
+      <div class="body"></div>
+    </div>
+  </div>
+  <script type="application/json" id="manifest">{man_json}</script>
+  <script src="page.js"></script>
+</body>
+</html>
+"""
+    index_name = "index.html" if lang == "de" else f"index-{lang}.html"
+    index_path = os.path.join(web_dir, index_name)
+    with open(index_path, "w", encoding="utf-8") as f:
+        f.write(html)
+    print(f"wrote {poster_path}")
+    print(f"wrote {man_path}")
+    print(f"wrote {index_path}  {sum(len(f['aspects']) for f in manifest['fans'])} Aspekte")
+    publish_pages_bundle(web_dir, lang)
+    print(f"wrote {PAGES_DIR}")
+
+
+def main(lang="de", skip_raster=False):
     # Apply per-language layout overrides to FAN_GROUPS
     overrides = load_layout_overrides(lang)
     heading_align = overrides.get("HEADING_ALIGN", "center")
@@ -1427,8 +1853,27 @@ def main(lang="de"):
 
     wm_krank = t("Krankheit", context="watermark.krank")
     wm_gesund = t("Gesundheit", context="watermark.gesund")
+    ges_panel_dx = float(overrides.get("GESUND_PANEL_DX", 0.0) or 0.0)
+    inner_labels_dx = overrides.get("INNER_GESUND_DX", 0.0)
+    if isinstance(inner_labels_dx, dict):
+        # Deutsche Msgid-Keys auf übersetzte Anzeigewörter mappen.
+        de_words = list(A2.INNER_GESUND)
+        mapped = {}
+        for key, dx in inner_labels_dx.items():
+            if key in de_words:
+                word = t(key, context=f"inner.gesund.{de_words.index(key)}")
+            else:
+                word = key
+            mapped[word] = dx
+        inner_labels_dx = mapped
     inner = _shift_panel(inner, "krankheit", kra_dy, watermark=wm_krank)
-    inner = _shift_panel(inner, "gesundheit", ges_dy, watermark=wm_gesund)
+    inner = _shift_panel(
+        inner, "gesundheit", ges_dy, watermark=wm_gesund, dx=ges_panel_dx)
+    if ges_panel_dx:
+        print(f"  gesundheit: Panel {abs(ges_panel_dx):.0f} "
+              f"{'rechts' if ges_panel_dx > 0 else 'links'}")
+    inner = _nudge_panel_inner_labels(
+        inner, "gesundheit", inner_labels_dx)
 
     # Hintergrundschriften: Farbe am finalen A0-Ort (BG − 10 %)
     hg = os.path.join(SG_ASSETS, "web", HINTERGRUND)
@@ -1444,7 +1889,8 @@ def main(lang="de"):
     print(f"Wasserzeichen  {wm_krank}@{krank_y_a0:.0f}→{krank_fill}  "
           f"{wm_gesund}@{ges_y_a0:.0f}→{ges_fill}")
 
-    fields = translate_fields(load_yaml_fields())
+    de_fields = load_yaml_fields()
+    fields = translate_fields(de_fields)
 
     by_first = {(b["panel"], b["words"][0]): b for b in seven}
 
@@ -1579,8 +2025,9 @@ def main(lang="de"):
                 p["x"] += text_dx
         draw_blocks = wrap_aspects(
             fg["aspects"], font_draw, inner_w, split_keyword=True)
-        for p, db in zip(placed, draw_blocks):
+        for i, (p, db) in enumerate(zip(placed, draw_blocks)):
             p["draw_block"] = db
+            p["aspect_index"] = i
             p["h"] = fan_block_height(db, font_draw, lh_draw)
             p["h_nudge"] = legacy_block_height(db, font_draw, lh_draw, inner_w)
         if fan_side == "left":
@@ -2084,21 +2531,42 @@ def main(lang="de"):
         print(f"Faecher  oben@{top_h:.0f}  unten@{bot_t:.0f}  Rand {PAGE_MARGIN:.0f}…{y_limit:.0f}")
 
     av_d = av_cx = av_cy = cap_font = 0.0
+    cover_y = cover_h = cover_gap = 0.0
+    primary_covers = []
     if os.path.isfile(AVATAR_SRC) and tri_h > 0:
         free_top = ges_bot_a2 + ges_dy
         free_bot = A0_H - PAGE_MARGIN
         av_d = tri_h * AVATAR_TRI_FRAC
-        cap_font = heading_font * 0.48
-        stack_below = (av_d / 2.0 + cap_font * 1.6 + QR_SIZE + cap_font * 0.9)
+        cap_font = heading_font * 0.42
+        cover_h = COVER_H
+        cover_w = cover_h * COVER_ASPECT
+        n_primary, _n_sec, primary_dirs = corpus_counts()
+        primary_covers = primary_cover_files(primary_dirs)
+        n_cov = len(primary_covers)
+        cover_gap = COVER_GAP_FRAC * cover_w
+        cover_bottom = free_bot - 28.0
+        for p in fan_items:
+            satz = ((p.get("draw_block") or {}).get("schlagsatz")
+                    or (p.get("block") or {}).get("schlagsatz") or "")
+            if satz.startswith(COVER_ALIGN_SATZ):
+                cover_bottom = p["y"] + p["h"]
+                print(f"  Cover-Unterkante = {p.get('yaml_id')} "
+                      f"„{satz[:40]}…“ @{cover_bottom:.0f}")
+                break
+        cover_y = cover_bottom - cover_h + COVER_DY_H * cover_h
         av_cx = A0_W * AVATAR_X_FRAC
         av_cy = (free_top + free_bot) / 2.0
-        av_cy = min(av_cy, free_bot - stack_below)
-        av_cy = max(av_cy, free_top + av_d / 2.0 + 24.0)
+        av_cy = min(
+            av_cy,
+            cover_y - COVER_ROW_GAP - av_d / 2.0 - cap_font * 1.2)
+        av_cy = max(av_cy, free_top + av_d / 2.0 + 20.0)
         r = av_d / 2.0
-        clear_x = av_cx + r + font_draw
+        qr_right = av_cx + r + max(36.0, av_d * 0.12) + QR_SIZE
+        clear_x = max(av_cx + r, qr_right) + font_draw
+        clear_bottom = cover_y + cover_h
         for p in fan_items:
-            if (p["x"] < av_cx + r and p["x"] + p["w"] > av_cx - r
-                    and p["y"] < av_cy + r + cap_font * 2 + QR_SIZE
+            if (p["x"] < clear_x and p["x"] + p["w"] > av_cx - r - 400
+                    and p["y"] < clear_bottom
                     and p["y"] + p["h"] > av_cy - r):
                 p["x"] = max(p["x"], clear_x)
         clamp_fan_margin(
@@ -2164,11 +2632,7 @@ def main(lang="de"):
 
     # Fächer-Blöcke (ohne Karten-Rechteck; 7-Zeiler am Dreieck sind aus)
     for fi in fan_items:
-        db = fi.get("draw_block", fi["block"])
-        out.append(draw_aspect_bare(
-            fi["x"], fi["y"], fi["w"], font_draw, lh_draw, db,
-            title_body_gap=FAN_TITLE_BODY_GAP,
-            keyword=db.get("keyword")))
+        out.append(draw_aspect_group(fi, font_draw, lh_draw))
 
     # Nur die Feld-Überschrift, der Kurztext darunter bleibt.
     for fh in fan_headings:
@@ -2207,10 +2671,14 @@ def main(lang="de"):
     ges_top = ges_top_a2 + ges_dy
     hauptsatz_lh = HAUPTSATZ_FONT * HAUPTSATZ_LH
     letter_w = text_w("n", HAUPTSATZ_FONT)
+    hs_right_frac = float(overrides.get(
+        "HAUPTSATZ_X_RIGHT_FRAC", HAUPTSATZ_X_RIGHT_FRAC))
+    hs_left_letters = float(overrides.get(
+        "HAUPTSATZ_X_LEFT_LETTERS", HAUPTSATZ_X_LEFT_LETTERS))
     hauptsatz_cx = (
         (_text_center_x("dm-06k") + _text_center_x("dm-02k")) / 2.0
-        + A0_W * HAUPTSATZ_X_RIGHT_FRAC
-        - HAUPTSATZ_X_LEFT_LETTERS * letter_w)
+        + A0_W * hs_right_frac
+        - hs_left_letters * letter_w)
     hauptsatz_cy = (kra_bot + ges_top) / 2.0 - hauptsatz_lh
     hauptsatz_lines = wrap_text(
         t(HAUPTSATZ, context="hauptsatz.quote"),
@@ -2220,32 +2688,70 @@ def main(lang="de"):
         HAUPTSATZ_FONT, HAUPTSATZ_COLOR,
         author=t(HAUPTSATZ_AUTHOR, context="hauptsatz.author")))
     print(f"Hauptsatz  @ {hauptsatz_cx:.0f},{hauptsatz_cy:.0f}  "
-          f"(alte Höhe, x Mitte + {HAUPTSATZ_X_RIGHT_FRAC:.0%} rechts "
-          f"− {HAUPTSATZ_X_LEFT_LETTERS} Buchstaben)")
+          f"(alte Höhe, x Mitte + {hs_right_frac:.0%} rechts "
+          f"− {hs_left_letters:g} Buchstaben)")
 
     out.append(f'  <g id="a2-content" transform="translate({shift_x:.2f},{SHIFT_Y:.2f})">')
     out.append(inner.rstrip())
     out.append("  </g>")
 
+    qr_x = qr_y = 0.0
+    if av_d > 0:
+        gap_av_qr = max(36.0, av_d * 0.12)
+        qr_x = av_cx + av_d / 2.0 + gap_av_qr
+        qr_y = av_cy - QR_SIZE / 2.0
+    else:
+        qr_x = A0_W - PAGE_MARGIN - QR_SIZE - 24.0
+        qr_y = A0_H - PAGE_MARGIN - QR_SIZE - 24.0
+
+    body = list(out)
+
     if os.path.isfile(AVATAR_SRC) and tri_h > 0 and av_d > 0:
-        sha, ver_date = git_version_meta()
-        intro_font = HAUPTSATZ_FONT * 0.80
-        intro_x = av_cx - av_d / 2.0 - intro_font * 0.7
-        intro_w = min(a2_w * HAUPTSATZ_WIDTH_FRAC,
-                      intro_x - PAGE_MARGIN - 80.0)
-        _intro_text = philo_intro_text(ver_date)
+        n_primary, n_secondary, _ = corpus_counts()
+        intro_font = HAUPTSATZ_FONT * INTRO_FONT_SCALE
+        intro_x = av_cx - av_d / 2.0 - intro_font * 0.8
+        left_edge = PAGE_MARGIN + 80.0
+        for p in fan_items:
+            if p["x"] + p["w"] < intro_x and p["y"] + p["h"] > av_cy - av_d:
+                left_edge = max(left_edge, p["x"] + p["w"] + 48.0)
+        intro_w = max(720.0, intro_x - left_edge)
+        _intro_text = philo_intro_text(n_primary, n_secondary)
         intro_lines = wrap_text(_intro_text, intro_font, intro_w)
-        out.append(draw_philo_avatar(
+        out.append(draw_philo_band(
             av_cx, av_cy, av_d,
             t(AVATAR_CAPTION, context="avatar.caption"), cap_font,
-            intro_lines=intro_lines, intro_x=intro_x,
-            intro_font=intro_font, qr_size=QR_SIZE))
+            intro_lines=intro_lines, intro_font=intro_font, intro_x=intro_x,
+            qr_size=QR_SIZE, covers=primary_covers, cover_y=cover_y,
+            cover_h=cover_h, cover_gap=cover_gap))
         print(f"Avatar  {av_d:.0f}px  @ {av_cx:.0f},{av_cy:.0f}  "
-              f"QR {QR_SIZE:.0f} darunter  {QR_URL}  {ver_date}")
+              f"QR {QR_SIZE:.0f} rechts  Cover {len(primary_covers)}×"
+              f"{cover_h:.0f}h  Primär {n_primary} / Sekundär {n_secondary}")
 
     out.append("</svg>")
-
     svg = "\n".join(out) + "\n"
+
+    content_bottom = max(p["y"] + p["h"] for p in fan_items) if fan_items else 0.0
+    if fan_headings:
+        content_bottom = max(
+            content_bottom,
+            max(h["y"] + h["font"] * 1.4 for h in fan_headings))
+    content_bottom = max(content_bottom, ges_bot_a2 + ges_dy, qr_y + QR_SIZE)
+    web_h = min(A0_H, content_bottom + PAGE_MARGIN)
+    web_parts = list(body)
+    web_parts[0] = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" '
+        f'xmlns:xlink="http://www.w3.org/1999/xlink" '
+        f'viewBox="0 0 {A0_W:.2f} {web_h:.2f}" '
+        f'width="{A0_W:.0f}" height="{web_h:.0f}">')
+    web_parts[1] = web_font_face_svg()
+    web_parts.append(draw_qr(qr_x, qr_y, QR_SIZE, href=QR_HREF))
+    web_parts.append("</svg>")
+    web_svg = "\n".join(web_parts) + "\n"
+    hg = os.path.join(SG_ASSETS, "web", HINTERGRUND)
+    manifest = build_web_manifest(
+        lang, web_h, fan_items, fan_headings, de_fields, fields, hg)
+    write_web_page(lang, web_svg, manifest)
+
     out_dir = os.path.join(SG_ASSETS, lang)
     os.makedirs(out_dir, exist_ok=True)
     print(f"DIN A0  {A0_W:.0f}×{A0_H:.0f}")
@@ -2264,19 +2770,20 @@ def main(lang="de"):
         f"({fit['chars_now'] - fit['chars_fit']:.0f} von {fit['chars_now']} Zeichen, "
         f"{fit['lines_now'] - fit['lines_fit']} von {fit['lines_now']} Zeilen)"
     )
-    # PDF in Druckauflösung (A0 @ 300 dpi). Das Plakat selbst ist die SVG.
-    # rsvg-convert resolves image hrefs relative to the SVG's directory only,
-    # so temporarily copy print assets into a temp dir for rendering.
-    import shutil
     import tempfile
-    FILE_BASENAME = {
-        "de": "gesundheit-und-krankheit-des-sozialen-organismus",
-        "en": "health-and-sickness-of-social-life",
-        "es": "salud-y-enfermedad-de-la-convivencia-social",
-    }
     base = FILE_BASENAME.get(lang, FILE_BASENAME["de"])
     out_jpg = os.path.join(out_dir, f"{base}-a0.jpg")
     out_pdf = os.path.join(out_dir, f"{base}-a0.pdf")
+
+    standalone, n_images = standalone_svg(svg)
+    out_standalone = os.path.join(out_dir, f"{base}-a0.svg")
+    with open(out_standalone, "w", encoding="utf-8") as f:
+        f.write(standalone)
+    print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
+
+    if skip_raster:
+        print("skip-raster: PDF/JPG unverändert")
+        return
 
     with tempfile.TemporaryDirectory(prefix="a0-render-") as tmp:
         out_svg = os.path.join(tmp, ".a0-render.svg")
@@ -2291,6 +2798,8 @@ def main(lang="de"):
             shutil.copy2(QR_SRC, os.path.join(tmp, QR_HREF))
         if os.path.isfile(AVATAR_SRC):
             shutil.copy2(AVATAR_SRC, os.path.join(tmp, AVATAR_HREF))
+        for cov in primary_covers:
+            shutil.copy2(cov["path"], os.path.join(tmp, cov["href"]))
         png_tmp = os.path.join(tmp, ".a0-render.png")
         subprocess.run(
             ["rsvg-convert", "-w", str(JPG_W), "-h", str(JPG_H),
@@ -2311,21 +2820,17 @@ def main(lang="de"):
              out_pdf],
             check=True,
         )
-
-    standalone, n_images = standalone_svg(svg)
-    out_standalone = os.path.join(out_dir, f"{base}-a0.svg")
-    with open(out_standalone, "w", encoding="utf-8") as f:
-        f.write(standalone)
     print(f"wrote {out_pdf}  DIN A0  841×1189 mm @ {DPI} dpi")
     print(f"wrote {out_jpg}  {JPG_W}×{JPG_H}")
-    print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
 
 
 if __name__ == "__main__":
     _parser = argparse.ArgumentParser(description="Soziale Gesundheit A0")
     _parser.add_argument("--lang", default="de",
                          help="Sprache (de, en, …)")
+    _parser.add_argument("--skip-raster", action="store_true",
+                         help="JPG/PDF nicht erzeugen")
     _args = _parser.parse_args()
     from poster_i18n import set_language
     set_language(_args.lang)
-    main(lang=_args.lang)
+    main(lang=_args.lang, skip_raster=_args.skip_raster)

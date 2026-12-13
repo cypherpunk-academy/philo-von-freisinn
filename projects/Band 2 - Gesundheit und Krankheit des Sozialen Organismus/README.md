@@ -45,8 +45,13 @@ Good for: adding new fields, changing the visual structure, reworking content wi
 ```bash
 cd "projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus"
 python3 scripts/generate-a2.py    # A2 poster (SVG + PDF)
-python3 scripts/generate-a0.py    # A0 poster (SVG + PDF)
+python3 scripts/generate-a0.py    # A0 poster (SVG + PDF) and web page
+python3 scripts/generate-a0.py --skip-raster   # page + SVG, no JPG/PDF
 ```
+
+The interactive page is `docs/soziale-gesundheit/` on GitHub Pages:
+https://cypherpunk-academy.github.io/philo-von-freisinn/soziale-gesundheit/
+and locally `assets/soziale-gesundheit/web/index.html`. The A0 QR encodes that URL.
 
 Both write to `assets/soziale-gesundheit/<lang>/`. The SVG is the poster: text stays text, images are data URIs from `web/` (only `href`, no duplicate `xlink:href`), Special Elite is a base64 `@font-face`, and the Georgia stack is `Georgia, 'Gelasio', serif` with Gelasio embedded. The PDF is rasterized at 150 dpi from the same `web/` rasters; temp copies are deleted afterwards.
 
