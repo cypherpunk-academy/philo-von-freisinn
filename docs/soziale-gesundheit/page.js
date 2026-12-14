@@ -91,6 +91,19 @@
 
   let overlayCloseTimer = 0;
 
+  function panelBackground(color) {
+    const raw = String(color || "").trim();
+    const hex = raw.match(/^#([0-9a-f]{6})$/i);
+    if (hex) {
+      const n = parseInt(hex[1], 16);
+      const r = (n >> 16) & 255;
+      const g = (n >> 8) & 255;
+      const b = n & 255;
+      return `rgba(${r}, ${g}, ${b}, 0.7)`;
+    }
+    return raw || "rgba(244, 241, 234, 0.7)";
+  }
+
   function closeOverlay() {
     if (!overlayOpen && overlay.hidden) return;
     overlayOpen = false;
@@ -111,7 +124,7 @@
     titleEl.textContent = aspect.schlagwort;
     leadEl.textContent = aspect.schlagsatz;
     bodyEl.textContent = aspect.text;
-    panel.style.background = fan.overlay;
+    panel.style.background = panelBackground(fan.overlay);
     if (overlayCloseTimer) {
       clearTimeout(overlayCloseTimer);
       overlayCloseTimer = 0;
