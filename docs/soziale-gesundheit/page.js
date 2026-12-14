@@ -89,9 +89,22 @@
     return [b.x - padX, b.y - padY, b.w + 2 * padX, b.h + 2 * padY];
   }
 
+  let overlayCloseTimer = 0;
+
   function closeOverlay() {
+    if (!overlayOpen && overlay.hidden) return;
     overlayOpen = false;
-    overlay.hidden = true;
+    overlay.classList.remove("is-open");
+    if (overlayCloseTimer) clearTimeout(overlayCloseTimer);
+    const finish = () => {
+      overlay.hidden = true;
+      overlayCloseTimer = 0;
+    };
+    if (reduceMotion()) {
+      finish();
+      return;
+    }
+    overlayCloseTimer = setTimeout(finish, 240);
   }
 
   function openOverlay(fan, aspect) {
@@ -99,8 +112,19 @@
     leadEl.textContent = aspect.schlagsatz;
     bodyEl.textContent = aspect.text;
     panel.style.background = fan.overlay;
+    if (overlayCloseTimer) {
+      clearTimeout(overlayCloseTimer);
+      overlayCloseTimer = 0;
+    }
     overlay.hidden = false;
     overlayOpen = true;
+    // Nächster Frame: Transition von geschlossenem Zustand starten
+    overlay.classList.remove("is-open");
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        if (overlayOpen) overlay.classList.add("is-open");
+      });
+    });
   }
 
   function showOverview() {
