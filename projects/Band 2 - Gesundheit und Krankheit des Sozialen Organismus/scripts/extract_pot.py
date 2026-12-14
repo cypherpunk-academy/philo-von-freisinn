@@ -157,16 +157,13 @@ def extract_script_entries(a2):
     if m:
         entries.append(("avatar.caption", m.group(1), "Avatar-Beschriftung"))
 
-    # Philo-Intro: den Text als ganzen Block extrahieren
-    m = re.search(r'def philo_intro_text\(date\):\s*return\s*\((.*?)\)',
-                  a0_src, re.S)
+    # Philo-Intro (Platzhalter {n_primary}, {n_secondary}, {mcp_url})
+    m = re.search(r'PHILO_INTRO_BODY\s*=\s*\((.*?)\)', a0_src, re.S)
     if m:
-        raw = m.group(1)
-        parts = re.findall(r'"([^"]*)"', raw)
-        intro = "".join(parts)
-        # {date} Placeholder beibehalten
-        entries.append(("philo_intro", intro,
-                        "Philo-Vorstellung (Fliesstext, {date} ist Platzhalter)"))
+        parts = re.findall(r'"([^"]*)"', m.group(1))
+        entries.append(("philo_intro", "".join(parts),
+                        "Philo-Vorstellung (Fliesstext, Platzhalter "
+                        "{n_primary}/{n_secondary}/{mcp_url})"))
 
     # Monate
     months_de = {

@@ -3,14 +3,36 @@
 # center: mittig über dem Textrahmen.
 HEADING_ALIGN = "right"
 
+# Unteres Gesundheits-Dreieck mit den sechs Halbkreisen: in die Mitte
+# des Freiraums zwischen den Fächertexten (weiter nach rechts).
+GESUND_PANEL_DX = 220.0
+# Leitprinzipien im Dreieck, je Wort Δx (positiv = rechts).
+# Gleichheit / Freiheit: 0 = natürlicher Kantenabstand wie im Generator
+# (anliegend, ohne Überdecken). Brüderlichkeit etwas nach links.
+INNER_GESUND_DX = {
+    "Gleichheit": 0.0,
+    "Freiheit": 0.0,
+    "Brüderlichkeit": -45.0,
+}
+# Steiner-Hauptsatz („Das Heil einer Gesamtheit …“) weiter nach links
+# (zusätzliche Buchstabenbreiten „n“ zur Basis HAUPTSATZ_X_LEFT_LETTERS).
+HAUPTSATZ_X_LEFT_LETTERS = 6
+
 FAN_GROUPS_OVERRIDES = {
     # Rechter Rand der gesetzten Fließtextzeile.
     # „Die Politik führt Krieg für die Wirtschaft“: eine Titelzeile nach unten,
     # zusammen mit den sieben Texten.
     "dm-04k": {"heading_ink": True, "heading_nudge_lh": 1.0, "blocks_nudge_lh": 1.0},
     # „Die Wirtschaft kauft die Politik“: eine Titelzeile nach unten,
-    # zusammen mit den sieben Texten.
-    "dm-05k": {"heading_ink": True, "heading_nudge_lh": 1.0, "blocks_nudge_lh": 1.0},
+    # zusammen mit den sieben Texten. Dazu eine Texthöhe nach unten
+    # (zwei halbe) und 10 % der Textbreite nach links, Überschrift und Texte gemeinsam.
+    "dm-05k": {
+        "heading_ink": True,
+        "heading_nudge_lh": 1.0,
+        "blocks_nudge_lh": 1.0,
+        "y_nudge_last_blocks": 1.0,
+        "x_nudge_last_frac": -0.1,
+    },
     # „Das Gesetz sichert den fairen Rahmen“: eine halbe Texthöhe mehr oberhalb.
     # Basis ist 1.5, plus 0.5. Rechter Rand am Fließtext.
     "dm-04g": {
@@ -45,8 +67,14 @@ FAN_GROUPS_OVERRIDES = {
     # zusammen mit den sieben Texten.
     "dm-03k": {"heading_align": "center", "heading_nudge_lh": 2.0, "blocks_nudge_lh": 2.0},
     # „Der Geist erfindet Bedürfnisse“: zwei Titelzeilen nach unten,
-    # zusammen mit den sieben Texten.
-    "dm-02k": {"heading_align": "center", "heading_nudge_lh": 2.0, "blocks_nudge_lh": 2.0},
+    # zusammen mit den sieben Texten. Dazu 15 % der Textbreite nach rechts,
+    # Überschrift und Texte gemeinsam.
+    "dm-02k": {
+        "heading_align": "center",
+        "heading_nudge_lh": 2.0,
+        "blocks_nudge_lh": 2.0,
+        "x_nudge_last_frac": 0.15,
+    },
     # „Der Staat bewahrt die Freiheit des Einzelnen“: eine, dann eine halbe Texthöhe nach oben.
     # Überschrift linksbündig am Kurztext.
     "dm-03g": {"heading_align": "left", "y_nudge_last_blocks": -1.5},

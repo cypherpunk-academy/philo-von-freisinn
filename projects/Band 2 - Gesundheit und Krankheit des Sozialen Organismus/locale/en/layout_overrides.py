@@ -5,6 +5,17 @@
 # left: left edge of the text block, right: right edge, center: centered over it.
 HEADING_ALIGN = "center"
 
+# Match German A0 geometry: lower health triangle into the gap, Steiner quote left.
+GESUND_PANEL_DX = 220.0
+INNER_GESUND_DX = {
+    "Gleichheit": 0.0,
+    "Freiheit": 0.0,
+    "Brüderlichkeit": -45.0,
+}
+HAUPTSATZ_X_LEFT_LETTERS = 6
+# Cover-Reihe: eine Buchbreite nach links (Default bleibt COVER_DX_H).
+COVER_DX_W = -1.0
+
 FAN_GROUPS_OVERRIDES = {
     # --- Left-side gesund fields: ¼ text width to the left ---
     "dm-04g": {

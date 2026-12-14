@@ -86,6 +86,7 @@ QR_URL = (
     "https://cypherpunk-academy.github.io/philo-von-freisinn/soziale-gesundheit/"
 )
 QR_SIZE = 260.0
+QR_CAPTION_COLOR = "#c43c32"  # warmes Rot über dem QR
 PAGES_DIR = os.path.join(_ASSISTANT, "docs", "soziale-gesundheit")
 MCP_URL = "https://api.ragxxx.com/mcp"
 MANIFEST_PATH = os.path.join(_ASSISTANT, "assistant-manifest.yaml")
@@ -192,7 +193,7 @@ def qr_caption_svg(x, y, size, pad):
     return (
         f'    <text x="{cx:.2f}" y="{ty:.2f}" '
         f'font-family="{A2.FONT_DERIVED}" font-size="{font:.2f}" '
-        f'fill="{TXT_COLOR}" text-anchor="middle" '
+        f'fill="{QR_CAPTION_COLOR}" text-anchor="middle" '
         f'dominant-baseline="central">{xml.escape(label)}</text>'
     )
 
@@ -943,7 +944,7 @@ def draw_hauptsatz(cx, cy, lines, font_size, color, author=None):
 
 def draw_philo_band(cx, cy, diameter, caption, font_size, intro_lines,
                     intro_font, intro_x, qr_size, covers, cover_y, cover_h,
-                    cover_gap):
+                    cover_gap, cover_dx_w=0.0):
     """Eine Zeile Intro | Avatar | QR, darunter die Primär-Cover."""
     r = diameter / 2.0
     clip_id = "philo-avatar-clip"
@@ -1006,7 +1007,7 @@ def draw_philo_band(cx, cy, diameter, caption, font_size, intro_lines,
         n = len(covers)
         cover_w = cover_h * COVER_ASPECT
         total_w = n * cover_w + max(0, n - 1) * cover_gap
-        x0 = (A0_W - total_w) / 2.0 + COVER_DX_H * cover_h
+        x0 = (A0_W - total_w) / 2.0 + COVER_DX_H * cover_h + cover_dx_w * cover_w
         for i, cov in enumerate(covers):
             x = x0 + i * (cover_w + cover_gap)
             parts.append(
@@ -1722,6 +1723,45 @@ def build_web_manifest(lang, web_h, fan_items, fan_headings, de_fields,
     }
 
 
+POSTER_PAGE_TITLE = {
+    "de": "Soziale Gesundheit",
+    "en": "Health and Sickness of Social Life",
+    "es": "Salud y enfermedad de la convivencia social",
+}
+
+
+def publish_standalone_poster(lang, standalone_svg_path):
+    """Nicht interaktive A0-Tafel unter docs/soziale-gesundheit/<lang>/."""
+    if not os.path.isfile(standalone_svg_path):
+        return
+    lang_dir = os.path.join(PAGES_DIR, lang)
+    os.makedirs(lang_dir, exist_ok=True)
+    poster_dst = os.path.join(lang_dir, "poster.svg")
+    shutil.copy2(standalone_svg_path, poster_dst)
+    title = POSTER_PAGE_TITLE.get(lang, POSTER_PAGE_TITLE["de"])
+    index_path = os.path.join(lang_dir, "index.html")
+    with open(index_path, "w", encoding="utf-8") as f:
+        f.write(
+            "<!DOCTYPE html>\n"
+            f'<html lang="{lang}">\n'
+            "<head>\n"
+            '  <meta charset="utf-8">\n'
+            '  <meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            f"  <title>{xml.escape(title)}</title>\n"
+            "  <style>\n"
+            "    html, body { margin: 0; background: #f4f1ea; }\n"
+            "    img { display: block; width: 100%; height: auto; }\n"
+            "  </style>\n"
+            "</head>\n"
+            "<body>\n"
+            f'  <img src="poster.svg" alt="{xml.escape(title)}">\n'
+            "</body>\n"
+            "</html>\n"
+        )
+    print(f"wrote {poster_dst}")
+    print(f"wrote {index_path}")
+
+
 def publish_pages_bundle(web_dir, lang):
     """GitHub Pages: docs/soziale-gesundheit/."""
     os.makedirs(PAGES_DIR, exist_ok=True)
@@ -1832,6 +1872,7 @@ def main(lang="de", skip_raster=False):
     for dm_id, patches in fan_overrides.items():
         if dm_id in FAN_GROUPS:
             FAN_GROUPS[dm_id].update(patches)
+    cover_dx_w = float(overrides.get("COVER_DX_W", 0.0) or 0.0)
 
     a2 = A2.build_a2(write_files=False, draw_seven_liners=False, image_res="web")
     inner = a2["inner"]
@@ -2546,12 +2587,20 @@ def main(lang="de", skip_raster=False):
         cover_gap = COVER_GAP_FRAC * cover_w
         cover_bottom = free_bot - 28.0
         for p in fan_items:
+            yaml_id = p.get("yaml_id")
+            idx = p.get("aspect_index")
+            de_satz = ""
+            if yaml_id in de_fields and idx is not None:
+                aspects = de_fields[yaml_id].get("aspects") or []
+                if 0 <= idx < len(aspects):
+                    de_satz = aspects[idx].get("schlagsatz") or ""
             satz = ((p.get("draw_block") or {}).get("schlagsatz")
                     or (p.get("block") or {}).get("schlagsatz") or "")
-            if satz.startswith(COVER_ALIGN_SATZ):
+            if (de_satz.startswith(COVER_ALIGN_SATZ)
+                    or satz.startswith(COVER_ALIGN_SATZ)):
                 cover_bottom = p["y"] + p["h"]
-                print(f"  Cover-Unterkante = {p.get('yaml_id')} "
-                      f"„{satz[:40]}…“ @{cover_bottom:.0f}")
+                print(f"  Cover-Unterkante = {yaml_id} "
+                      f"„{(satz or de_satz)[:40]}…“ @{cover_bottom:.0f}")
                 break
         cover_y = cover_bottom - cover_h + COVER_DY_H * cover_h
         av_cx = A0_W * AVATAR_X_FRAC
@@ -2722,7 +2771,7 @@ def main(lang="de", skip_raster=False):
             t(AVATAR_CAPTION, context="avatar.caption"), cap_font,
             intro_lines=intro_lines, intro_font=intro_font, intro_x=intro_x,
             qr_size=QR_SIZE, covers=primary_covers, cover_y=cover_y,
-            cover_h=cover_h, cover_gap=cover_gap))
+            cover_h=cover_h, cover_gap=cover_gap, cover_dx_w=cover_dx_w))
         print(f"Avatar  {av_d:.0f}px  @ {av_cx:.0f},{av_cy:.0f}  "
               f"QR {QR_SIZE:.0f} rechts  Cover {len(primary_covers)}×"
               f"{cover_h:.0f}h  Primär {n_primary} / Sekundär {n_secondary}")
@@ -2780,6 +2829,7 @@ def main(lang="de", skip_raster=False):
     with open(out_standalone, "w", encoding="utf-8") as f:
         f.write(standalone)
     print(f"wrote {out_standalone}  {n_images} Bilder eingebettet")
+    publish_standalone_poster(lang, out_standalone)
 
     if skip_raster:
         print("skip-raster: PDF/JPG unverändert")

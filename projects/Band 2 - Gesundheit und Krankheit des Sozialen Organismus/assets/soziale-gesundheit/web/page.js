@@ -21,11 +21,65 @@
   }
 
   const overviewBox = data.viewBox;
+  const CAMERA_MS = 850;
   let overlayOpen = false;
   let currentHash = "";
+  let cameraRaf = 0;
 
   function setViewBox(box) {
     svg.setAttribute("viewBox", box.map((n) => Number(n).toFixed(2)).join(" "));
+  }
+
+  function parseViewBox() {
+    return svg.getAttribute("viewBox").trim().split(/[\s,]+/).map(Number);
+  }
+
+  function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  function lerp(a, b, t) {
+    return a + (b - a) * t;
+  }
+
+  function lerpBox(a, b, t) {
+    return a.map((v, i) => lerp(v, b[i], t));
+  }
+
+  function reduceMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function animateCamera(endBox, endScroll) {
+    const startBox = parseViewBox();
+    const startScroll = window.scrollY;
+    if (cameraRaf) cancelAnimationFrame(cameraRaf);
+    const duration = reduceMotion() ? 0 : CAMERA_MS;
+    if (duration <= 0) {
+      setViewBox(endBox);
+      window.scrollTo(0, endScroll);
+      return;
+    }
+    const t0 = performance.now();
+    function tick(now) {
+      const u = Math.min(1, (now - t0) / duration);
+      const e = easeInOutCubic(u);
+      setViewBox(lerpBox(startBox, endBox, e));
+      window.scrollTo(0, lerp(startScroll, endScroll, e));
+      if (u < 1) cameraRaf = requestAnimationFrame(tick);
+      else cameraRaf = 0;
+    }
+    cameraRaf = requestAnimationFrame(tick);
+  }
+
+  function targetScroll(box, aspect) {
+    const svgWidth = svg.getBoundingClientRect().width || window.innerWidth;
+    const endHeight = (box[3] / box[2]) * svgWidth;
+    const svgTopDoc = window.scrollY + svg.getBoundingClientRect().top;
+    if (!aspect) return 0;
+    const cy = aspect.bbox.y + aspect.bbox.h / 2;
+    const yOnSvg = ((cy - box[1]) / box[3]) * endHeight;
+    return Math.max(0, svgTopDoc + yOnSvg - window.innerHeight / 2);
   }
 
   function fanBox(fan) {
@@ -49,31 +103,17 @@
     overlayOpen = true;
   }
 
-  function centerAspect(fan, aspect) {
-    const box = fanBox(fan);
-    const cy = aspect.bbox.y + aspect.bbox.h / 2;
-    requestAnimationFrame(() => {
-      const svgRect = svg.getBoundingClientRect();
-      if (!svgRect.height) return;
-      const yOnSvg = ((cy - box[1]) / box[3]) * svgRect.height;
-      const y = window.scrollY + svgRect.top + yOnSvg - window.innerHeight / 2;
-      window.scrollTo(0, Math.max(0, y));
-    });
-  }
-
   function showOverview() {
     closeOverlay();
     back.hidden = true;
-    setViewBox(overviewBox);
-    window.scrollTo(0, 0);
+    animateCamera(overviewBox, 0);
   }
 
   function showFan(fan, aspect) {
     closeOverlay();
     back.hidden = false;
-    setViewBox(fanBox(fan));
-    void svg.getBoundingClientRect();
-    centerAspect(fan, aspect);
+    const box = fanBox(fan);
+    animateCamera(box, targetScroll(box, aspect));
   }
 
   function applyHash() {
