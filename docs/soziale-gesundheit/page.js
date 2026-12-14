@@ -72,21 +72,19 @@
     cameraRaf = requestAnimationFrame(tick);
   }
 
-  function targetScroll(box, aspect) {
-    const svgWidth = svg.getBoundingClientRect().width || window.innerWidth;
-    const endHeight = (box[3] / box[2]) * svgWidth;
-    const svgTopDoc = window.scrollY + svg.getBoundingClientRect().top;
-    if (!aspect) return 0;
-    const cy = aspect.bbox.y + aspect.bbox.h / 2;
-    const yOnSvg = ((cy - box[1]) / box[3]) * endHeight;
-    return Math.max(0, svgTopDoc + yOnSvg - window.innerHeight / 2);
-  }
-
-  function fanBox(fan) {
+  function cameraBoxForAspect(fan, aspect) {
+    // Fächerbreite behalten, Box aber auf das angeklickte Textfeld zentrieren
+    // und an das Viewport-Seitenverhältnis anpassen — dann liegt es H+V mittig.
     const b = fan.bbox;
-    const padX = Math.max(48, b.w * 0.05);
-    const padY = Math.max(b.h * 0.45, 360);
-    return [b.x - padX, b.y - padY, b.w + 2 * padX, b.h + 2 * padY];
+    const padX = Math.max(48, b.w * 0.08);
+    const width = Math.max(b.w + 2 * padX, aspect.bbox.w * 2.2, 900);
+    const cx = aspect.bbox.x + aspect.bbox.w / 2;
+    const cy = aspect.bbox.y + aspect.bbox.h / 2;
+    const viewportAspect = Math.max(
+      0.55,
+      window.innerHeight / Math.max(1, window.innerWidth));
+    const height = width * viewportAspect;
+    return [cx - width / 2, cy - height / 2, width, height];
   }
 
   let overlayCloseTimer = 0;
@@ -149,8 +147,8 @@
   function showFan(fan, aspect) {
     closeOverlay();
     back.hidden = false;
-    const box = fanBox(fan);
-    animateCamera(box, targetScroll(box, aspect));
+    const box = cameraBoxForAspect(fan, aspect);
+    animateCamera(box, 0);
   }
 
   function applyHash() {
