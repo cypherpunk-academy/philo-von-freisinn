@@ -99,9 +99,9 @@
       const r = (n >> 16) & 255;
       const g = (n >> 8) & 255;
       const b = n & 255;
-      return `rgba(${r}, ${g}, ${b}, 0.7)`;
+      return `rgba(${r}, ${g}, ${b}, 0.85)`;
     }
-    return raw || "rgba(244, 241, 234, 0.7)";
+    return raw || "rgba(244, 241, 234, 0.85)";
   }
 
   function closeOverlay() {
