@@ -1640,11 +1640,108 @@ def _nudge_panel_inner_labels(inner, gid, dx_by_word):
     return inner[:start] + chunk2 + inner[end:]
 
 
+def load_reference_citations():
+    """chunk_id → {zitierform, return_url} (offline-Cache aus Corpus-DB)."""
+    path = os.path.join(SG_ASSETS, "web", "reference-citations.json")
+    if not os.path.isfile(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return data if isinstance(data, dict) else {}
+
+
+def load_yaml_aspect_references(path=None):
+    """Pro Feld: Liste der Reference-Listen in Aspekt-Reihenfolge."""
+    with open(path or YAML_PATH, encoding="utf-8") as f:
+        src = f.read()
+    out = {}
+    for m in re.finditer(r"- id: (dm-\d+[gk])\n(.*?)(?=\n  - id: |\Z)", src, re.S):
+        fid, block = m.group(1), m.group(2)
+        per_aspect = []
+        for am in re.finditer(
+            r"- schlagwort: ([^\n]+)\n(.*?)(?=\n      - schlagwort:|\n  - id:|\Z)",
+            block, re.S,
+        ):
+            chunk = am.group(2)
+            refs = []
+            rm = re.search(
+                r"\n        references:\n(.*?)(?=\n        chunk_id:|\n      - schlagwort:|\Z)",
+                chunk, re.S,
+            )
+            if rm:
+                for ref_m in re.finditer(
+                    r"- id: ([^\n]+)\n"
+                    r"            chunk_id: ([^\n]+)\n"
+                    r"            chunk_type: ([^\n]+)\n"
+                    r"            source_id: ([^\n]+)\n"
+                    r"(?:            relation: ([^\n]+)\n)?"
+                    r"(?:            relevance: ([^\n]+)\n)?",
+                    rm.group(1),
+                ):
+                    refs.append({
+                        "id": ref_m.group(1).strip(),
+                        "chunk_id": ref_m.group(2).strip(),
+                        "chunk_type": ref_m.group(3).strip(),
+                        "source_id": ref_m.group(4).strip(),
+                        "relation": (ref_m.group(5) or "").strip(),
+                    })
+            per_aspect.append(refs)
+        out[fid] = per_aspect
+    return out
+
+
+def resolve_web_references(raw_refs, citations, source_titles):
+    """MCP-Quellenliste: zitierform + return_url, dedupliziert."""
+    seen = set()
+    out = []
+    for ref in raw_refs or []:
+        cid = (ref.get("chunk_id") or "").strip()
+        if not cid or cid in seen:
+            continue
+        hit = citations.get(cid) or {}
+        zitier = (hit.get("zitierform") or "").strip()
+        url = (hit.get("return_url") or "").strip()
+        if not zitier:
+            title = source_titles.get(ref.get("source_id") or "", "").strip()
+            zitier = title or cid
+        seen.add(cid)
+        entry = {"zitierform": zitier}
+        if url:
+            entry["return_url"] = url
+        out.append(entry)
+    return out
+
+
+def source_title_index():
+    """book-id → Titel aus book-manifest.yaml."""
+    books_root = os.path.normpath(
+        os.path.join(_ASSISTANT, "..", "..", "books"))
+    titles = {}
+    if not os.path.isdir(books_root):
+        return titles
+    for root, _dirs, files in os.walk(books_root):
+        if "book-manifest.yaml" not in files:
+            continue
+        mf = os.path.join(root, "book-manifest.yaml")
+        try:
+            text = open(mf, encoding="utf-8").read()
+        except OSError:
+            continue
+        bid_m = re.search(r"^book-id:\s*(\S+)", text, re.M)
+        title_m = re.search(r"^title:\s*(.+)$", text, re.M)
+        if bid_m and title_m:
+            titles[bid_m.group(1).strip()] = title_m.group(1).strip()
+    return titles
+
+
 def build_web_manifest(lang, web_h, fan_items, fan_headings, de_fields,
                        fields, hintergrund):
     used = {}
     fans = []
     by_fan = {}
+    citations = load_reference_citations()
+    yaml_refs = load_yaml_aspect_references()
+    source_titles = source_title_index()
     for p in fan_items:
         by_fan.setdefault(p["yaml_id"], []).append(p)
     head_by_id = {h["id"]: h for h in fan_headings}
@@ -1683,6 +1780,10 @@ def build_web_manifest(lang, web_h, fan_items, fan_headings, de_fields,
                 slug = f"{slug}-{n + 1}"
             loc = loc_aspects[idx]
             hash_path = f"{health}/{direction}/{slug}"
+            raw_refs = []
+            field_refs = yaml_refs.get(yaml_id) or []
+            if 0 <= idx < len(field_refs):
+                raw_refs = field_refs[idx]
             aspects.append({
                 "index": idx,
                 "domId": f"aspect-{yaml_id}-{idx}",
@@ -1691,6 +1792,8 @@ def build_web_manifest(lang, web_h, fan_items, fan_headings, de_fields,
                 "schlagwort": loc["schlagwort"],
                 "schlagsatz": loc["schlagsatz"],
                 "text": loc["text"],
+                "references": resolve_web_references(
+                    raw_refs, citations, source_titles),
                 "bbox": {
                     "x": round(p["x"], 2),
                     "y": round(p["y"], 2),
@@ -1822,6 +1925,11 @@ def write_web_page(lang, web_svg, manifest):
     }.get(lang, "Übersicht")
     close_label = {"de": "Schließen", "en": "Close", "es": "Cerrar"}.get(
         lang, "Schließen")
+    sources_label = {
+        "de": "Quellen",
+        "en": "Sources",
+        "es": "Fuentes",
+    }.get(lang, "Quellen")
     man_json = json.dumps(manifest, ensure_ascii=False).replace("<", "\\u003c")
     html = f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -1842,6 +1950,10 @@ def write_web_page(lang, web_svg, manifest):
       <h1></h1>
       <h2></h2>
       <div class="body"></div>
+      <section class="refs" hidden>
+        <h3>{xml.escape(sources_label)}</h3>
+        <ol></ol>
+      </section>
     </div>
   </div>
   <script type="application/json" id="manifest">{man_json}</script>
