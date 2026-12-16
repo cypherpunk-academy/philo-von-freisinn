@@ -31,6 +31,7 @@
   let overlayCloseTimer = 0;
   let pan = null;
   let didPan = false;
+  let followCamera = true;
 
   // SVG als Kamera: füllt die Stage, viewBox ist der Ausschnitt.
   svg.removeAttribute("width");
@@ -72,14 +73,36 @@
   function cameraBoxForAspect(fan, aspect) {
     const f = fan.bbox;
     const a = aspect.bbox || f;
-    // Breite = ganzer Halbkreis; vertikal auf den gewählten Text zentriert.
+    // Breite = Halbkreis plus Überschrift, die oft links oder rechts darüber hinausragt.
+    let left = f.x;
+    let right = f.x + f.w;
+    const heading = headingBBox(fan);
+    if (heading && heading.width > 1) {
+      left = Math.min(left, heading.x);
+      right = Math.max(right, heading.x + heading.width);
+    }
+    const span = Math.max(right - left, 1);
     const label = Math.max(48, a.h * 0.45);
-    const padX = Math.max(48, f.w * 0.05);
-    const padY = Math.max(48, a.h * 0.22);
-    let w = Math.max(f.w, 1) + 2 * padX;
+    const padX = Math.max(120, span * 0.12);
+    const padY = Math.max(96, a.h * 0.42);
+    let w = span + 2 * padX;
     let h = Math.max(a.h, 1) + label + 2 * padY;
-    const cx = f.x + f.w / 2;
+    const cx = (left + right) / 2;
     const cy = a.y - label / 2 + a.h / 2;
+    const { w: sw, h: sh } = stageSize();
+    const stageAspect = sw / sh;
+    if (w / h < stageAspect) w = h * stageAspect;
+    else h = w / stageAspect;
+    return [cx - w / 2, cy - h / 2, w, h];
+  }
+
+  function cameraBoxForRegion(box) {
+    const padX = Math.max(80, box.w * 0.06);
+    const padY = Math.max(80, box.h * 0.06);
+    let w = Math.max(box.w, 1) + 2 * padX;
+    let h = Math.max(box.h, 1) + 2 * padY;
+    const cx = box.x + box.w / 2;
+    const cy = box.y + box.h / 2;
     const { w: sw, h: sh } = stageSize();
     const stageAspect = sw / sh;
     if (w / h < stageAspect) w = h * stageAspect;
@@ -150,6 +173,11 @@
     cameraRaf = requestAnimationFrame(tick);
   }
 
+  const BG_LIGHTEN = 0.34;
+  let bgSample = null;
+  let overlayAspect = null;
+  let panelDrag = null;
+
   function panelBackground(color) {
     const raw = String(color || "").trim();
     const hex = raw.match(/^#([0-9a-f]{6})$/i);
@@ -158,9 +186,90 @@
       const r = (n >> 16) & 255;
       const g = (n >> 8) & 255;
       const b = n & 255;
-      return `rgba(${r}, ${g}, ${b}, 0.94)`;
+      return `rgb(${r}, ${g}, ${b})`;
     }
-    return raw || "rgba(244, 241, 234, 0.94)";
+    return raw || "rgb(244, 241, 234)";
+  }
+
+  function lightenChannel(value, mix) {
+    return Math.round(value + (255 - value) * mix);
+  }
+
+  function loadBackground() {
+    const image = svg.querySelector("image");
+    if (!image) return;
+    const href = image.getAttribute("href") || image.getAttributeNS("http://www.w3.org/1999/xlink", "href");
+    if (!href) return;
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement("canvas");
+      canvas.width = img.naturalWidth;
+      canvas.height = img.naturalHeight;
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      if (!ctx) return;
+      ctx.drawImage(img, 0, 0);
+      bgSample = {
+        ctx,
+        canvas,
+        x: parseFloat(image.getAttribute("x")) || 0,
+        y: parseFloat(image.getAttribute("y")) || 0,
+        w: parseFloat(image.getAttribute("width")) || img.naturalWidth,
+        h: parseFloat(image.getAttribute("height")) || img.naturalHeight,
+      };
+      if (overlayOpen && overlayAspect) applyPanelColor(overlayAspect);
+    };
+    img.src = href;
+  }
+
+  function backgroundAt(svgX, svgY) {
+    if (!bgSample) return null;
+    const { ctx, canvas, x, y, w, h } = bgSample;
+    const px = ((svgX - x) / w) * (canvas.width - 1);
+    const py = ((svgY - y) / h) * (canvas.height - 1);
+    const rad = 10;
+    const x0 = Math.max(0, Math.floor(px - rad));
+    const y0 = Math.max(0, Math.floor(py - rad));
+    const x1 = Math.min(canvas.width, Math.ceil(px + rad));
+    const y1 = Math.min(canvas.height, Math.ceil(py + rad));
+    const sw = Math.max(1, x1 - x0);
+    const sh = Math.max(1, y1 - y0);
+    let data;
+    try {
+      data = ctx.getImageData(x0, y0, sw, sh).data;
+    } catch (_) {
+      return null;
+    }
+    let r = 0;
+    let g = 0;
+    let b = 0;
+    let n = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      r += data[i];
+      g += data[i + 1];
+      b += data[i + 2];
+      n += 1;
+    }
+    if (!n) return null;
+    return `rgb(${lightenChannel(r / n, BG_LIGHTEN)}, ${lightenChannel(g / n, BG_LIGHTEN)}, ${lightenChannel(b / n, BG_LIGHTEN)})`;
+  }
+
+  function applyPanelColor(aspect, fan) {
+    const box = aspect && aspect.bbox;
+    const sampled = box ? backgroundAt(box.x + box.w / 2, box.y + box.h / 2) : null;
+    panel.style.background = sampled || panelBackground(fan && fan.overlay);
+  }
+
+  function refreshPanelScroll() {
+    const can = panel.scrollHeight > panel.clientHeight + 2
+      || panel.scrollWidth > panel.clientWidth + 2;
+    panel.classList.toggle("can-scroll", can);
+  }
+
+  function endPanelDrag(event) {
+    if (!panelDrag) return;
+    if (event && panelDrag.id !== event.pointerId) return;
+    panelDrag = null;
+    panel.classList.remove("is-dragging");
   }
 
   function closeOverlay() {
@@ -176,7 +285,7 @@
       finish();
       return;
     }
-    overlayCloseTimer = setTimeout(finish, 240);
+    overlayCloseTimer = setTimeout(finish, 420);
   }
 
   function renderReferences(refs) {
@@ -211,7 +320,10 @@
     leadEl.textContent = aspect.schlagsatz || "";
     bodyEl.textContent = aspect.text || "";
     renderReferences(aspect.references);
-    panel.style.background = panelBackground(fan.overlay);
+    overlayAspect = { fan, aspect };
+    applyPanelColor(aspect, fan);
+    panel.scrollTop = 0;
+    panel.scrollLeft = 0;
     if (overlayCloseTimer) {
       clearTimeout(overlayCloseTimer);
       overlayCloseTimer = 0;
@@ -221,69 +333,11 @@
     overlay.classList.remove("is-open");
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
-        if (overlayOpen) overlay.classList.add("is-open");
+        if (!overlayOpen) return;
+        overlay.classList.add("is-open");
+        refreshPanelScroll();
       });
     });
-  }
-
-  function clientToSvg(event) {
-    const pt = svg.createSVGPoint();
-    pt.x = event.clientX;
-    pt.y = event.clientY;
-    const ctm = svg.getScreenCTM();
-    if (!ctm) return null;
-    return pt.matrixTransform(ctm.inverse());
-  }
-
-  function pointInFan(pt, fan, pad) {
-    if (!pt || !fan || !fan.bbox) return false;
-    const b = fan.bbox;
-    const p = pad == null ? 48 : pad;
-    // Überschrift sitzt oft etwas über der bbox
-    const topPad = Math.max(p, 160);
-    return (
-      pt.x >= b.x - p &&
-      pt.x <= b.x + b.w + p &&
-      pt.y >= b.y - topPad &&
-      pt.y <= b.y + b.h + p
-    );
-  }
-
-  function fanAtPoint(pt) {
-    if (!pt) return null;
-    let best = null;
-    let bestDist = Infinity;
-    for (const fan of fans) {
-      if (!pointInFan(pt, fan)) continue;
-      const b = fan.bbox;
-      const cx = b.x + b.w / 2;
-      const cy = b.y + b.h / 2;
-      const d = (pt.x - cx) * (pt.x - cx) + (pt.y - cy) * (pt.y - cy);
-      if (d < bestDist) {
-        bestDist = d;
-        best = fan;
-      }
-    }
-    return best;
-  }
-
-  function nearestAspect(fan, pt) {
-    if (!fan || !fan.aspects || !fan.aspects.length) return null;
-    if (!pt) return fan.aspects[0];
-    let best = fan.aspects[0];
-    let bestDist = Infinity;
-    for (const aspect of fan.aspects) {
-      const b = aspect.bbox || fan.bbox;
-      const label = Math.max(48, (b.h || 0) * 0.45);
-      const cx = b.x + b.w / 2;
-      const cy = b.y - label / 2 + b.h / 2;
-      const d = (pt.x - cx) * (pt.x - cx) + (pt.y - cy) * (pt.y - cy);
-      if (d < bestDist) {
-        bestDist = d;
-        best = aspect;
-      }
-    }
-    return best;
   }
 
   function activateAspect(fan, aspect) {
@@ -306,37 +360,262 @@
     goHash(aspect.hash);
   }
 
-  function updateFocusDim(fan) {
+  const FOCUS_PAD = 70;
+  const FOCUS_BLUR = 86;
+
+  function normText(value) {
+    return String(value || "").replace(/\s+/g, " ").trim().toLowerCase();
+  }
+
+  function ensureFocusDefs() {
+    const svgNs = "http://www.w3.org/2000/svg";
+    let defs = svg.querySelector("defs");
+    if (!defs) {
+      defs = document.createElementNS(svgNs, "defs");
+      svg.insertBefore(defs, svg.firstChild);
+    }
+    let filter = svg.querySelector("#focus-cloud");
+    if (!filter) {
+      filter = document.createElementNS(svgNs, "filter");
+      filter.setAttribute("id", "focus-cloud");
+      filter.setAttribute("filterUnits", "userSpaceOnUse");
+      filter.setAttribute("primitiveUnits", "userSpaceOnUse");
+      filter.setAttribute("x", String(overviewBox[0]));
+      filter.setAttribute("y", String(overviewBox[1]));
+      filter.setAttribute("width", String(overviewBox[2]));
+      filter.setAttribute("height", String(overviewBox[3]));
+      const blur = document.createElementNS(svgNs, "feGaussianBlur");
+      blur.setAttribute("stdDeviation", String(FOCUS_BLUR));
+      filter.appendChild(blur);
+      defs.appendChild(filter);
+    }
+    let mask = svg.querySelector("#focus-mask");
+    if (!mask) {
+      mask = document.createElementNS(svgNs, "mask");
+      mask.setAttribute("id", "focus-mask");
+      mask.setAttribute("maskUnits", "userSpaceOnUse");
+      mask.setAttribute("maskContentUnits", "userSpaceOnUse");
+      mask.setAttribute("mask-type", "luminance");
+      defs.appendChild(mask);
+    }
+    return mask;
+  }
+
+  function headingBBox(fan) {
+    const want = normText(fan && fan.label);
+    if (!want) return null;
+    const nodes = svg.querySelectorAll("text");
+    for (const el of nodes) {
+      const family = el.getAttribute("font-family") || "";
+      if (family.indexOf("Special Elite") === -1) continue;
+      if (normText(el.textContent) !== want) continue;
+      try {
+        const box = el.getBBox();
+        if (box.width < 1 || box.height < 1) return null;
+        return box;
+      } catch (_) {
+        return null;
+      }
+    }
+    return null;
+  }
+
+  function appendSoftHole(parent, x, y, w, h) {
+    const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    rect.setAttribute("x", (x - FOCUS_PAD).toFixed(2));
+    rect.setAttribute("y", (y - FOCUS_PAD).toFixed(2));
+    rect.setAttribute("width", (w + 2 * FOCUS_PAD).toFixed(2));
+    rect.setAttribute("height", (h + 2 * FOCUS_PAD).toFixed(2));
+    rect.setAttribute("rx", "72");
+    rect.setAttribute("fill", "#000");
+    parent.appendChild(rect);
+  }
+
+  function setFocusHoles(boxes) {
+    const mask = ensureFocusDefs();
     let dim = svg.querySelector("#focus-dim");
-    if (!fan || !fan.bbox) {
+    const list = (boxes || []).filter((box) => box && box.w > 1 && box.h > 1);
+    if (!list.length) {
       if (dim) dim.remove();
+      mask.replaceChildren();
       document.body.classList.remove("is-zoomed");
       return;
     }
     document.body.classList.add("is-zoomed");
-    const b = fan.bbox;
-    const pad = 36;
-    const x = b.x - pad;
-    const y = b.y - pad;
-    const w = b.w + 2 * pad;
-    const h = b.h + 2 * pad;
     const [ox, oy, ow, oh] = overviewBox;
-    const d =
-      `M${ox},${oy}h${ow}v${oh}h${-ow}z ` +
-      `M${x},${y}h${w}v${h}h${-w}z`;
     if (!dim) {
-      dim = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      dim = document.createElementNS("http://www.w3.org/2000/svg", "rect");
       dim.setAttribute("id", "focus-dim");
-      dim.setAttribute("fill-rule", "evenodd");
       dim.setAttribute("pointer-events", "none");
       svg.appendChild(dim);
     }
-    dim.setAttribute("d", d);
-    dim.setAttribute("fill", "rgba(18, 14, 10, 0.46)");
+    dim.setAttribute("x", String(ox));
+    dim.setAttribute("y", String(oy));
+    dim.setAttribute("width", String(ow));
+    dim.setAttribute("height", String(oh));
+    dim.setAttribute("fill", "rgba(48, 32, 20, 0.46)");
+    dim.setAttribute("mask", "url(#focus-mask)");
+
+    mask.replaceChildren();
+    mask.setAttribute("x", String(ox));
+    mask.setAttribute("y", String(oy));
+    mask.setAttribute("width", String(ow));
+    mask.setAttribute("height", String(oh));
+    const veil = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    veil.setAttribute("x", String(ox));
+    veil.setAttribute("y", String(oy));
+    veil.setAttribute("width", String(ow));
+    veil.setAttribute("height", String(oh));
+    veil.setAttribute("fill", "#fff");
+    mask.appendChild(veil);
+
+    const holes = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    holes.setAttribute("filter", "url(#focus-cloud)");
+    for (const box of list) appendSoftHole(holes, box.x, box.y, box.w, box.h);
+    mask.appendChild(holes);
+  }
+
+  function updateFocusDim(fan) {
+    if (!fan || !fan.bbox) {
+      setFocusHoles(null);
+      return;
+    }
+    const boxes = [];
+    for (const aspect of fan.aspects || []) {
+      if (aspect.bbox) boxes.push(aspect.bbox);
+    }
+    const heading = headingBBox(fan);
+    if (heading) boxes.push({ x: heading.x, y: heading.y, w: heading.width, h: heading.height });
+    setFocusHoles(boxes);
+  }
+
+  function elementBox(el) {
+    if (!el) return null;
+    let b;
+    try {
+      b = el.getBBox();
+    } catch (_) {
+      return null;
+    }
+    const m = el.getScreenCTM();
+    const s = svg.getScreenCTM();
+    if (!m || !s || b.width < 1 || b.height < 1) return null;
+    const ctm = s.inverse().multiply(m);
+    const pt = svg.createSVGPoint();
+    const corners = [
+      [b.x, b.y],
+      [b.x + b.width, b.y],
+      [b.x, b.y + b.height],
+      [b.x + b.width, b.y + b.height],
+    ];
+    let minX = Infinity;
+    let minY = Infinity;
+    let maxX = -Infinity;
+    let maxY = -Infinity;
+    for (const [x, y] of corners) {
+      pt.x = x;
+      pt.y = y;
+      const r = pt.matrixTransform(ctm);
+      minX = Math.min(minX, r.x);
+      minY = Math.min(minY, r.y);
+      maxX = Math.max(maxX, r.x);
+      maxY = Math.max(maxY, r.y);
+    }
+    if (!isFinite(minX)) return null;
+    return { x: minX, y: minY, w: maxX - minX, h: maxY - minY };
+  }
+
+  function unionBox(a, b) {
+    if (!a) return b;
+    if (!b) return a;
+    const x = Math.min(a.x, b.x);
+    const y = Math.min(a.y, b.y);
+    const right = Math.max(a.x + a.w, b.x + b.w);
+    const bottom = Math.max(a.y + a.h, b.y + b.h);
+    return { x, y, w: right - x, h: bottom - y };
+  }
+
+  function findQuote() {
+    const texts = svg.querySelectorAll("text");
+    for (const el of texts) {
+      if (el.closest("#a2-content, g.aspect")) continue;
+      if ((el.getAttribute("font-style") || "") !== "italic") continue;
+      if (el.querySelectorAll("tspan").length >= 4) return el;
+    }
+    return null;
+  }
+
+  function landmarkSpots() {
+    const spots = [];
+    const krank = elementBox(document.getElementById("krankheit"));
+    const gesund = elementBox(document.getElementById("gesundheit"));
+    if (krank) spots.push({ hash: "dreieck/krankheit", box: krank });
+    if (gesund) spots.push({ hash: "dreieck/gesundheit", box: gesund });
+    const quote = findQuote();
+    if (quote) {
+      let box = elementBox(quote);
+      const author = quote.nextElementSibling;
+      if (author && author.localName === "text") box = unionBox(box, elementBox(author));
+      if (box) spots.push({ hash: "zitat", box });
+    }
+    return spots;
+  }
+
+  function syncZoomSpots() {
+    const spots = landmarkSpots();
+    const svgNs = "http://www.w3.org/2000/svg";
+    let layer = svg.querySelector("#zoom-spots");
+    if (!layer) {
+      layer = document.createElementNS(svgNs, "g");
+      layer.setAttribute("id", "zoom-spots");
+      svg.appendChild(layer);
+    }
+    layer.replaceChildren();
+    for (const spot of spots) {
+      const rect = document.createElementNS(svgNs, "rect");
+      rect.setAttribute("class", "zoom-spot");
+      rect.setAttribute("data-hash", spot.hash);
+      rect.setAttribute("x", spot.box.x.toFixed(2));
+      rect.setAttribute("y", spot.box.y.toFixed(2));
+      rect.setAttribute("width", spot.box.w.toFixed(2));
+      rect.setAttribute("height", spot.box.h.toFixed(2));
+      rect.setAttribute("fill", "transparent");
+      layer.appendChild(rect);
+    }
+    return spots;
+  }
+
+  function landmarkByHash(hash) {
+    return syncZoomSpots().find((spot) => spot.hash === hash) || null;
+  }
+
+  function clientToSvg(event) {
+    const pt = svg.createSVGPoint();
+    pt.x = event.clientX;
+    pt.y = event.clientY;
+    const ctm = svg.getScreenCTM();
+    if (!ctm) return null;
+    return pt.matrixTransform(ctm.inverse());
+  }
+
+  function aspectAtPoint(pt) {
+    if (!pt) return null;
+    for (const fan of fans) {
+      for (const aspect of fan.aspects) {
+        const b = aspect.bbox;
+        if (!b) continue;
+        const top = Math.max(36, b.h * 0.18);
+        if (pt.x >= b.x && pt.x <= b.x + b.w && pt.y >= b.y - top && pt.y <= b.y + b.h) {
+          return { fan, aspect };
+        }
+      }
+    }
+    return null;
   }
 
   function showOverview() {
     closeOverlay();
+    followCamera = true;
     back.hidden = true;
     updateFocusDim(null);
     animateCamera(overviewBox);
@@ -344,9 +623,18 @@
 
   function showFan(fan, aspect) {
     closeOverlay();
+    followCamera = true;
     back.hidden = false;
     updateFocusDim(fan);
     animateCamera(cameraBoxForAspect(fan, aspect));
+  }
+
+  function showLandmark(spot) {
+    closeOverlay();
+    followCamera = true;
+    back.hidden = false;
+    setFocusHoles([spot.box]);
+    animateCamera(cameraBoxForRegion(spot.box));
   }
 
   function applyHash() {
@@ -354,6 +642,11 @@
     currentHash = raw;
     if (!raw) {
       showOverview();
+      return;
+    }
+    const spot = landmarkByHash(raw);
+    if (spot) {
+      showLandmark(spot);
       return;
     }
     const hit = byHash.get(raw);
@@ -422,6 +715,7 @@
     if (!didPan && Math.hypot(dx, dy) < PAN_THRESHOLD) return;
     if (!didPan) {
       didPan = true;
+      followCamera = false;
       stopCameraAnimation();
       clearSelection();
       stage.classList.add("is-panning");
@@ -455,6 +749,7 @@
     // Übersicht: kein Pan/Zoom per Rad
     if (!currentHash) return;
     event.preventDefault();
+    followCamera = false;
     stopCameraAnimation();
     const d = wheelDeltaPixels(event);
     // Trackpads liefern oft nur deltaY; Shift+Rad = horizontal
@@ -475,8 +770,6 @@
       return;
     }
     const zoomed = Boolean(currentHash);
-    const here = zoomed ? byHash.get(currentHash) : null;
-    const pt = clientToSvg(event);
     const group = event.target.closest("g.aspect");
 
     if (group) {
@@ -490,24 +783,83 @@
       return;
     }
 
-    // Überschrift / Zwischenräume: nächster Aspekt im getroffenen Halbkreis
-    const fan = fanAtPoint(pt);
-    if (fan) {
+    const underSpot = aspectAtPoint(clientToSvg(event));
+    if (underSpot) {
       event.stopPropagation();
-      activateAspect(fan, nearestAspect(fan, pt));
+      activateAspect(underSpot.fan, underSpot.aspect);
       return;
     }
 
-    // Klick außerhalb jedes Halbkreises → Übersicht
-    if (zoomed && here) goHash("");
+    const spotEl = event.target.closest(".zoom-spot");
+    if (spotEl) {
+      const hash = spotEl.getAttribute("data-hash");
+      event.stopPropagation();
+      if (!zoomed) {
+        goHash(hash);
+        return;
+      }
+      if (currentHash === hash) return;
+      goHash("");
+      return;
+    }
+
+    if (zoomed) goHash("");
   });
 
   back.addEventListener("click", () => goHash(""));
 
   overlay.addEventListener("click", (event) => {
+    if (panelDrag) return;
     if (event.target === overlay) closeOverlay();
   });
   overlay.querySelector(".close").addEventListener("click", closeOverlay);
+
+  panel.addEventListener("pointerdown", (event) => {
+    if (!overlayOpen) return;
+    if (event.button != null && event.button !== 0) return;
+    if (event.target.closest("a, .close")) return;
+    panelDrag = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      top: panel.scrollTop,
+      left: panel.scrollLeft,
+      moved: false,
+    };
+  });
+
+  panel.addEventListener("pointermove", (event) => {
+    if (!panelDrag || panelDrag.id !== event.pointerId) return;
+    const dx = event.clientX - panelDrag.x;
+    const dy = event.clientY - panelDrag.y;
+    if (!panelDrag.moved) {
+      if (Math.hypot(dx, dy) < 5) return;
+      panelDrag.moved = true;
+      panel.classList.add("is-dragging");
+      clearSelection();
+      try { panel.setPointerCapture(event.pointerId); } catch (_) { /* ignore */ }
+    }
+    panel.scrollLeft = panelDrag.left - dx;
+    panel.scrollTop = panelDrag.top - dy;
+    event.preventDefault();
+  });
+
+  panel.addEventListener("pointerup", endPanelDrag);
+  panel.addEventListener("pointercancel", endPanelDrag);
+
+  panel.addEventListener("wheel", (event) => {
+    if (!overlayOpen) return;
+    const line = 40;
+    const page = panel.clientHeight || 800;
+    const scale = event.deltaMode === 1 ? line : event.deltaMode === 2 ? page : 1;
+    const dx = (event.deltaX || (event.shiftKey ? event.deltaY : 0)) * scale;
+    const dy = (event.shiftKey ? 0 : event.deltaY) * scale;
+    if (!dx && !dy) return;
+    panel.scrollLeft += dx;
+    panel.scrollTop += dy;
+    event.preventDefault();
+    event.stopPropagation();
+  }, { passive: false });
 
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
@@ -525,9 +877,35 @@
       return;
     }
     const hit = byHash.get(currentHash);
-    if (hit) setViewBox(cameraBoxForAspect(hit.fan, hit.aspect));
+    if (hit) {
+      setViewBox(cameraBoxForAspect(hit.fan, hit.aspect));
+    } else {
+      const spot = landmarkByHash(currentHash);
+      if (spot) setViewBox(cameraBoxForRegion(spot.box));
+    }
+    if (overlayOpen) refreshPanelScroll();
   });
 
   setViewBox(overviewBox);
+  loadBackground();
+  syncZoomSpots();
   applyHash();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      syncZoomSpots();
+      if (!currentHash) return;
+      const hit = byHash.get(currentHash);
+      if (hit) {
+        updateFocusDim(hit.fan);
+        if (followCamera) {
+          const box = cameraBoxForAspect(hit.fan, hit.aspect);
+          if (cameraRaf) animateCamera(box);
+          else setViewBox(box);
+        }
+      } else {
+        const spot = landmarkByHash(currentHash);
+        if (spot) setFocusHoles([spot.box]);
+      }
+    });
+  }
 })();

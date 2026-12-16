@@ -64,7 +64,8 @@ body.is-zoomed #stage.is-panning {
   user-select: text;
 }
 
-#stage svg .aspect {
+#stage svg .aspect,
+#stage svg .zoom-spot {
   cursor: pointer;
 }
 
@@ -104,14 +105,14 @@ body.is-zoomed #stage.is-panning {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 220ms ease, visibility 0s linear 220ms;
+  transition: opacity 400ms ease, visibility 0s linear 400ms;
 }
 
 #overlay.is-open {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transition: opacity 280ms ease, visibility 0s linear 0s;
+  transition: opacity 460ms ease, visibility 0s linear 0s;
 }
 
 #overlay[hidden] {
@@ -123,21 +124,45 @@ body.is-zoomed #stage.is-panning {
   width: min(52rem, 94vw);
   max-height: min(88vh, 48rem);
   overflow: auto;
+  scrollbar-width: none;
   padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1.35rem, 3vw, 2.25rem)
            clamp(1.4rem, 2.5vw, 2.1rem);
   border-radius: 14px;
   color: #1f1c18;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.32);
-  transform: translateY(1.1rem) scale(0.96);
+  transform: translateY(1.75rem) scale(0.92);
   opacity: 0;
-  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
-              opacity 240ms ease;
+  transition: transform 400ms ease, opacity 320ms ease;
   -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: none;
+}
+
+#overlay .panel::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+#overlay .panel.can-scroll {
+  cursor: grab;
+}
+
+#overlay .panel.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+#overlay .panel a,
+#overlay .panel .close {
+  cursor: pointer;
 }
 
 #overlay.is-open .panel {
   transform: translateY(0) scale(1);
   opacity: 1;
+  transition: transform 480ms cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 380ms ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
