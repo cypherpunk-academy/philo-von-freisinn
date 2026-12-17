@@ -331,13 +331,13 @@
     overlay.hidden = false;
     overlayOpen = true;
     overlay.classList.remove("is-open");
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        if (!overlayOpen) return;
-        overlay.classList.add("is-open");
-        refreshPanelScroll();
-      });
-    });
+    const reveal = () => {
+      if (!overlayOpen) return;
+      overlay.classList.add("is-open");
+      refreshPanelScroll();
+    };
+    requestAnimationFrame(() => requestAnimationFrame(reveal));
+    setTimeout(reveal, 40);
   }
 
   function activateAspect(fan, aspect) {
