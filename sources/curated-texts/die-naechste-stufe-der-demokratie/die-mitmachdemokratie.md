@@ -1,9 +1,9 @@
 # Die Mitmachdemokratie
-<!-- version: 17. November 2026 | mitautor: Claude Opus 5.5 -->
+<!-- version: 21. Dezember 2026 | mitautor: Claude Opus 5.5, Claude Opus 5.6 -->
 
 Wie die Open-Source-Kultur die Politik erneuern kann
 
-*Offener Entwurf · Version 0.1*
+*Offener Entwurf · Version 0.2*
 
 ## Teil 1: Was Microsoft nicht kaufen konnte
 
@@ -173,9 +173,19 @@ Sie kochen nicht mehr selbst. Sie wählen aus. Eine Politikerin hört zu, was di
 
 Sie baut die Projekte nicht nach ihrem Geschmack um. Wer etwas anders will, macht einen Änderungsvorschlag wie alle anderen auch.
 
-Rückmeldungen zu einem Vorhaben muss der Maintainer, der es verantwortet, nicht befolgen und nicht einmal beantworten. Aber er kann sie auch nicht verschwinden lassen. Jeder kann nachsehen, welcher Einwand seit wann dort liegt und was daraus wurde. Und nach der Wahl lässt sich Punkt für Punkt prüfen, worauf die Politikerin sich festgelegt hat und was umgesetzt ist. Dafür hat jedes Projekt, das politisch aktiv geworden ist, eine Übersicht, auf der jeder auf einen Blick sieht, wo es gerade in der Umsetzung steht.
+Rückmeldungen zu einem Vorhaben muss der Maintainer, der es verantwortet, nicht befolgen und nicht einmal beantworten. Was er nicht berücksichtigt, legt er in den Papierkorb. Nur ist dieser Papierkorb durchsichtig und wird nie geleert. Jeder kann nachsehen, welcher Einwand wann hineingelegt wurde. Allein Beleidigungen, private Daten und Strafbares werden entfernt, und auch dann bleibt ein Vermerk stehen. So behält der Maintainer seine Freiheit, und die Öffentlichkeit behält ihr Gedächtnis.
+
+Nach der Wahl lässt sich Punkt für Punkt prüfen, worauf die Politikerin sich festgelegt hat und was umgesetzt ist. Dafür hat jedes Projekt, das politisch aktiv geworden ist, eine Übersicht, auf der jeder auf einen Blick sieht, wo es gerade in der Umsetzung steht.
 
 Eine Partei ist dann so etwas wie eine Linux-Distribution: eine Auswahl aus demselben offenen Vorrat, mit eigenen Schwerpunkten. Wähler vergleichen nicht mehr Plakate, sondern Vorhaben. Und der Entwurf, der früher beim Abendessen über den Tisch geschoben wurde, zählt nur noch, wenn er offen auf dem Buffet liegt.
+
+### Wie redet man mit, ohne mitzubestimmen?
+
+Ein Projekt braucht einen Strom, der es vorantreibt. Darum entscheidet der Maintainer frei, was er aufnimmt und wie er arbeitet. Wer in eine andere Richtung will, klont das Projekt, und dann ist es sein Strom.
+
+Mitreden kann trotzdem jeder, auf drei Wegen. Die Fehlermeldung sagt: Hier funktioniert etwas nicht. Die Bedarfsmeldung sagt: Hier fehlt etwas. Der Änderungsvorschlag sagt: So geht es besser. Für die ersten beiden muss niemand programmieren können. Es genügt, die Sache aus dem eigenen Leben zu kennen.
+
+Welche Sprache dabei entsteht, findet jedes Projekt selbst. Über ein Gesetz spricht man anders als über eine Straße.
 
 ### Muss sich dafür erst das System ändern?
 
