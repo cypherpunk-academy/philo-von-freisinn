@@ -558,6 +558,10 @@
       if (author && author.localName === "text") box = unionBox(box, elementBox(author));
       if (box) spots.push({ hash: "zitat", box });
     }
+    const covers = elementBox(document.getElementById("poster-covers"));
+    if (covers && covers.w > 1 && covers.h > 1) {
+      spots.push({ hash: "buecher", box: covers });
+    }
     return spots;
   }
 

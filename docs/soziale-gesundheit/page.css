@@ -65,7 +65,8 @@ body.is-zoomed #stage.is-panning {
 }
 
 #stage svg .aspect,
-#stage svg .zoom-spot {
+#stage svg .zoom-spot,
+#stage svg #poster-covers {
   cursor: pointer;
 }
 
