@@ -265,6 +265,70 @@
     panel.classList.toggle("can-scroll", can);
   }
 
+  function aspectGroup(fan, aspect) {
+    if (!fan || !aspect) return null;
+    return document.getElementById("aspect-" + fan.id + "-" + aspect.index)
+      || svg.querySelector('g.aspect[data-fan="' + fan.id + '"][data-index="' + aspect.index + '"]');
+  }
+
+  function kurztextMetrics(fan, aspect) {
+    const group = aspectGroup(fan, aspect);
+    if (!group) return null;
+    const texts = group.querySelectorAll("text");
+    const bodyText = texts[1] || texts[0];
+    if (!bodyText) return null;
+    const spans = [...bodyText.querySelectorAll("tspan")];
+    const bodySpan = spans.find((el) => (el.getAttribute("font-weight") || "") !== "bold")
+      || spans[spans.length - 1]
+      || bodyText;
+    const svgSize = parseFloat(bodySpan.getAttribute("font-size") || bodyText.getAttribute("font-size"));
+    const ctm = bodySpan.getScreenCTM && bodySpan.getScreenCTM();
+    if (!ctm || !svgSize) return null;
+    const fontPx = svgSize * Math.hypot(ctm.a, ctm.b);
+    const hit = group.querySelector(".hit") || bodyText;
+    const box = hit.getBoundingClientRect();
+    if (!(fontPx > 0) || !(box.width > 1)) return null;
+    return { fontPx, width: box.width };
+  }
+
+  function cssFontPx(el) {
+    const previous = el.style.fontSize;
+    el.style.fontSize = "";
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    el.style.fontSize = previous;
+    return size;
+  }
+
+  function applyOverlayMetrics(fan, aspect) {
+    const metrics = kurztextMetrics(fan, aspect);
+    if (!metrics) return;
+    const kurzPx = metrics.fontPx;
+    const bodyPx = Math.max(kurzPx, cssFontPx(bodyEl) || 0);
+    const titlePx = Math.max(kurzPx * 1.5, cssFontPx(titleEl) || 0);
+    const leadPx = Math.max(kurzPx * 1.5, cssFontPx(leadEl) || 0);
+    const padX = Math.max(18, bodyPx * 1.15);
+    const maxW = Math.max(160, window.innerWidth * 0.94);
+    const width = Math.min(maxW, Math.max(metrics.width + 2 * padX, metrics.width));
+    panel.style.width = width.toFixed(1) + "px";
+    panel.style.minWidth = "0";
+    panel.style.maxWidth = maxW.toFixed(1) + "px";
+    panel.style.paddingLeft = padX.toFixed(1) + "px";
+    panel.style.paddingRight = padX.toFixed(1) + "px";
+    panel.style.paddingTop = Math.max(18, bodyPx * 1.05).toFixed(1) + "px";
+    panel.style.paddingBottom = Math.max(18, bodyPx * 1.15).toFixed(1) + "px";
+    titleEl.style.fontSize = titlePx.toFixed(2) + "px";
+    leadEl.style.fontSize = leadPx.toFixed(2) + "px";
+    bodyEl.style.fontSize = bodyPx.toFixed(2) + "px";
+    if (refsSection) {
+      const heading = refsSection.querySelector("h3");
+      const headingPx = heading ? Math.max(kurzPx, cssFontPx(heading) || 0) : kurzPx;
+      if (heading) heading.style.fontSize = headingPx.toFixed(2) + "px";
+      refsSection.querySelectorAll("li").forEach((li) => {
+        li.style.fontSize = Math.max(kurzPx, cssFontPx(li) || 0).toFixed(2) + "px";
+      });
+    }
+  }
+
   function endPanelDrag(event) {
     if (!panelDrag) return;
     if (event && panelDrag.id !== event.pointerId) return;
@@ -322,6 +386,7 @@
     renderReferences(aspect.references);
     overlayAspect = { fan, aspect };
     applyPanelColor(aspect, fan);
+    applyOverlayMetrics(fan, aspect);
     panel.scrollTop = 0;
     panel.scrollLeft = 0;
     if (overlayCloseTimer) {
@@ -333,6 +398,7 @@
     overlay.classList.remove("is-open");
     const reveal = () => {
       if (!overlayOpen) return;
+      if (overlayAspect) applyOverlayMetrics(overlayAspect.fan, overlayAspect.aspect);
       overlay.classList.add("is-open");
       refreshPanelScroll();
     };
@@ -887,7 +953,10 @@
       const spot = landmarkByHash(currentHash);
       if (spot) setViewBox(cameraBoxForRegion(spot.box));
     }
-    if (overlayOpen) refreshPanelScroll();
+    if (overlayOpen) {
+      if (overlayAspect) applyOverlayMetrics(overlayAspect.fan, overlayAspect.aspect);
+      refreshPanelScroll();
+    }
   });
 
   setViewBox(overviewBox);

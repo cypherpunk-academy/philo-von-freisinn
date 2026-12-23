@@ -123,9 +123,9 @@ body.is-zoomed #stage.is-panning {
 #overlay .panel {
   position: relative;
   flex: 0 0 auto;
-  width: 86vw;
-  min-width: 86vw;
-  max-width: 86vw;
+  width: min(42rem, 94vw);
+  min-width: 0;
+  max-width: 94vw;
   max-height: 88vh;
   overflow: auto;
   scrollbar-width: none;
