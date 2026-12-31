@@ -8,7 +8,7 @@ The matrix YAML lives in the assistant sources, not in this project: `sources/ty
 
 ```
 scripts/       Python generators (A2 poster, A0 large-format)
-output/        Generated SVG/JPG (auto-regenerated via pre-commit hook)
+output/        Generated PDF and a self-contained SVG per poster (hook regenerates output/)
 assets/        Reference images, backgrounds, triangle graphics
 prompts/       AI prompts for field content and image generation
 docs/          Specification and design documents
@@ -36,9 +36,11 @@ Good for: adding new fields, changing the visual structure, reworking content wi
 ## Generating Output
 
 ```bash
-cd projects/soziale-gesundheit
-python scripts/generate-a2.py    # A2 poster (SVG + triangles SVG)
-python scripts/generate-a0.py    # A0 large-format (SVG + JPG, reads YAML)
+cd "projects/Band 2 - Gesundheit und Krankheit des Sozialen Organismus"
+python3 scripts/generate-a2.py    # A2 poster (SVG + PDF)
+python3 scripts/generate-a0.py    # A0 poster (SVG + PDF)
 ```
 
-Requires: Python 3, `cairosvg`, `PyYAML`.
+`generate-a0.py` writes `output/<lang>/<name>-a0.svg` and a matching PDF. The SVG is the poster: text stays text, images are data URIs, Special Elite is a base64 `@font-face`, and the Georgia stack in that file is `Georgia, 'Gelasio', serif` with Gelasio (Regular, Bold, Italic; OFL, metric-compatible with Georgia) embedded the same way. Georgia itself is not redistributed. The PDF is rasterized from a temporary render SVG, which keeps the Georgia family name and is deleted afterwards. `generate-a2.py` writes the same pair for A2: a self-contained SVG and a raster PDF.
+
+Requires Python 3, `rsvg-convert` (librsvg), and ImageMagick (`magick`). `rsvg-convert` rasterizes the PDF and `magick` writes it; `magick` also samples the background for the watermark colours. The scripts parse the YAML themselves, so PyYAML is not used. `cairosvg` and Pillow are not used.
