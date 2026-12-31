@@ -117,7 +117,7 @@ Doch es gibt noch etwas am Drachen, das auf ganz eigene Art gefährlich ist, auc
 
 ## Was kostet die KI die Natur?
 
-KI braucht Unmengen an Strom. Die Rechenzentren der Welt verbrauchten 2024 rund 415 Terawattstunden, etwa 1,5 Prozent des weltweit verbrauchten Stroms in diesem Jahr (hier stand nur des gesamten Stroms, stimmt es, dass es der weltweit verbrauchte Strom 2024 ist?). Bis 2030 erwartet die Internationale Energieagentur eine Verdopplung auf rund 950 Terawattstunden. Das ist so viel, wie heute ganz Japan verbraucht.
+KI braucht Unmengen an Strom. Die Rechenzentren der Welt verbrauchten 2024 rund 415 Terawattstunden, etwa 1,5 Prozent des weltweit verbrauchten Stroms in diesem Jahr. Bis 2030 erwartet die Internationale Energieagentur eine Verdopplung auf rund 950 Terawattstunden. Das ist so viel, wie heute ganz Japan verbraucht.
 
 Dazu kommt Wasser zum Kühlen. Schon heute verbrauchen Rechenzentren weltweit über 500 Milliarden Liter im Jahr, 2030 sollen es rund 1.200 Milliarden sein. Oft gerade dort, wo Wasser knapp ist.
 
